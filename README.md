@@ -55,6 +55,6 @@ This standalone edition preserves the original Python import paths under `compet
 
 ## Credits and reuse
 
-Created by [Michael Tereshchenko](https://github.com/mat092011) for the White Circle Halo Competition. Halo training ran on Modal. Hugging Face hosts the public models, datasets and demo. Codex assisted with the code and analysis.
+Created by [Mykhailo Tereshchenko](https://github.com/mat092011) for the White Circle Halo Competition. Halo training ran on Modal. Hugging Face hosts the public models, datasets and demo. Codex assisted with the code and analysis.
 
 [Source snapshots, astronomical credits and reuse terms](SOURCES.md) · [Apache 2.0 license for the standalone code](LICENSE)
