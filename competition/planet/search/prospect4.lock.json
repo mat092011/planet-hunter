@@ -1,0 +1,36 @@
+{
+  "first_twenty": [
+    30927623,
+    20297960,
+    66687671,
+    114816437,
+    206692363,
+    425864260,
+    432105932,
+    48239265,
+    322515640,
+    48280503,
+    52051166,
+    89256179,
+    93050793,
+    152973771,
+    318060894,
+    355477322,
+    469946993,
+    7586288,
+    80924805,
+    101930901
+  ],
+  "inputs_sha256": "c922eef133b5ae2868064f0582708f3941cdf27bf0f973c435b140d642eb5c17",
+  "measured": 1875,
+  "predictions_sha256": "9b67239936a7227980aead2bd606cc9fb05f7b5b4ec95964ffad231a738cd2dd",
+  "rankings_sha256": "8866f4986f3480a6068a8cf2a623be79a3bb315f5226fbca7d6286dae5bb1f42",
+  "surveys": {
+    "freshB": {
+      "early.jsonl": "893eddcfe699575dc477d3622a2cceda26ba8944b25f1a1bfe475f10f2156f66",
+      "leads.json": "a7058849016a3e322cdfd8e0bdb64898bdb2994c50daffa7964d1eddc504de5a",
+      "ordered.json": "132b7a79868d04af0f686310317c255c52c38ce8107fb6b7d9a98cf982f60af9"
+    }
+  },
+  "tag": "prospect4"
+}

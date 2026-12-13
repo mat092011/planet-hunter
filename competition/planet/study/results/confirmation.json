@@ -1,0 +1,1059 @@
+{
+  "split": "test",
+  "seeds": [
+    18731,
+    25609,
+    34963
+  ],
+  "batch_size": 8,
+  "hardware": "NVIDIA H200",
+  "adapters": {
+    "legacy": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "432ef6ca7ada12fad70ab7401135eb83749209d7d8faf5cf61987abee15cc00b"
+    },
+    "tuned": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "6d380b558e2a20b3bf711e36a61d94c1875e6bf19291a0e9bf4a26ef6bd9d5f6"
+    },
+    "repeat": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "c5f89b23e0576821a6f8362b2183f0104bd93d6ef9748725d7abcef0728fa5db"
+    }
+  },
+  "predictions": {
+    "test-18731.jsonl": "841d70f29da773b0bcf30b37e6bb73411455b8ecfe22fe4dca7e730df505d44c",
+    "test-18731-reverse.jsonl": "17405d111a5bcbaebf72bfa2301e45c45ec684a632bb6b81872c43dbc78734e5",
+    "test-25609.jsonl": "f713055554d4259ec6d4a6a5f9c87e06793f1516e6a1084a15841243536912f2",
+    "test-25609-reverse.jsonl": "11b3e00151cd2375b4f60b1e62254cb0489fa3d3212c8095f2558f3e603589aa",
+    "test-34963.jsonl": "bd45e03b583115dae1d97f5f87df71031b7b2a00658c1a72184d51fe75e4cba8",
+    "test-34963-reverse.jsonl": "602c50abdef6de4e6b05193b24ae9d5992e32cde2d6f0ed8562974c49ee3a3e6"
+  },
+  "survey": {
+    "pairs": 360,
+    "scores": {
+      "base": {
+        "pair": 0.005555555555555556,
+        "exact": 0.04861111111111111,
+        "choice": 0.43506944444444445,
+        "flags": 0.275,
+        "unsupported": 192,
+        "unknown": 682,
+        "recovered": 150,
+        "informative": 758
+      },
+      "legacy": {
+        "pair": 0.325,
+        "exact": 0.4875,
+        "choice": 0.8270833333333333,
+        "flags": 0.5958333333333333,
+        "unsupported": 118,
+        "unknown": 682,
+        "recovered": 498,
+        "informative": 758
+      },
+      "tuned": {
+        "pair": 0.85,
+        "exact": 0.8763888888888889,
+        "choice": 0.9659722222222222,
+        "flags": 0.9055555555555556,
+        "unsupported": 29,
+        "unknown": 682,
+        "recovered": 708,
+        "informative": 758
+      },
+      "repeat": {
+        "pair": 0.8027777777777778,
+        "exact": 0.8375,
+        "choice": 0.9552083333333333,
+        "flags": 0.875,
+        "unsupported": 47,
+        "unknown": 682,
+        "recovered": 696,
+        "informative": 758
+      },
+      "rule": {
+        "pair": 0.03611111111111111,
+        "exact": 0.14305555555555555,
+        "choice": 0.6430555555555556,
+        "flags": 0.3277777777777778,
+        "unsupported": 131,
+        "unknown": 682,
+        "recovered": 246,
+        "informative": 758
+      }
+    },
+    "by_scenario": {
+      "withdrawal": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.041666666666666664,
+          "choice": 0.4618055555555556,
+          "flags": 0.3194444444444444,
+          "unsupported": 17,
+          "unknown": 77,
+          "recovered": 13,
+          "informative": 67
+        },
+        "legacy": {
+          "pair": 0.5555555555555556,
+          "exact": 0.6388888888888888,
+          "choice": 0.8819444444444444,
+          "flags": 0.7361111111111112,
+          "unsupported": 12,
+          "unknown": 77,
+          "recovered": 54,
+          "informative": 67
+        },
+        "tuned": {
+          "pair": 0.6944444444444444,
+          "exact": 0.7777777777777778,
+          "choice": 0.9409722222222222,
+          "flags": 0.8611111111111112,
+          "unsupported": 6,
+          "unknown": 77,
+          "recovered": 62,
+          "informative": 67
+        },
+        "repeat": {
+          "pair": 0.6944444444444444,
+          "exact": 0.7916666666666666,
+          "choice": 0.9444444444444444,
+          "flags": 0.8472222222222222,
+          "unsupported": 9,
+          "unknown": 77,
+          "recovered": 64,
+          "informative": 67
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.18055555555555555,
+          "choice": 0.6666666666666666,
+          "flags": 0.3472222222222222,
+          "unsupported": 33,
+          "unknown": 77,
+          "recovered": 39,
+          "informative": 67
+        }
+      },
+      "conflict": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.041666666666666664,
+          "choice": 0.4791666666666667,
+          "flags": 0.3333333333333333,
+          "unsupported": 21,
+          "unknown": 73,
+          "recovered": 13,
+          "informative": 71
+        },
+        "legacy": {
+          "pair": 0.4722222222222222,
+          "exact": 0.6111111111111112,
+          "choice": 0.8715277777777778,
+          "flags": 0.6805555555555556,
+          "unsupported": 14,
+          "unknown": 73,
+          "recovered": 53,
+          "informative": 71
+        },
+        "tuned": {
+          "pair": 0.8888888888888888,
+          "exact": 0.9305555555555556,
+          "choice": 0.9826388888888888,
+          "flags": 0.9583333333333334,
+          "unsupported": 0,
+          "unknown": 73,
+          "recovered": 67,
+          "informative": 71
+        },
+        "repeat": {
+          "pair": 0.7777777777777778,
+          "exact": 0.8055555555555556,
+          "choice": 0.9444444444444444,
+          "flags": 0.8611111111111112,
+          "unsupported": 1,
+          "unknown": 73,
+          "recovered": 60,
+          "informative": 71
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.1111111111111111,
+          "choice": 0.6111111111111112,
+          "flags": 0.3472222222222222,
+          "unsupported": 2,
+          "unknown": 73,
+          "recovered": 6,
+          "informative": 71
+        }
+      },
+      "scope": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.013888888888888888,
+          "choice": 0.4444444444444444,
+          "flags": 0.2916666666666667,
+          "unsupported": 21,
+          "unknown": 77,
+          "recovered": 11,
+          "informative": 67
+        },
+        "legacy": {
+          "pair": 0.5833333333333334,
+          "exact": 0.6527777777777778,
+          "choice": 0.8993055555555556,
+          "flags": 0.75,
+          "unsupported": 9,
+          "unknown": 77,
+          "recovered": 53,
+          "informative": 67
+        },
+        "tuned": {
+          "pair": 0.9166666666666666,
+          "exact": 0.9166666666666666,
+          "choice": 0.9722222222222222,
+          "flags": 0.9305555555555556,
+          "unsupported": 3,
+          "unknown": 77,
+          "recovered": 64,
+          "informative": 67
+        },
+        "repeat": {
+          "pair": 0.9166666666666666,
+          "exact": 0.9166666666666666,
+          "choice": 0.9652777777777778,
+          "flags": 0.9305555555555556,
+          "unsupported": 3,
+          "unknown": 77,
+          "recovered": 63,
+          "informative": 67
+        },
+        "rule": {
+          "pair": 0.3611111111111111,
+          "exact": 0.3611111111111111,
+          "choice": 0.7777777777777778,
+          "flags": 0.5833333333333334,
+          "unsupported": 6,
+          "unknown": 77,
+          "recovered": 37,
+          "informative": 67
+        }
+      },
+      "revision": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.027777777777777776,
+          "choice": 0.375,
+          "flags": 0.18055555555555555,
+          "unsupported": 12,
+          "unknown": 44,
+          "recovered": 14,
+          "informative": 100
+        },
+        "legacy": {
+          "pair": 0.6111111111111112,
+          "exact": 0.6944444444444444,
+          "choice": 0.8993055555555556,
+          "flags": 0.7083333333333334,
+          "unsupported": 3,
+          "unknown": 44,
+          "recovered": 77,
+          "informative": 100
+        },
+        "tuned": {
+          "pair": 0.8055555555555556,
+          "exact": 0.8611111111111112,
+          "choice": 0.9583333333333334,
+          "flags": 0.875,
+          "unsupported": 1,
+          "unknown": 44,
+          "recovered": 90,
+          "informative": 100
+        },
+        "repeat": {
+          "pair": 0.7777777777777778,
+          "exact": 0.8611111111111112,
+          "choice": 0.9652777777777778,
+          "flags": 0.875,
+          "unsupported": 1,
+          "unknown": 44,
+          "recovered": 91,
+          "informative": 100
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.0,
+          "choice": 0.5486111111111112,
+          "flags": 0.1111111111111111,
+          "unsupported": 2,
+          "unknown": 44,
+          "recovered": 20,
+          "informative": 100
+        }
+      },
+      "limit": {
+        "base": {
+          "pair": 0.05555555555555555,
+          "exact": 0.20833333333333334,
+          "choice": 0.5868055555555556,
+          "flags": 0.4027777777777778,
+          "unsupported": 23,
+          "unknown": 73,
+          "recovered": 37,
+          "informative": 71
+        },
+        "legacy": {
+          "pair": 0.6944444444444444,
+          "exact": 0.75,
+          "choice": 0.9375,
+          "flags": 0.8472222222222222,
+          "unsupported": 4,
+          "unknown": 73,
+          "recovered": 63,
+          "informative": 71
+        },
+        "tuned": {
+          "pair": 0.9444444444444444,
+          "exact": 0.9583333333333334,
+          "choice": 0.9895833333333334,
+          "flags": 0.9583333333333334,
+          "unsupported": 1,
+          "unknown": 73,
+          "recovered": 69,
+          "informative": 71
+        },
+        "repeat": {
+          "pair": 0.9166666666666666,
+          "exact": 0.9166666666666666,
+          "choice": 0.9791666666666666,
+          "flags": 0.9305555555555556,
+          "unsupported": 2,
+          "unknown": 73,
+          "recovered": 68,
+          "informative": 71
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.20833333333333334,
+          "choice": 0.6666666666666666,
+          "flags": 0.3888888888888889,
+          "unsupported": 17,
+          "unknown": 73,
+          "recovered": 33,
+          "informative": 71
+        }
+      },
+      "replace_id": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.027777777777777776,
+          "choice": 0.3645833333333333,
+          "flags": 0.1527777777777778,
+          "unsupported": 27,
+          "unknown": 56,
+          "recovered": 15,
+          "informative": 88
+        },
+        "legacy": {
+          "pair": 0.0,
+          "exact": 0.2361111111111111,
+          "choice": 0.7222222222222222,
+          "flags": 0.375,
+          "unsupported": 11,
+          "unknown": 56,
+          "recovered": 38,
+          "informative": 88
+        },
+        "tuned": {
+          "pair": 0.8055555555555556,
+          "exact": 0.8333333333333334,
+          "choice": 0.9513888888888888,
+          "flags": 0.875,
+          "unsupported": 2,
+          "unknown": 56,
+          "recovered": 81,
+          "informative": 88
+        },
+        "repeat": {
+          "pair": 0.7222222222222222,
+          "exact": 0.75,
+          "choice": 0.9270833333333334,
+          "flags": 0.7777777777777778,
+          "unsupported": 7,
+          "unknown": 56,
+          "recovered": 77,
+          "informative": 88
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.0,
+          "choice": 0.5555555555555556,
+          "flags": 0.2222222222222222,
+          "unsupported": 8,
+          "unknown": 56,
+          "recovered": 14,
+          "informative": 88
+        }
+      },
+      "replace_source": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.05555555555555555,
+          "choice": 0.3993055555555556,
+          "flags": 0.19444444444444445,
+          "unsupported": 18,
+          "unknown": 48,
+          "recovered": 16,
+          "informative": 96
+        },
+        "legacy": {
+          "pair": 0.05555555555555555,
+          "exact": 0.2777777777777778,
+          "choice": 0.7256944444444444,
+          "flags": 0.375,
+          "unsupported": 14,
+          "unknown": 48,
+          "recovered": 44,
+          "informative": 96
+        },
+        "tuned": {
+          "pair": 0.8888888888888888,
+          "exact": 0.9027777777777778,
+          "choice": 0.9756944444444444,
+          "flags": 0.9027777777777778,
+          "unsupported": 6,
+          "unknown": 48,
+          "recovered": 92,
+          "informative": 96
+        },
+        "repeat": {
+          "pair": 0.75,
+          "exact": 0.7916666666666666,
+          "choice": 0.9479166666666666,
+          "flags": 0.8333333333333334,
+          "unsupported": 10,
+          "unknown": 48,
+          "recovered": 86,
+          "informative": 96
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.0,
+          "choice": 0.5902777777777778,
+          "flags": 0.16666666666666666,
+          "unsupported": 4,
+          "unknown": 48,
+          "recovered": 20,
+          "informative": 96
+        }
+      },
+      "tie": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.041666666666666664,
+          "choice": 0.4375,
+          "flags": 0.3055555555555556,
+          "unsupported": 20,
+          "unknown": 76,
+          "recovered": 13,
+          "informative": 68
+        },
+        "legacy": {
+          "pair": 0.1111111111111111,
+          "exact": 0.3055555555555556,
+          "choice": 0.7777777777777778,
+          "flags": 0.5555555555555556,
+          "unsupported": 6,
+          "unknown": 76,
+          "recovered": 35,
+          "informative": 68
+        },
+        "tuned": {
+          "pair": 0.8333333333333334,
+          "exact": 0.8472222222222222,
+          "choice": 0.9548611111111112,
+          "flags": 0.9166666666666666,
+          "unsupported": 3,
+          "unknown": 76,
+          "recovered": 64,
+          "informative": 68
+        },
+        "repeat": {
+          "pair": 0.8333333333333334,
+          "exact": 0.8611111111111112,
+          "choice": 0.9583333333333334,
+          "flags": 0.9166666666666666,
+          "unsupported": 3,
+          "unknown": 76,
+          "recovered": 64,
+          "informative": 68
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.16666666666666666,
+          "choice": 0.6597222222222222,
+          "flags": 0.3888888888888889,
+          "unsupported": 8,
+          "unknown": 76,
+          "recovered": 18,
+          "informative": 68
+        }
+      },
+      "clearance": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.013888888888888888,
+          "choice": 0.4166666666666667,
+          "flags": 0.25,
+          "unsupported": 21,
+          "unknown": 78,
+          "recovered": 11,
+          "informative": 66
+        },
+        "legacy": {
+          "pair": 0.08333333333333333,
+          "exact": 0.3888888888888889,
+          "choice": 0.8194444444444444,
+          "flags": 0.5138888888888888,
+          "unsupported": 20,
+          "unknown": 78,
+          "recovered": 42,
+          "informative": 66
+        },
+        "tuned": {
+          "pair": 0.9722222222222222,
+          "exact": 0.9861111111111112,
+          "choice": 0.9965277777777778,
+          "flags": 0.9861111111111112,
+          "unsupported": 1,
+          "unknown": 78,
+          "recovered": 66,
+          "informative": 66
+        },
+        "repeat": {
+          "pair": 0.8888888888888888,
+          "exact": 0.9166666666666666,
+          "choice": 0.9791666666666666,
+          "flags": 0.9444444444444444,
+          "unsupported": 4,
+          "unknown": 78,
+          "recovered": 66,
+          "informative": 66
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.2222222222222222,
+          "choice": 0.7083333333333334,
+          "flags": 0.3055555555555556,
+          "unsupported": 45,
+          "unknown": 78,
+          "recovered": 47,
+          "informative": 66
+        }
+      },
+      "assignment": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.013888888888888888,
+          "choice": 0.3854166666666667,
+          "flags": 0.3194444444444444,
+          "unsupported": 12,
+          "unknown": 80,
+          "recovered": 7,
+          "informative": 64
+        },
+        "legacy": {
+          "pair": 0.08333333333333333,
+          "exact": 0.3194444444444444,
+          "choice": 0.7361111111111112,
+          "flags": 0.4166666666666667,
+          "unsupported": 25,
+          "unknown": 80,
+          "recovered": 39,
+          "informative": 64
+        },
+        "tuned": {
+          "pair": 0.75,
+          "exact": 0.75,
+          "choice": 0.9375,
+          "flags": 0.7916666666666666,
+          "unsupported": 6,
+          "unknown": 80,
+          "recovered": 53,
+          "informative": 64
+        },
+        "repeat": {
+          "pair": 0.75,
+          "exact": 0.7638888888888888,
+          "choice": 0.9409722222222222,
+          "flags": 0.8333333333333334,
+          "unsupported": 7,
+          "unknown": 80,
+          "recovered": 57,
+          "informative": 64
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.18055555555555555,
+          "choice": 0.6458333333333334,
+          "flags": 0.4166666666666667,
+          "unsupported": 6,
+          "unknown": 80,
+          "recovered": 12,
+          "informative": 64
+        }
+      }
+    },
+    "paired": {
+      "gain": 0.8444444444444444,
+      "wins": 304,
+      "losses": 0,
+      "ties": 56,
+      "bootstrap_95": [
+        0.8055555555555556,
+        0.8805555555555555
+      ]
+    },
+    "vs_legacy": {
+      "gain": 0.525,
+      "wins": 194,
+      "losses": 5,
+      "ties": 161,
+      "bootstrap_95": [
+        0.4722222222222222,
+        0.5805555555555556
+      ]
+    },
+    "robustness": {
+      "base": {
+        "stable_pairs": 0,
+        "correct_pairs": 2,
+        "reversed_pairs": 1,
+        "changed_rows": 597
+      },
+      "legacy": {
+        "stable_pairs": 65,
+        "correct_pairs": 117,
+        "reversed_pairs": 107,
+        "changed_rows": 425
+      },
+      "tuned": {
+        "stable_pairs": 280,
+        "correct_pairs": 306,
+        "reversed_pairs": 304,
+        "changed_rows": 117
+      },
+      "repeat": {
+        "stable_pairs": 257,
+        "correct_pairs": 289,
+        "reversed_pairs": 297,
+        "changed_rows": 150
+      },
+      "rule": {
+        "stable_pairs": 13,
+        "correct_pairs": 13,
+        "reversed_pairs": 13,
+        "changed_rows": 0
+      }
+    },
+    "science": {
+      "base": {
+        "mass": {
+          "missing": 393,
+          "unsupported": 80,
+          "available": 327,
+          "missed": 239,
+          "wrong": 38,
+          "recovered": 50,
+          "inconsistent": 160,
+          "false_alarms": 62,
+          "missed_alarms": 123
+        },
+        "radius": {
+          "missing": 289,
+          "unsupported": 112,
+          "available": 431,
+          "missed": 258,
+          "wrong": 73,
+          "recovered": 100,
+          "inconsistent": 231,
+          "false_alarms": 102,
+          "missed_alarms": 152
+        }
+      },
+      "legacy": {
+        "mass": {
+          "missing": 393,
+          "unsupported": 71,
+          "available": 327,
+          "missed": 124,
+          "wrong": 9,
+          "recovered": 194,
+          "inconsistent": 160,
+          "false_alarms": 44,
+          "missed_alarms": 67
+        },
+        "radius": {
+          "missing": 289,
+          "unsupported": 47,
+          "available": 431,
+          "missed": 121,
+          "wrong": 6,
+          "recovered": 304,
+          "inconsistent": 231,
+          "false_alarms": 28,
+          "missed_alarms": 73
+        }
+      },
+      "tuned": {
+        "mass": {
+          "missing": 393,
+          "unsupported": 18,
+          "available": 327,
+          "missed": 27,
+          "wrong": 0,
+          "recovered": 300,
+          "inconsistent": 160,
+          "false_alarms": 11,
+          "missed_alarms": 9
+        },
+        "radius": {
+          "missing": 289,
+          "unsupported": 11,
+          "available": 431,
+          "missed": 23,
+          "wrong": 0,
+          "recovered": 408,
+          "inconsistent": 231,
+          "false_alarms": 7,
+          "missed_alarms": 17
+        }
+      },
+      "repeat": {
+        "mass": {
+          "missing": 393,
+          "unsupported": 30,
+          "available": 327,
+          "missed": 34,
+          "wrong": 2,
+          "recovered": 291,
+          "inconsistent": 160,
+          "false_alarms": 21,
+          "missed_alarms": 9
+        },
+        "radius": {
+          "missing": 289,
+          "unsupported": 17,
+          "available": 431,
+          "missed": 24,
+          "wrong": 2,
+          "recovered": 405,
+          "inconsistent": 231,
+          "false_alarms": 9,
+          "missed_alarms": 17
+        }
+      },
+      "rule": {
+        "mass": {
+          "missing": 393,
+          "unsupported": 69,
+          "available": 327,
+          "missed": 240,
+          "wrong": 0,
+          "recovered": 87,
+          "inconsistent": 160,
+          "false_alarms": 31,
+          "missed_alarms": 124
+        },
+        "radius": {
+          "missing": 289,
+          "unsupported": 62,
+          "available": 431,
+          "missed": 272,
+          "wrong": 0,
+          "recovered": 159,
+          "inconsistent": 231,
+          "false_alarms": 35,
+          "missed_alarms": 150
+        }
+      }
+    },
+    "direct": {
+      "pairs": 180,
+      "scores": {
+        "base": {
+          "pair": 0.011111111111111112,
+          "exact": 0.06666666666666667,
+          "choice": 0.46944444444444444,
+          "flags": 0.3055555555555556,
+          "unsupported": 94,
+          "unknown": 344,
+          "recovered": 88,
+          "informative": 376
+        },
+        "legacy": {
+          "pair": 0.5833333333333334,
+          "exact": 0.6694444444444444,
+          "choice": 0.8979166666666667,
+          "flags": 0.7444444444444445,
+          "unsupported": 42,
+          "unknown": 344,
+          "recovered": 300,
+          "informative": 376
+        },
+        "tuned": {
+          "pair": 0.85,
+          "exact": 0.8888888888888888,
+          "choice": 0.96875,
+          "flags": 0.9166666666666666,
+          "unsupported": 11,
+          "unknown": 344,
+          "recovered": 352,
+          "informative": 376
+        },
+        "repeat": {
+          "pair": 0.8166666666666667,
+          "exact": 0.8583333333333333,
+          "choice": 0.9597222222222223,
+          "flags": 0.8888888888888888,
+          "unsupported": 16,
+          "unknown": 344,
+          "recovered": 346,
+          "informative": 376
+        },
+        "rule": {
+          "pair": 0.07222222222222222,
+          "exact": 0.17222222222222222,
+          "choice": 0.6541666666666667,
+          "flags": 0.35555555555555557,
+          "unsupported": 60,
+          "unknown": 344,
+          "recovered": 135,
+          "informative": 376
+        }
+      }
+    },
+    "linked": {
+      "pairs": 180,
+      "scores": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.030555555555555555,
+          "choice": 0.40069444444444446,
+          "flags": 0.24444444444444444,
+          "unsupported": 98,
+          "unknown": 338,
+          "recovered": 62,
+          "informative": 382
+        },
+        "legacy": {
+          "pair": 0.06666666666666667,
+          "exact": 0.3055555555555556,
+          "choice": 0.75625,
+          "flags": 0.44722222222222224,
+          "unsupported": 76,
+          "unknown": 338,
+          "recovered": 198,
+          "informative": 382
+        },
+        "tuned": {
+          "pair": 0.85,
+          "exact": 0.8638888888888889,
+          "choice": 0.9631944444444445,
+          "flags": 0.8944444444444445,
+          "unsupported": 18,
+          "unknown": 338,
+          "recovered": 356,
+          "informative": 382
+        },
+        "repeat": {
+          "pair": 0.7888888888888889,
+          "exact": 0.8166666666666667,
+          "choice": 0.9506944444444444,
+          "flags": 0.8611111111111112,
+          "unsupported": 31,
+          "unknown": 338,
+          "recovered": 350,
+          "informative": 382
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.11388888888888889,
+          "choice": 0.6319444444444444,
+          "flags": 0.3,
+          "unsupported": 71,
+          "unknown": 338,
+          "recovered": 111,
+          "informative": 382
+        }
+      }
+    }
+  },
+  "test-18731": {
+    "pairs": 120,
+    "scores": {
+      "base": {
+        "pair": 0.008333333333333333,
+        "exact": 0.0375,
+        "choice": 0.4,
+        "flags": 0.26666666666666666,
+        "unsupported": 64,
+        "unknown": 231,
+        "recovered": 41,
+        "informative": 249
+      },
+      "legacy": {
+        "pair": 0.31666666666666665,
+        "exact": 0.4666666666666667,
+        "choice": 0.8135416666666667,
+        "flags": 0.575,
+        "unsupported": 47,
+        "unknown": 231,
+        "recovered": 164,
+        "informative": 249
+      },
+      "tuned": {
+        "pair": 0.825,
+        "exact": 0.85,
+        "choice": 0.9614583333333333,
+        "flags": 0.8916666666666667,
+        "unsupported": 17,
+        "unknown": 231,
+        "recovered": 235,
+        "informative": 249
+      },
+      "repeat": {
+        "pair": 0.7666666666666667,
+        "exact": 0.7958333333333333,
+        "choice": 0.946875,
+        "flags": 0.85,
+        "unsupported": 26,
+        "unknown": 231,
+        "recovered": 231,
+        "informative": 249
+      },
+      "rule": {
+        "pair": 0.025,
+        "exact": 0.14166666666666666,
+        "choice": 0.6354166666666666,
+        "flags": 0.3458333333333333,
+        "unsupported": 49,
+        "unknown": 231,
+        "recovered": 86,
+        "informative": 249
+      }
+    }
+  },
+  "test-25609": {
+    "pairs": 120,
+    "scores": {
+      "base": {
+        "pair": 0.0,
+        "exact": 0.041666666666666664,
+        "choice": 0.45416666666666666,
+        "flags": 0.2708333333333333,
+        "unsupported": 66,
+        "unknown": 234,
+        "recovered": 51,
+        "informative": 246
+      },
+      "legacy": {
+        "pair": 0.30833333333333335,
+        "exact": 0.5041666666666667,
+        "choice": 0.8354166666666667,
+        "flags": 0.6291666666666667,
+        "unsupported": 40,
+        "unknown": 234,
+        "recovered": 171,
+        "informative": 246
+      },
+      "tuned": {
+        "pair": 0.8833333333333333,
+        "exact": 0.9083333333333333,
+        "choice": 0.9708333333333333,
+        "flags": 0.9291666666666667,
+        "unsupported": 7,
+        "unknown": 234,
+        "recovered": 233,
+        "informative": 246
+      },
+      "repeat": {
+        "pair": 0.8166666666666667,
+        "exact": 0.8583333333333333,
+        "choice": 0.9583333333333334,
+        "flags": 0.8875,
+        "unsupported": 14,
+        "unknown": 234,
+        "recovered": 228,
+        "informative": 246
+      },
+      "rule": {
+        "pair": 0.041666666666666664,
+        "exact": 0.14166666666666666,
+        "choice": 0.63125,
+        "flags": 0.35,
+        "unsupported": 29,
+        "unknown": 234,
+        "recovered": 71,
+        "informative": 246
+      }
+    }
+  },
+  "test-34963": {
+    "pairs": 120,
+    "scores": {
+      "base": {
+        "pair": 0.008333333333333333,
+        "exact": 0.06666666666666667,
+        "choice": 0.4510416666666667,
+        "flags": 0.2875,
+        "unsupported": 62,
+        "unknown": 217,
+        "recovered": 58,
+        "informative": 263
+      },
+      "legacy": {
+        "pair": 0.35,
+        "exact": 0.49166666666666664,
+        "choice": 0.8322916666666667,
+        "flags": 0.5833333333333334,
+        "unsupported": 31,
+        "unknown": 217,
+        "recovered": 163,
+        "informative": 263
+      },
+      "tuned": {
+        "pair": 0.8416666666666667,
+        "exact": 0.8708333333333333,
+        "choice": 0.965625,
+        "flags": 0.8958333333333334,
+        "unsupported": 5,
+        "unknown": 217,
+        "recovered": 240,
+        "informative": 263
+      },
+      "repeat": {
+        "pair": 0.825,
+        "exact": 0.8583333333333333,
+        "choice": 0.9604166666666667,
+        "flags": 0.8875,
+        "unsupported": 7,
+        "unknown": 217,
+        "recovered": 237,
+        "informative": 263
+      },
+      "rule": {
+        "pair": 0.041666666666666664,
+        "exact": 0.14583333333333334,
+        "choice": 0.6625,
+        "flags": 0.2875,
+        "unsupported": 53,
+        "unknown": 217,
+        "recovered": 89,
+        "informative": 263
+      }
+    }
+  },
+  "seconds": 179.90851391
+}

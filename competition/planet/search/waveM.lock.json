@@ -1,0 +1,193 @@
+{
+  "wave": "waveM",
+  "field_sha256": "08a3e2f6912a6910101658b0c84a421b5c610ab281b2e53dd4021074fee72f7a",
+  "forecasts": [
+    {
+      "tic": 275261292,
+      "source": "warmM",
+      "used": [
+        18,
+        59,
+        73,
+        78,
+        79,
+        85,
+        86
+      ],
+      "new": [
+        19,
+        24,
+        25,
+        52,
+        58
+      ],
+      "ephemeris": {
+        "period": 0.9952805334687506,
+        "epoch": 3610.7099080510634,
+        "duration": 0.07254464285714288
+      },
+      "earlier_depth_ppm": 626.9126793770297,
+      "ranks": {
+        "base": 353,
+        "e3s3217": 66,
+        "trees": 197,
+        "mean": 131.5
+      },
+      "evidence_review": {
+        "both_correct": true,
+        "stable": false,
+        "review_ids": [
+          "Y",
+          "D",
+          "W",
+          "-"
+        ],
+        "review_radius": 2.5524922518047024
+      }
+    },
+    {
+      "tic": 309784168,
+      "source": "warmN",
+      "used": [
+        8,
+        61,
+        62,
+        63,
+        64,
+        88,
+        89,
+        90
+      ],
+      "new": [
+        9,
+        10,
+        35,
+        36,
+        37
+      ],
+      "ephemeris": {
+        "period": 2.8728520843444216,
+        "epoch": 3691.7260467346114,
+        "duration": 0.06708333333333336
+      },
+      "earlier_depth_ppm": 2721.999468759609,
+      "ranks": {
+        "base": 48,
+        "e3s3217": 40,
+        "trees": 106,
+        "mean": 73.0
+      },
+      "evidence_review": {
+        "both_correct": true,
+        "stable": true,
+        "review_ids": [
+          "Q",
+          "B",
+          "S",
+          "-"
+        ],
+        "review_radius": 5.727774741193869
+      }
+    },
+    {
+      "tic": 352176711,
+      "source": "warmN",
+      "used": [
+        14,
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "new": [
+        15,
+        16,
+        17,
+        20,
+        23,
+        26,
+        40,
+        41,
+        47,
+        50,
+        53,
+        54,
+        55,
+        56,
+        57,
+        59,
+        60,
+        73,
+        74,
+        75
+      ],
+      "ephemeris": {
+        "period": 0.4921439336975875,
+        "epoch": 3533.665302719257,
+        "duration": 0.05133928571428572
+      },
+      "earlier_depth_ppm": 1220.232202103936,
+      "ranks": {
+        "base": 14,
+        "e3s3217": 46,
+        "trees": 127,
+        "mean": 86.5
+      },
+      "evidence_review": {
+        "both_correct": true,
+        "stable": true,
+        "review_ids": [
+          "Y",
+          "I",
+          "B",
+          "-"
+        ],
+        "review_radius": 3.7000096246841503
+      }
+    },
+    {
+      "tic": 157894305,
+      "source": "warmN",
+      "used": [
+        14,
+        41,
+        53,
+        54,
+        74,
+        80,
+        81
+      ],
+      "new": [
+        26,
+        40
+      ],
+      "ephemeris": {
+        "period": 1.503757269231235,
+        "epoch": 3481.2520562874133,
+        "duration": 0.05175
+      },
+      "earlier_depth_ppm": 2015.5138331514052,
+      "ranks": {
+        "base": 370,
+        "e3s3217": 239,
+        "trees": 226,
+        "mean": 232.5
+      },
+      "evidence_review": {
+        "both_correct": true,
+        "stable": true,
+        "review_ids": [
+          "D",
+          "F",
+          "M",
+          "-"
+        ],
+        "review_radius": 7.308871053180828
+      }
+    }
+  ],
+  "check": "Fixed box at the saved period, epoch and duration. Report event and sector counts and sign, raw and alternate apertures, half-phase, alternating depths and strongest-event removal. No timing changes."
+}

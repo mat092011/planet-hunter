@@ -1,0 +1,76 @@
+{
+  "targets": [
+    {
+      "tic": 337352382,
+      "branch": "warmN",
+      "old": [
+        93,
+        66,
+        39,
+        13
+      ],
+      "prediction": {
+        "period": 8.539961168915045,
+        "duration": 0.15683672754751052,
+        "ingress_fraction": 0.35256155799623434,
+        "depth_ppm": 1702.579902908171,
+        "epoch": 2846.1202837884844
+      },
+      "fit": "b2cbd04eef406f63c374b42b010cb2f17a840d89c864e08bcff3c367148e11d4",
+      "warnings": [],
+      "visits": [
+        {
+          "tic": 337352382,
+          "sector": 104,
+          "camera": 1,
+          "ccd": 4,
+          "ra_obj": 270.437866058,
+          "dec_obj": -48.6640947477
+        }
+      ]
+    },
+    {
+      "tic": 379470110,
+      "branch": "warmM",
+      "old": [
+        93,
+        67,
+        66,
+        13
+      ],
+      "prediction": {
+        "period": 0.8907442079744645,
+        "duration": 0.09036086294986831,
+        "ingress_fraction": 0.42882097515508777,
+        "depth_ppm": 4130.728950792079,
+        "epoch": 2921.5213064142386
+      },
+      "fit": "376da893b7ed63675414494f9045d7799adb918a4e683d05099052d4edbf040a",
+      "warnings": [
+        "longer_than_circular_envelope"
+      ],
+      "visits": [
+        {
+          "tic": 379470110,
+          "sector": 103,
+          "camera": 2,
+          "ccd": 2,
+          "ra_obj": 284.213676696,
+          "dec_obj": -56.6025544673
+        },
+        {
+          "tic": 379470110,
+          "sector": 104,
+          "camera": 1,
+          "ccd": 1,
+          "ra_obj": 284.213676696,
+          "dec_obj": -56.6025544673
+        }
+      ],
+      "discovery_not_in_fit": [
+        94
+      ]
+    }
+  ],
+  "method": "No adjustment. Extract full-frame pixels in these additional sectors using the previously fixed clocks. Use pixels_cube and pixels_stack for the 2.25 pixel aperture, signed sector depths and source location."
+}

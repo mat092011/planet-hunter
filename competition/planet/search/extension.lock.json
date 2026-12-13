@@ -1,0 +1,11 @@
+{
+  "eligible": 103766,
+  "excluded": 632328,
+  "files": {
+    "extension.jobs.json": "c7d0e5600575180b6879b64bb0132a4fc4f718accd7222ee4183a6e73a75cdff",
+    "extension.json": "319437eb312625e08be88b0094908a1939b79360dc4ec091054814539111361a"
+  },
+  "input": "366128c88bb4820b7e81303e522f8beb4a46bf5bb7c4e3d918cd546d7ea903e0",
+  "requested_visits": 383746,
+  "selected": 72000
+}

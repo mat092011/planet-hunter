@@ -1,0 +1,44 @@
+{
+  "addition": {
+    "questions": 20,
+    "base": 20,
+    "tuned": 20,
+    "lost": 0,
+    "gained": 0
+  },
+  "lookup": {
+    "questions": 20,
+    "base": 20,
+    "tuned": 20,
+    "lost": 0,
+    "gained": 0
+  },
+  "median": {
+    "questions": 20,
+    "base": 13,
+    "tuned": 16,
+    "lost": 1,
+    "gained": 4
+  },
+  "calendar": {
+    "questions": 20,
+    "base": 20,
+    "tuned": 20,
+    "lost": 0,
+    "gained": 0
+  },
+  "letters": {
+    "questions": 20,
+    "base": 18,
+    "tuned": 18,
+    "lost": 0,
+    "gained": 0
+  },
+  "total": {
+    "questions": 100,
+    "base": 91,
+    "tuned": 94,
+    "lost": 1,
+    "gained": 4
+  }
+}

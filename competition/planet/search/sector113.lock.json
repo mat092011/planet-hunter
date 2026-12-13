@@ -1,0 +1,35 @@
+{
+  "tic": 178870190,
+  "sector": 113,
+  "camera": 1,
+  "ccd": 3,
+  "ra": 151.23280643,
+  "dec": -3.01216502076,
+  "schedule": "https://tess.mit.edu/observations/sector-113/",
+  "prior_sectors": [
+    8,
+    35,
+    62,
+    89
+  ],
+  "prior_sha256": {
+    "89": "b8a71ab90d9e5151c44148c8b409f10af9509531e7a3efdfde6cab7c37e2ce11",
+    "62": "43c10563f20f6d8492c525d0483c5be0e20a7819ee6f4b2ba8a2231d2cf1bbc1",
+    "35": "0b37590b1f665aa999f870de47894ea871df296feb9965a481284a19b0f58212",
+    "8": "203dd2214fc17c002760bae204f63a4f04138d053fe1631b123cfa9f92be84a7"
+  },
+  "fit": {
+    "period": 9.897960578508657,
+    "epoch": 3722.490958711322,
+    "duration": 0.1474552974134523,
+    "ingress_fraction": 0.13033278658360764
+  },
+  "blended_reference_ppm": 590.955090755513,
+  "cycle_btjd": {
+    "71": 4425.246159785436,
+    "72": 4435.144120363945,
+    "73": 4445.042080942454
+  },
+  "extraction": "aperture.remeasure, 2.1-pixel radius, direct images",
+  "rule": "At least two covered events, mean loss >= 3 times max(white, event SEM, phase scale), positive loss without deepest and mean between half and twice reference. No refit. Use 1.35 and 2.85 px as diagnostics only."
+}

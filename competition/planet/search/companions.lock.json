@@ -1,0 +1,18 @@
+{
+  "toi.csv": "5be485da08dec7b78828c26281430bc9a299f9e53ad1b1f5eab924f5a21ddce6",
+  "roster.json": "94380561d570191aa7af0f8ad6bcb3f0e71dc31c2c8d7fc9b0c5a8d732552929",
+  "patterns.json": "7fc159d8c8ba304c3de38311247868360ae77135b7f6189b5c12ac002ba943d6",
+  "systems": 1578,
+  "controls": {
+    "n": 77,
+    "sha256": "1828b7e58adbf6acbd29d03091b2eb304dec9c72be4db09c187dff3039bfba52"
+  },
+  "reference": {
+    "n": 77,
+    "sha256": "ac35b2d6e55e45ea392a47a66ca8deb63a459d5f5f7f9f3c05decd3dc8df72d7"
+  },
+  "residual": {
+    "n": 1501,
+    "sha256": "8fd90248b13fca6710121f086294d1f945ecdbddff9cb832a4f7a2082fd29cde"
+  }
+}

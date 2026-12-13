@@ -1,0 +1,22 @@
+{
+  "dataset": "6d4e39ae4722ad7e4d606ab83bfd6473f8d17b53",
+  "model": "c52a48d5630aebe8cec6dc16add3841ada9e9a4e",
+  "new": {
+    "same_8219": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "aceefeba1198a3a7554de1688bf9bede93f38a7aa46b8ff9f16fe3481c08fd09"
+    },
+    "distant_8219": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "b3a12c2469588e7cf7b1eee74387e76816c7c017c1a3121f5470c4308bcf29ce"
+    },
+    "distant_14557": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "b198a086a5fe6bc7722b33e4aacd9288b57037cbefaecd06c2f4cc789210c98c"
+    },
+    "same_14557": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "62ae10dd7a7f793b880f6c2a3c49d6f9373429b9dc1b92398ff3d4e1824f9a54"
+    }
+  }
+}

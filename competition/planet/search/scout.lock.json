@@ -1,0 +1,16 @@
+{
+  "implementation": "fd778fe4",
+  "selected": "e3s3217",
+  "repeat": "e3s5437",
+  "test_count": 255,
+  "sha256": {
+    "train.json": "82205b1a1582c914f3fc690d8a3c10d1e9c6d320ba29a882b816189eb067f7c6",
+    "roster.json": "94380561d570191aa7af0f8ad6bcb3f0e71dc31c2c8d7fc9b0c5a8d732552929",
+    "observed.jsonl": "063a9598a82d208b7325b612654ced52e94e69590ba482b5adeb6d4d529b3b91",
+    "dev.raw.json": "94e4ddd4d45596901d00ff309520da4bb3d32491909540d485cdd5de2b8e7f48",
+    "dev.metrics.json": "059da5960f1f9e7a7af2356b0d52f10579018cc61556ed67049ce44eade009fa",
+    "test.json": "85a9cdca1575d9b79019670b332db0ad02669b917fd27c7d5465c60d50cefc13",
+    "test.vectors.json": "5e9ac39d71f0e4c2bf45044772311ddf51452f7d04ef4c34563b6979cf52366e",
+    "e3s3217/adapter_model.safetensors": "1a09a4e0c3ab32315df3a8f237e4e7cd49126066155727a55eb13725ef69d729"
+  }
+}

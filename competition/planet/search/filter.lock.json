@@ -1,0 +1,46 @@
+{
+  "code": {
+    "scout_fit.py": "5ae5d428d1a1a6c22a155ef784fd6f0d2a87d2c5e1add58bf76a4999850f5d50",
+    "scout_predict.py": "742d9254d6ddad427f12081fb97a3f5783f4fb0d391f66cad0e75cfc56e6a60d",
+    "scout_text.py": "7133b382c69a43445ae9a79a9ffbe7abc5647851fdd3ba0a103c20d4fe6d887a",
+    "screen.lock.json": "e2b30ea9ad4c417ffc41dfaf505f8cccdcc6dd98cc3fa5e7804789b8e064d81c",
+    "screen_rank.py": "258df5b655b92f365ec730e0c74787029bfd362f78f1b4e03da8bf9a871b70b0"
+  },
+  "controls": {
+    "blend": {
+      "eligible": 1157,
+      "input": 1500,
+      "matched": 298,
+      "searched": 1500
+    },
+    "planet": {
+      "eligible": 2686,
+      "input": 3000,
+      "matched": 2126,
+      "searched": 3000
+    },
+    "quiet": {
+      "eligible": 1018,
+      "input": 1500,
+      "matched": 0,
+      "searched": 1500
+    }
+  },
+  "counts": {
+    "eligible": 4861,
+    "requested": 6000,
+    "searched": 6000,
+    "visit_errors": 1284
+  },
+  "epochs": 3,
+  "hashes": {
+    "e3s3217/adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+    "e3s3217/adapter_model.safetensors": "3dccf2d0f77302d7435ded40e24f3fddbf62b1064ab53f777c4e0bb301fda7c6",
+    "learn.json": "b4b9162bbf7f370b6351a2581f38038ca487ab5236f6594b1def82c8c736e5f0",
+    "learn.source.json": "7c5ee42a0c28080870d9ebfbec47ac6ed8310036795e9f26fa8c27fe960d90b8"
+  },
+  "part": "learn",
+  "seed": 3217,
+  "source": "train-0-6000.jsonl",
+  "source_sha256": "97a1a9f17123fe0f34e299d5533248bfb87b01a2b7498d66cde35ce078146ba1"
+}

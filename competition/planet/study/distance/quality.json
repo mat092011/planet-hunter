@@ -1,0 +1,140 @@
+{
+  "training_counts": {
+    "D": 1600,
+    "Varied": 15360,
+    "same": 7680,
+    "distant": 7680
+  },
+  "sets": {
+    "first_survey": {
+      "rows": 720,
+      "unique_normalized_notes": 1749,
+      "identical_normalized_notes": 0,
+      "distinct_five_word_spans": 2651,
+      "shared_five_word_spans": 119,
+      "median_best_jaccard": 0.04838709677419355,
+      "maximum_best_jaccard": 0.07446808510638298
+    },
+    "first_field": {
+      "rows": 40,
+      "unique_normalized_notes": 180,
+      "identical_normalized_notes": 0,
+      "distinct_five_word_spans": 1419,
+      "shared_five_word_spans": 43,
+      "median_best_jaccard": 0.04279176201372997,
+      "maximum_best_jaccard": 0.061224489795918366
+    },
+    "order_authored": {
+      "rows": 120,
+      "unique_normalized_notes": 459,
+      "identical_normalized_notes": 0,
+      "distinct_five_word_spans": 5769,
+      "shared_five_word_spans": 106,
+      "median_best_jaccard": 0.03546099290780142,
+      "maximum_best_jaccard": 0.09009009009009009
+    },
+    "order_survey": {
+      "rows": 240,
+      "unique_normalized_notes": 716,
+      "identical_normalized_notes": 0,
+      "distinct_five_word_spans": 1675,
+      "shared_five_word_spans": 87,
+      "median_best_jaccard": 0.04716981132075472,
+      "maximum_best_jaccard": 0.07027027027027027
+    },
+    "lumen": {
+      "rows": 32,
+      "unique_normalized_notes": 144,
+      "identical_normalized_notes": 0,
+      "distinct_five_word_spans": 1802,
+      "shared_five_word_spans": 51,
+      "median_best_jaccard": 0.03595795685045178,
+      "maximum_best_jaccard": 0.05405405405405406
+    },
+    "mica": {
+      "rows": 32,
+      "unique_normalized_notes": 144,
+      "identical_normalized_notes": 0,
+      "distinct_five_word_spans": 2080,
+      "shared_five_word_spans": 49,
+      "median_best_jaccard": 0.034092009685230025,
+      "maximum_best_jaccard": 0.04522613065326633
+    },
+    "opal": {
+      "rows": 32,
+      "unique_normalized_notes": 144,
+      "identical_normalized_notes": 0,
+      "distinct_five_word_spans": 2005,
+      "shared_five_word_spans": 59,
+      "median_best_jaccard": 0.04267425320056899,
+      "maximum_best_jaccard": 0.05555555555555555
+    },
+    "vale": {
+      "rows": 32,
+      "unique_normalized_notes": 144,
+      "identical_normalized_notes": 0,
+      "distinct_five_word_spans": 2083,
+      "shared_five_word_spans": 42,
+      "median_best_jaccard": 0.028294334271140694,
+      "maximum_best_jaccard": 0.04395604395604396
+    },
+    "same": {
+      "rows": 256,
+      "unique_normalized_notes": 1082,
+      "identical_normalized_notes": 0,
+      "distinct_five_word_spans": 3572,
+      "shared_five_word_spans": 82,
+      "median_best_jaccard": 0.03773584905660377,
+      "maximum_best_jaccard": 0.05583756345177665
+    },
+    "distant": {
+      "rows": 256,
+      "unique_normalized_notes": 1101,
+      "identical_normalized_notes": 0,
+      "distinct_five_word_spans": 3504,
+      "shared_five_word_spans": 82,
+      "median_best_jaccard": 0.03773584905660377,
+      "maximum_best_jaccard": 0.05583756345177665
+    },
+    "survey": {
+      "rows": 240,
+      "unique_normalized_notes": 733,
+      "identical_normalized_notes": 0,
+      "distinct_five_word_spans": 1684,
+      "shared_five_word_spans": 94,
+      "median_best_jaccard": 0.04696411128966191,
+      "maximum_best_jaccard": 0.07065217391304347
+    }
+  },
+  "completion_targets": {
+    "collator": "DataCollatorForCompletionOnlyLM",
+    "marker_ids": [
+      200006,
+      173781,
+      200005,
+      17196,
+      200008
+    ],
+    "eos_id": 200002,
+    "sets": {
+      "same": {
+        "source_sha256": "a40e7a154ea1ff6c7b545650e0985e0dee2ac27581a9ac8df8b6295424197157",
+        "rows": 15360,
+        "attention_tokens": 6031893,
+        "loss_tokens": 153600
+      },
+      "distant": {
+        "source_sha256": "8ce7f078bfe6034d53dd9cca4392b967f594c2f64e9ef931292813ac0e0470f1",
+        "rows": 15360,
+        "attention_tokens": 6031829,
+        "loss_tokens": 153600
+      },
+      "varied": {
+        "source_sha256": "ff334fa7bcbd3b382e0846d187f57e0ec0671f1ba3f21f18056fa1acc482a4e3",
+        "rows": 15360,
+        "attention_tokens": 5023749,
+        "loss_tokens": 153600
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "all": {
+    "methods": {
+      "base": {
+        "ap": 0.6092189014147316,
+        "auroc": 0.6025444646098004,
+        "top100": 69,
+        "top20": 16
+      },
+      "e3s3217": {
+        "ap": 0.799515142355323,
+        "auroc": 0.7956261343012705,
+        "top100": 90,
+        "top20": 19
+      },
+      "snr": {
+        "ap": 0.7632460436697763,
+        "auroc": 0.7110453720508166,
+        "top100": 93,
+        "top20": 20
+      },
+      "trees": {
+        "ap": 0.8288084031682736,
+        "auroc": 0.8070417422867514,
+        "top100": 94,
+        "top20": 20
+      }
+    },
+    "n": 1051,
+    "planets": 551
+  },
+  "detections": {
+    "insufficient": 15,
+    "searched": 1256
+  },
+  "excluded": {
+    "radius": 270,
+    "single_visit": 359
+  },
+  "in_range": {
+    "methods": {
+      "base": {
+        "ap": 0.7039634224653093,
+        "auroc": 0.5984517189079879,
+        "top100": 73,
+        "top20": 17
+      },
+      "e3s3217": {
+        "ap": 0.8488656117653375,
+        "auroc": 0.7911526794742165,
+        "top100": 87,
+        "top20": 20
+      },
+      "snr": {
+        "ap": 0.7956201744845163,
+        "auroc": 0.6710945399393327,
+        "top100": 88,
+        "top20": 20
+      },
+      "trees": {
+        "ap": 0.8851117377431763,
+        "auroc": 0.818061172901921,
+        "top100": 95,
+        "top20": 19
+      }
+    },
+    "n": 583,
+    "planets": 368
+  },
+  "model": "3dccf2d0f77302d7435ded40e24f3fddbf62b1064ab53f777c4e0bb301fda7c6",
+  "parent": 1900,
+  "prior": "56a6b49f5392c0c7e0ef5fa06749dd2f7f8cc5b398a4abdb4cec57627bae52c5",
+  "rates": {
+    "F": {
+      "eligible": 565,
+      "input": 613,
+      "insufficient": 9,
+      "matched": 500,
+      "searched": 604
+    },
+    "P": {
+      "eligible": 588,
+      "input": 658,
+      "insufficient": 6,
+      "matched": 551,
+      "searched": 652
+    }
+  },
+  "retained": 1271
+}

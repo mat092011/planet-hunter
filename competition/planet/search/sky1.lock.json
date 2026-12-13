@@ -1,0 +1,48 @@
+{
+  "controls": {
+    "sky": {
+      "eligible": 3309,
+      "input": 5000,
+      "searched": 5000
+    }
+  },
+  "counts": {
+    "eligible": 3309,
+    "requested": 5000,
+    "searched": 5000,
+    "visit_errors": 681
+  },
+  "first_twenty": [
+    842890254,
+    121658841,
+    404218058,
+    219364896,
+    284345288,
+    311925653,
+    348795914,
+    398356400,
+    141867627,
+    307087051,
+    31817859,
+    31942367,
+    288391042,
+    317597579,
+    164552629,
+    219115017,
+    416401346,
+    229738891,
+    294208238,
+    286098292
+  ],
+  "hashes": {
+    "checks.json": "361b4db87394c0c6c3a61b035eb58034db43e1aa3d9ea6243c26f2f594244867",
+    "leads.json": "c4026effa694e93eb612565729ddf1dd5166b5f0e413f76e5a961907c597a884",
+    "predictions.json": "3fb5bcb678379fe7e9d0531e237a84019a15596833df1468db295352a1753c02",
+    "source.json": "7c558f4bb33cebdfba71df30d4f9fa23cc4a8753c2565b680585defdc1cd98e7"
+  },
+  "model": "3dccf2d0f77302d7435ded40e24f3fddbf62b1064ab53f777c4e0bb301fda7c6",
+  "output": "6c29075f052b3774d08dc7097544269e77ad801646d60bbd1781e135a2fae58b",
+  "part": "sky1",
+  "source": "survey-0-5000.jsonl",
+  "source_sha256": "f855d3e996cb63f37d1e9071b85f5d1e753d80da1142f59d413c7072c9f042ed"
+}

@@ -1,0 +1,53 @@
+{
+  "wave": "waveJ",
+  "field_sha256": "bbcf347d9da485c6b7e8b6da255e3144d9e81c26643e90b894d2d3352b8f071e",
+  "forecasts": [
+    {
+      "tic": 233290468,
+      "source": "warmH",
+      "used": [
+        14,
+        75,
+        76,
+        77,
+        81,
+        82,
+        83,
+        84
+      ],
+      "new": [
+        16,
+        41,
+        54,
+        55,
+        56,
+        57,
+        74
+      ],
+      "ephemeris": {
+        "period": 5.4362724554184165,
+        "epoch": 3534.9458975110438,
+        "duration": 0.11294642857142857
+      },
+      "earlier_depth_ppm": 554.7735157915291,
+      "ranks": {
+        "base": 84,
+        "e3s3217": 55,
+        "trees": 34,
+        "mean": 44.5
+      },
+      "evidence_review": {
+        "both_correct": true,
+        "stable": true,
+        "review_ids": [
+          "F",
+          "G",
+          "S",
+          "-"
+        ],
+        "review_radius": 2.9577958188644793
+      }
+    }
+  ],
+  "check": "Fixed box at the saved period, epoch and duration. Report event and sector counts and sign, raw and alternate apertures, half-phase, alternating depths and strongest-event removal. No timing changes."
+}

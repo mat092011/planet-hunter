@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1119">
+  <title>Decision placement · Planet Hunter</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="distance.css">
+  <script defer src="distance.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html">← Planet Hunter</a>
+      <nav aria-label="Page"><a href="#results">Scores</a><a href="#logs">Logs</a><a href="#method">Method</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="overview">
+      <div>
+        <div class="eyebrow">White Circle Halo Competition &nbsp; / &nbsp; Follow-up 02</div>
+        <h1>Where does the ruling belong?</h1>
+        <p class="lead">A note about a star can settle which velocity measurement counts.
+          We moved the deciding sentence in training, then tested both approaches on
+          64 new pairs of fictional observing logs.</p>
+        <p>@@FINDING@@</p>
+        <a href="#logs">Inspect the letters each model chose ↓</a>
+      </div>
+      <figure class="estimate">
+        <figcaption>Change in pairs solved</figcaption>
+        <p class="magnitude" id="effect">@@DELTA@@</p>
+        <p class="small">percentage points, other group minus same group</p>
+        <div class="line" aria-hidden="true">
+          <div class="zero"></div><div class="range" id="range"></div><div class="dot" id="point"></div>
+        </div>
+        <div class="axis small" aria-hidden="true">
+          <span id="low"></span><span>0</span><span id="high"></span>
+        </div>
+        <p id="interval">@@LIMITS@@</p>
+        <p class="small">Both training seeds, resampling whole pairs within each author. A positive change favors putting the ruling in another group.</p>
+      </figure>
+    </section>
+    <noscript><p>Enable JavaScript for the recorded choices. No model runs on this page.</p></noscript>
+    <section id="results">
+      <div class="eyebrow">01 &nbsp; / &nbsp; Eight choices per pair</div>
+      <h2>Which skills carry over?</h2>
+      <p class="intro-text">The selected model from the <a href="index.html#results">original study</a> is still Varied.
+        These four new fits test one change in the training data.
+        Compare them on new prose and two controls. The inspector below follows your selection.</p>
+      <div class="tools">
+        <label>Evidence set
+          <select id="group">
+            <option value="authored">Four authors · 64 pairs</option>
+            <option value="same">Control · same group · 128</option>
+            <option value="distant">Control · other group · 128</option>
+            <option value="survey">Survey control · 120 pairs</option>
+          </select>
+        </label>
+        <label>Training seed
+          <select id="seed">
+            <option value="8219">8219 · first fits</option>
+            <option value="14557">14557 · repeats</option>
+          </select>
+        </label>
+      </div>
+      <div class="columns">
+        <div>
+          <table>
+            <caption id="caption">Original order</caption>
+            <thead><tr>
+              <th scope="col">Training</th><th scope="col">Pairs</th><th scope="col">Both orders</th>
+              <th scope="col">Exact estimates</th><th scope="col">Unsupported</th>
+            </tr></thead>
+            <tbody id="scores"></tbody>
+          </table>
+          <p class="small" id="denominators"></p>
+          <p class="small">A pair needs all four choices right in each version. The second score also requires
+            success after reversing the notes and menus. An exact estimate includes its uncertainty.
+            Fewer unsupported numbers is better.</p>
+        </div>
+        <div>
+          <h3 id="cohort"></h3>
+          <p id="description"></p>
+          <p class="summary" id="contrast" role="status"></p>
+          <p id="both-seeds"></p>
+          <p class="small" id="versus"></p>
+        </div>
+      </div>
+      <details>
+        <summary>Did the selector follow the change or miss another choice?</summary>
+        <p>Each pair changes one correct choice. Count the pairs with both answers in that
+          group correct, then those with all six other answers correct. A solved pair needs both.
+          The last column counts pairs where the disputed answer never changed.</p>
+        <table class="breakdown-table">
+          <caption id="partition-name">Original order</caption>
+          <thead><tr>
+            <th scope="col">Training</th><th scope="col">Both disputed</th><th scope="col">Other six</th>
+            <th scope="col">All eight</th><th scope="col">Same answer</th>
+          </tr></thead>
+          <tbody id="partition"></tbody>
+        </table>
+        <p class="small">This separate description uses the full set and seed selected above.
+          Changing a choice can still lead to an incorrect answer.</p>
+      </details>
+      <details>
+        <summary>What happens when the same ruling moves at test time?</summary>
+        <p>The synthetic controls show two views of the same 128 systems. Every number, word and choice
+          is fixed. Only the note carrying the ruling changes.</p>
+        <p id="interaction"></p>
+      </details>
+    </section>
+    <section id="logs">
+      <div class="eyebrow">02 &nbsp; / &nbsp; Recorded predictions</div>
+      <h2>Which note settles the choice?</h2>
+      <p class="intro-text">Switch versions to see how one decision changes. Gold marks the edited notes.
+        A blue edge marks the affected group. A survey revision changes two notes together.
+        The models read each version separately.</p>
+      <div id="breakdown">
+        <div class="filters">
+          <label>Author
+            <select id="author"><option value="all">All authors</option>
+              <option value="lumen">Lumen</option><option value="mica">Mica</option>
+              <option value="opal">Opal</option><option value="vale">Vale</option>
+            </select>
+          </label>
+          <label>Decision
+            <select id="event"><option value="all">Every type</option>
+              <option value="condition">Condition</option><option value="authority">Authority</option>
+              <option value="conflict">Conflict</option><option value="unavailable">Unavailable</option>
+            </select>
+          </label>
+          <p class="small" id="subset" role="status"></p>
+        </div>
+      </div>
+      <div class="filters">
+        <label>Observation pair<select id="pick"></select></label>
+        <button type="button" id="next">Next pair →</button>
+        <button type="button" id="version">View version B</button>
+        <button type="button" id="move" hidden>Move the ruling</button>
+        <label class="reverse"><input type="checkbox" id="reversed"> Reverse notes</label>
+      </div>
+      <div class="columns case">
+        <div>
+          <h3 id="target"></h3>
+          <p class="small" id="status"></p>
+          <ol id="observations"></ol>
+        </div>
+        <div>
+          <h3 id="focus"></h3>
+          <p class="explanation" id="fact"></p>
+          <p class="small" id="edit"></p>
+          <table>
+            <caption id="ids">Record IDs</caption>
+            <thead><tr><th scope="col">Selector</th><th scope="col">Host</th><th scope="col">Period</th>
+              <th scope="col">Depth</th><th scope="col">Velocity</th></tr></thead>
+            <tbody id="choices"></tbody>
+          </table>
+          <p class="small">A dash means no unique choice. An × after an ID marks a mismatch.</p>
+          <table>
+            <caption>What reaches the calculator?</caption>
+            <thead><tr><th scope="col">Selector</th><th scope="col">Earth masses</th><th scope="col">Earth radii</th></tr></thead>
+            <tbody id="quantities"></tbody>
+          </table>
+          <p class="small">A mass needs a host, period and velocity. A radius needs a host and depth.
+            We compare unrounded results before formatting the values here.</p>
+        </div>
+      </div>
+      <details>
+        <summary>Exact question for this view</summary>
+        <pre id="prompt"></pre>
+      </details>
+    </section>
+    <section id="method">
+      <div class="eyebrow">03 &nbsp; / &nbsp; Controlled comparison</div>
+      <h2>What did we change?</h2>
+      <div class="columns methods">
+        <div>
+          <h3>One sentence changes location</h3>
+          <p>Each fit starts from the original GPT-OSS-20B weights and uses the same Halo recipe.
+            Half the 15,360 conversations repeat examples from Varied. In the new half, the ruling sits
+            in the group it affects or in a different one. Both files keep identical words per prompt,
+            records, answers and order of examples. Their six million input tokens differ by 64.</p>
+          <p>Varied sees about five million input tokens. A comparison to Varied changes both
+            length and content. Moving the ruling between the two new training sets is the closer test.</p>
+          <p>The original model, earlier D, keyword rule and always-abstain baseline stay fixed across
+            seeds. The second seed uses the original training repeat for Varied.</p>
+        </div>
+        <div>
+          <h3>Four independent sets of notes</h3>
+          <p>Four Codex sessions wrote 16 pairs each without access to the training examples,
+            results or other authors' notes. They may share biases. Each case has two observations per group.
+            Every ruling comes from a different group, sometimes right next to the relevant note.</p>
+          <p>We fixed the training arms and comparison before reviewing the new cases.
+            The 95% intervals use 10,000 resamples of complete systems at fixed weights.
+            They describe variation over these logs, without accounting for new authors or training runs.</p>
+          <p>The original survey, the first 20 separately written pairs and the
+            <a href="order.html">reading order study</a> retain their own results.
+            All data here are fictional. This has no validation for observing decisions.</p>
+        </div>
+      </div>
+      <div class="links">
+        <a id="download" href="@@CODE@@/results/answers.jsonl" download="planet-hunter-choices.jsonl">Download all saved choices</a>
+        <a href="@@CODE@@">Study files</a>
+        <a href="@@DATA@@">Notes and training data</a>
+        <a href="@@MODEL@@">Four adapters</a>
+      </div>
+      <p class="small" id="checksum"></p>
+    </section>
+    <footer><span>White Circle Halo Competition · Team lead @mat092011</span><a href="index.html">Main study →</a></footer>
+  </main>
+  <script id="observations-data" type="application/json">@@OBSERVATIONS@@</script>
+  <script id="output-data" type="application/x-ndjson">@@CHOICES@@</script>
+</body>
+</html>

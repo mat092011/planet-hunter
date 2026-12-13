@@ -1,0 +1,45 @@
+{
+  "first_twenty": [
+    2898668,
+    289722962,
+    219084316,
+    413170977,
+    417681696,
+    305575007,
+    233075940,
+    273591248,
+    229685675,
+    118174078,
+    272790407,
+    294327347,
+    349764444,
+    103559048,
+    157544145,
+    219094937,
+    356976756,
+    456588598,
+    66427534,
+    278775490
+  ],
+  "hashes": {
+    "e3s3217/adapter_model.safetensors": "3d53a855a68e4ab2737cc8200ff71636a17772586a01cc7858b94866b6d0bb6d",
+    "external.json": "c2996eaadc072297eb25e1c26627e0bf8ff5959093ad700eb5d7012617dc7c5b",
+    "external.overlap.json": "97ec6567dc9528238a49f018556f65c27d7af98dd577943ee41938c342500970",
+    "external.ranked.json": "a94cf432d9ac6b8330bea1fc2b8a2db013899ab6c6be2d05ce69d578b2d5e0f9",
+    "external.raw.json": "28b213dbe3b47a9080e5a22866d5cc9279398be5c875c59746578226a8ee0368",
+    "training.lock.json": "ae299b0f43c1874b6a499f14ac0bdc521c360c3ed23165e2031304b2585561ce"
+  },
+  "measured": 2928,
+  "surveys": {
+    "testCool": {
+      "early.jsonl": "937930489d7dd33ffc749b041f9c2133851ea3df4d33fdb1deb4d31e0d22342d",
+      "leads.json": "472c5b8964ab2ab7df2d6a86468c753d76f6ba0f1bef42c973bccac6548cea24",
+      "ordered.json": "9bc90364434c9685fb655580a51d61b4fb5c17311112bf884b2a00d3f4b072f3"
+    },
+    "testWarm": {
+      "early.jsonl": "8b75f7a605632391d9a420c0c793aa72131a45924c95b96e0da94986efcc978e",
+      "leads.json": "7ea0c7dde1b2822299597aadcabcce25216d93d5f19d19489b4b216a0b251a33",
+      "ordered.json": "6252ab1488ccb9fd7c066eb507cf99af402d82c6bb78932385be5db4c4f48b3b"
+    }
+  }
+}

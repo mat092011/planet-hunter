@@ -1,0 +1,78 @@
+{
+  "targets": [
+    {
+      "tic": 269849102,
+      "selected_from": 269849102,
+      "visits_sha256": "a92006494854bb2e7a5fb5a6e26eec9eb733ef4915fe50f5d9f8e9d61f2e793d",
+      "fit_sha256": "9483ac5cd1705f6bbf270a2355e11fd1b56378c936ed343a66e41be287b42c53",
+      "used": [
+        39,
+        65,
+        66,
+        67,
+        68,
+        93,
+        94,
+        95
+      ],
+      "visits": [
+        {
+          "ra_obj": 68.7238057154,
+          "dec_obj": -81.404812787,
+          "sector": 1,
+          "camera": 3,
+          "ccd": 3
+        },
+        {
+          "ra_obj": 68.7238057154,
+          "dec_obj": -81.404812787,
+          "sector": 8,
+          "camera": 4,
+          "ccd": 4
+        },
+        {
+          "ra_obj": 68.7238057154,
+          "dec_obj": -81.404812787,
+          "sector": 12,
+          "camera": 3,
+          "ccd": 4
+        },
+        {
+          "ra_obj": 68.7238057154,
+          "dec_obj": -81.404812787,
+          "sector": 27,
+          "camera": 3,
+          "ccd": 3
+        },
+        {
+          "ra_obj": 68.7238057154,
+          "dec_obj": -81.404812787,
+          "sector": 28,
+          "camera": 3,
+          "ccd": 3
+        },
+        {
+          "ra_obj": 68.7238057154,
+          "dec_obj": -81.404812787,
+          "sector": 38,
+          "camera": 4,
+          "ccd": 1
+        },
+        {
+          "ra_obj": 68.7238057154,
+          "dec_obj": -81.404812787,
+          "sector": 62,
+          "camera": 4,
+          "ccd": 4
+        }
+      ],
+      "timing": {
+        "epoch": 3162.465120696533,
+        "period": 3.360319025741807,
+        "duration": 0.055420154229846995,
+        "ingress_fraction": 0.4999107823908995
+      }
+    }
+  ],
+  "test": "Unweighted contrast estimate in the 2.25 pixel aperture using loss.py in the seven unassigned visits. Test average, parity and half-cycle losses. A V-shaped dip and parity difference in the original sample motivate a check for alternating stellar eclipses."
+}

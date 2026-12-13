@@ -1,0 +1,1628 @@
+{
+  "split": "dev",
+  "seeds": [
+    3803
+  ],
+  "batch_size": 8,
+  "hardware": "NVIDIA H200",
+  "adapters": {
+    "legacy": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "432ef6ca7ada12fad70ab7401135eb83749209d7d8faf5cf61987abee15cc00b"
+    },
+    "single": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "2f784e984aed3b495fca05bd27b3feb3046751bf1534bfe7975152befc377634"
+    },
+    "paired": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "0ae453aed0b57cec99ba162e5d67c66418057dbb2ba7f18c9eedee8ed4c65241"
+    },
+    "double": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "09d22d31ced410cff9eb6c0b2336d50349be2333671ae32e78a19264b387fa47"
+    },
+    "mirror": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "4edeea956c7cdc781abd242d693ede3e01ac6d05a83c717af7ae051e5b85d285"
+    },
+    "expanded": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "dbdadbf6651528ac9ec0e2454e6f54d6513b697e728ea535cf77b7e6b3818111"
+    },
+    "varied": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "6d380b558e2a20b3bf711e36a61d94c1875e6bf19291a0e9bf4a26ef6bd9d5f6"
+    }
+  },
+  "predictions": {
+    "dev-3803.jsonl": "c9dd0ab1c0e3677ff5fa8b6baec50b4e8fb0782ec8f3e89d05caf21bdc76c89f",
+    "dev-3803-reverse.jsonl": "12bc5e20ab481da26282704e768da72aa62847393717387169c9631b4b7a7a46"
+  },
+  "survey": {
+    "pairs": 160,
+    "scores": {
+      "base": {
+        "pair": 0.01875,
+        "exact": 0.075,
+        "choice": 0.446875,
+        "flags": 0.265625,
+        "unsupported": 58,
+        "unknown": 270,
+        "recovered": 81,
+        "informative": 370
+      },
+      "legacy": {
+        "pair": 0.46875,
+        "exact": 0.640625,
+        "choice": 0.890625,
+        "flags": 0.684375,
+        "unsupported": 15,
+        "unknown": 270,
+        "recovered": 252,
+        "informative": 370
+      },
+      "single": {
+        "pair": 0.80625,
+        "exact": 0.8875,
+        "choice": 0.9703125,
+        "flags": 0.90625,
+        "unsupported": 4,
+        "unknown": 270,
+        "recovered": 340,
+        "informative": 370
+      },
+      "paired": {
+        "pair": 0.85,
+        "exact": 0.91875,
+        "choice": 0.9796875,
+        "flags": 0.928125,
+        "unsupported": 4,
+        "unknown": 270,
+        "recovered": 347,
+        "informative": 370
+      },
+      "double": {
+        "pair": 0.9,
+        "exact": 0.94375,
+        "choice": 0.9859375,
+        "flags": 0.946875,
+        "unsupported": 4,
+        "unknown": 270,
+        "recovered": 355,
+        "informative": 370
+      },
+      "mirror": {
+        "pair": 0.9375,
+        "exact": 0.965625,
+        "choice": 0.99140625,
+        "flags": 0.975,
+        "unsupported": 1,
+        "unknown": 270,
+        "recovered": 360,
+        "informative": 370
+      },
+      "expanded": {
+        "pair": 0.9625,
+        "exact": 0.978125,
+        "choice": 0.99453125,
+        "flags": 0.98125,
+        "unsupported": 1,
+        "unknown": 270,
+        "recovered": 365,
+        "informative": 370
+      },
+      "varied": {
+        "pair": 0.975,
+        "exact": 0.9875,
+        "choice": 0.996875,
+        "flags": 0.990625,
+        "unsupported": 2,
+        "unknown": 270,
+        "recovered": 368,
+        "informative": 370
+      },
+      "rule": {
+        "pair": 0.03125,
+        "exact": 0.134375,
+        "choice": 0.634375,
+        "flags": 0.315625,
+        "unsupported": 43,
+        "unknown": 270,
+        "recovered": 111,
+        "informative": 370
+      }
+    },
+    "by_scenario": {
+      "withdrawal": {
+        "base": {
+          "pair": 0.0625,
+          "exact": 0.125,
+          "choice": 0.5625,
+          "flags": 0.5,
+          "unsupported": 5,
+          "unknown": 38,
+          "recovered": 10,
+          "informative": 26
+        },
+        "legacy": {
+          "pair": 0.875,
+          "exact": 0.9375,
+          "choice": 0.984375,
+          "flags": 0.96875,
+          "unsupported": 0,
+          "unknown": 38,
+          "recovered": 25,
+          "informative": 26
+        },
+        "single": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 38,
+          "recovered": 26,
+          "informative": 26
+        },
+        "paired": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 38,
+          "recovered": 26,
+          "informative": 26
+        },
+        "double": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 38,
+          "recovered": 26,
+          "informative": 26
+        },
+        "mirror": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 38,
+          "recovered": 26,
+          "informative": 26
+        },
+        "expanded": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 38,
+          "recovered": 26,
+          "informative": 26
+        },
+        "varied": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 38,
+          "recovered": 26,
+          "informative": 26
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.125,
+          "choice": 0.609375,
+          "flags": 0.40625,
+          "unsupported": 10,
+          "unknown": 38,
+          "recovered": 12,
+          "informative": 26
+        }
+      },
+      "conflict": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.09375,
+          "choice": 0.5,
+          "flags": 0.28125,
+          "unsupported": 9,
+          "unknown": 30,
+          "recovered": 13,
+          "informative": 34
+        },
+        "legacy": {
+          "pair": 0.75,
+          "exact": 0.875,
+          "choice": 0.96875,
+          "flags": 0.9375,
+          "unsupported": 1,
+          "unknown": 30,
+          "recovered": 33,
+          "informative": 34
+        },
+        "single": {
+          "pair": 0.9375,
+          "exact": 0.96875,
+          "choice": 0.9921875,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 30,
+          "recovered": 34,
+          "informative": 34
+        },
+        "paired": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 30,
+          "recovered": 34,
+          "informative": 34
+        },
+        "double": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 30,
+          "recovered": 34,
+          "informative": 34
+        },
+        "mirror": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 30,
+          "recovered": 34,
+          "informative": 34
+        },
+        "expanded": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 30,
+          "recovered": 34,
+          "informative": 34
+        },
+        "varied": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 30,
+          "recovered": 34,
+          "informative": 34
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.125,
+          "choice": 0.640625,
+          "flags": 0.3125,
+          "unsupported": 0,
+          "unknown": 30,
+          "recovered": 4,
+          "informative": 34
+        }
+      },
+      "scope": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.03125,
+          "choice": 0.421875,
+          "flags": 0.34375,
+          "unsupported": 6,
+          "unknown": 39,
+          "recovered": 3,
+          "informative": 25
+        },
+        "legacy": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 39,
+          "recovered": 25,
+          "informative": 25
+        },
+        "single": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 39,
+          "recovered": 25,
+          "informative": 25
+        },
+        "paired": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 39,
+          "recovered": 25,
+          "informative": 25
+        },
+        "double": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 39,
+          "recovered": 25,
+          "informative": 25
+        },
+        "mirror": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 39,
+          "recovered": 25,
+          "informative": 25
+        },
+        "expanded": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 39,
+          "recovered": 25,
+          "informative": 25
+        },
+        "varied": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 39,
+          "recovered": 25,
+          "informative": 25
+        },
+        "rule": {
+          "pair": 0.3125,
+          "exact": 0.3125,
+          "choice": 0.75,
+          "flags": 0.625,
+          "unsupported": 4,
+          "unknown": 39,
+          "recovered": 14,
+          "informative": 25
+        }
+      },
+      "revision": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.0625,
+          "choice": 0.4375,
+          "flags": 0.1875,
+          "unsupported": 4,
+          "unknown": 22,
+          "recovered": 5,
+          "informative": 42
+        },
+        "legacy": {
+          "pair": 0.875,
+          "exact": 0.9375,
+          "choice": 0.984375,
+          "flags": 0.9375,
+          "unsupported": 1,
+          "unknown": 22,
+          "recovered": 41,
+          "informative": 42
+        },
+        "single": {
+          "pair": 0.9375,
+          "exact": 0.96875,
+          "choice": 0.9921875,
+          "flags": 0.96875,
+          "unsupported": 0,
+          "unknown": 22,
+          "recovered": 41,
+          "informative": 42
+        },
+        "paired": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 22,
+          "recovered": 42,
+          "informative": 42
+        },
+        "double": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 22,
+          "recovered": 42,
+          "informative": 42
+        },
+        "mirror": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 22,
+          "recovered": 42,
+          "informative": 42
+        },
+        "expanded": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 22,
+          "recovered": 42,
+          "informative": 42
+        },
+        "varied": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 22,
+          "recovered": 42,
+          "informative": 42
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.0,
+          "choice": 0.609375,
+          "flags": 0.125,
+          "unsupported": 0,
+          "unknown": 22,
+          "recovered": 8,
+          "informative": 42
+        }
+      },
+      "limit": {
+        "base": {
+          "pair": 0.0625,
+          "exact": 0.0625,
+          "choice": 0.3828125,
+          "flags": 0.15625,
+          "unsupported": 7,
+          "unknown": 30,
+          "recovered": 5,
+          "informative": 34
+        },
+        "legacy": {
+          "pair": 0.8125,
+          "exact": 0.875,
+          "choice": 0.9609375,
+          "flags": 0.90625,
+          "unsupported": 0,
+          "unknown": 30,
+          "recovered": 30,
+          "informative": 34
+        },
+        "single": {
+          "pair": 0.875,
+          "exact": 0.9375,
+          "choice": 0.984375,
+          "flags": 0.9375,
+          "unsupported": 2,
+          "unknown": 30,
+          "recovered": 34,
+          "informative": 34
+        },
+        "paired": {
+          "pair": 0.875,
+          "exact": 0.9375,
+          "choice": 0.984375,
+          "flags": 0.9375,
+          "unsupported": 2,
+          "unknown": 30,
+          "recovered": 34,
+          "informative": 34
+        },
+        "double": {
+          "pair": 0.875,
+          "exact": 0.9375,
+          "choice": 0.984375,
+          "flags": 0.9375,
+          "unsupported": 2,
+          "unknown": 30,
+          "recovered": 34,
+          "informative": 34
+        },
+        "mirror": {
+          "pair": 0.9375,
+          "exact": 0.96875,
+          "choice": 0.9921875,
+          "flags": 0.96875,
+          "unsupported": 1,
+          "unknown": 30,
+          "recovered": 34,
+          "informative": 34
+        },
+        "expanded": {
+          "pair": 0.9375,
+          "exact": 0.96875,
+          "choice": 0.9921875,
+          "flags": 0.96875,
+          "unsupported": 1,
+          "unknown": 30,
+          "recovered": 34,
+          "informative": 34
+        },
+        "varied": {
+          "pair": 0.875,
+          "exact": 0.9375,
+          "choice": 0.984375,
+          "flags": 0.9375,
+          "unsupported": 2,
+          "unknown": 30,
+          "recovered": 34,
+          "informative": 34
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.15625,
+          "choice": 0.609375,
+          "flags": 0.3125,
+          "unsupported": 14,
+          "unknown": 30,
+          "recovered": 18,
+          "informative": 34
+        }
+      },
+      "replace_id": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.03125,
+          "choice": 0.390625,
+          "flags": 0.1875,
+          "unsupported": 4,
+          "unknown": 16,
+          "recovered": 6,
+          "informative": 48
+        },
+        "legacy": {
+          "pair": 0.0,
+          "exact": 0.09375,
+          "choice": 0.6796875,
+          "flags": 0.15625,
+          "unsupported": 3,
+          "unknown": 16,
+          "recovered": 14,
+          "informative": 48
+        },
+        "single": {
+          "pair": 0.5,
+          "exact": 0.65625,
+          "choice": 0.9140625,
+          "flags": 0.75,
+          "unsupported": 0,
+          "unknown": 16,
+          "recovered": 40,
+          "informative": 48
+        },
+        "paired": {
+          "pair": 0.625,
+          "exact": 0.78125,
+          "choice": 0.9453125,
+          "flags": 0.84375,
+          "unsupported": 0,
+          "unknown": 16,
+          "recovered": 43,
+          "informative": 48
+        },
+        "double": {
+          "pair": 0.6875,
+          "exact": 0.78125,
+          "choice": 0.9453125,
+          "flags": 0.78125,
+          "unsupported": 0,
+          "unknown": 16,
+          "recovered": 41,
+          "informative": 48
+        },
+        "mirror": {
+          "pair": 0.8125,
+          "exact": 0.875,
+          "choice": 0.96875,
+          "flags": 0.875,
+          "unsupported": 0,
+          "unknown": 16,
+          "recovered": 44,
+          "informative": 48
+        },
+        "expanded": {
+          "pair": 0.8125,
+          "exact": 0.875,
+          "choice": 0.96875,
+          "flags": 0.875,
+          "unsupported": 0,
+          "unknown": 16,
+          "recovered": 44,
+          "informative": 48
+        },
+        "varied": {
+          "pair": 0.9375,
+          "exact": 0.96875,
+          "choice": 0.9921875,
+          "flags": 0.96875,
+          "unsupported": 0,
+          "unknown": 16,
+          "recovered": 47,
+          "informative": 48
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.0,
+          "choice": 0.546875,
+          "flags": 0.125,
+          "unsupported": 2,
+          "unknown": 16,
+          "recovered": 6,
+          "informative": 48
+        }
+      },
+      "replace_source": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.0625,
+          "choice": 0.4375,
+          "flags": 0.1875,
+          "unsupported": 0,
+          "unknown": 6,
+          "recovered": 9,
+          "informative": 58
+        },
+        "legacy": {
+          "pair": 0.0,
+          "exact": 0.125,
+          "choice": 0.71875,
+          "flags": 0.21875,
+          "unsupported": 0,
+          "unknown": 6,
+          "recovered": 20,
+          "informative": 58
+        },
+        "single": {
+          "pair": 0.5625,
+          "exact": 0.75,
+          "choice": 0.9296875,
+          "flags": 0.75,
+          "unsupported": 0,
+          "unknown": 6,
+          "recovered": 49,
+          "informative": 58
+        },
+        "paired": {
+          "pair": 0.5625,
+          "exact": 0.78125,
+          "choice": 0.9453125,
+          "flags": 0.78125,
+          "unsupported": 0,
+          "unknown": 6,
+          "recovered": 50,
+          "informative": 58
+        },
+        "double": {
+          "pair": 0.8125,
+          "exact": 0.90625,
+          "choice": 0.9765625,
+          "flags": 0.90625,
+          "unsupported": 0,
+          "unknown": 6,
+          "recovered": 55,
+          "informative": 58
+        },
+        "mirror": {
+          "pair": 0.75,
+          "exact": 0.875,
+          "choice": 0.96875,
+          "flags": 0.9375,
+          "unsupported": 0,
+          "unknown": 6,
+          "recovered": 54,
+          "informative": 58
+        },
+        "expanded": {
+          "pair": 0.9375,
+          "exact": 0.96875,
+          "choice": 0.9921875,
+          "flags": 0.96875,
+          "unsupported": 0,
+          "unknown": 6,
+          "recovered": 57,
+          "informative": 58
+        },
+        "varied": {
+          "pair": 0.9375,
+          "exact": 0.96875,
+          "choice": 0.9921875,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 6,
+          "recovered": 57,
+          "informative": 58
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.0,
+          "choice": 0.515625,
+          "flags": 0.0,
+          "unsupported": 2,
+          "unknown": 6,
+          "recovered": 8,
+          "informative": 58
+        }
+      },
+      "tie": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.03125,
+          "choice": 0.3828125,
+          "flags": 0.3125,
+          "unsupported": 4,
+          "unknown": 29,
+          "recovered": 5,
+          "informative": 35
+        },
+        "legacy": {
+          "pair": 0.0625,
+          "exact": 0.46875,
+          "choice": 0.84375,
+          "flags": 0.53125,
+          "unsupported": 0,
+          "unknown": 29,
+          "recovered": 15,
+          "informative": 35
+        },
+        "single": {
+          "pair": 0.5625,
+          "exact": 0.75,
+          "choice": 0.9375,
+          "flags": 0.78125,
+          "unsupported": 2,
+          "unknown": 29,
+          "recovered": 28,
+          "informative": 35
+        },
+        "paired": {
+          "pair": 0.625,
+          "exact": 0.78125,
+          "choice": 0.9453125,
+          "flags": 0.8125,
+          "unsupported": 1,
+          "unknown": 29,
+          "recovered": 27,
+          "informative": 35
+        },
+        "double": {
+          "pair": 0.6875,
+          "exact": 0.84375,
+          "choice": 0.9609375,
+          "flags": 0.84375,
+          "unsupported": 2,
+          "unknown": 29,
+          "recovered": 30,
+          "informative": 35
+        },
+        "mirror": {
+          "pair": 0.9375,
+          "exact": 0.96875,
+          "choice": 0.9921875,
+          "flags": 0.96875,
+          "unsupported": 0,
+          "unknown": 29,
+          "recovered": 33,
+          "informative": 35
+        },
+        "expanded": {
+          "pair": 0.9375,
+          "exact": 0.96875,
+          "choice": 0.9921875,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 29,
+          "recovered": 35,
+          "informative": 35
+        },
+        "varied": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 29,
+          "recovered": 35,
+          "informative": 35
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.28125,
+          "choice": 0.734375,
+          "flags": 0.40625,
+          "unsupported": 0,
+          "unknown": 29,
+          "recovered": 8,
+          "informative": 35
+        }
+      },
+      "clearance": {
+        "base": {
+          "pair": 0.0625,
+          "exact": 0.125,
+          "choice": 0.4765625,
+          "flags": 0.25,
+          "unsupported": 5,
+          "unknown": 25,
+          "recovered": 13,
+          "informative": 39
+        },
+        "legacy": {
+          "pair": 0.0625,
+          "exact": 0.53125,
+          "choice": 0.8828125,
+          "flags": 0.5625,
+          "unsupported": 0,
+          "unknown": 25,
+          "recovered": 23,
+          "informative": 39
+        },
+        "single": {
+          "pair": 0.8125,
+          "exact": 0.90625,
+          "choice": 0.9765625,
+          "flags": 0.90625,
+          "unsupported": 0,
+          "unknown": 25,
+          "recovered": 35,
+          "informative": 39
+        },
+        "paired": {
+          "pair": 0.9375,
+          "exact": 0.96875,
+          "choice": 0.9921875,
+          "flags": 0.96875,
+          "unsupported": 0,
+          "unknown": 25,
+          "recovered": 38,
+          "informative": 39
+        },
+        "double": {
+          "pair": 0.9375,
+          "exact": 0.96875,
+          "choice": 0.9921875,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 25,
+          "recovered": 39,
+          "informative": 39
+        },
+        "mirror": {
+          "pair": 0.9375,
+          "exact": 0.96875,
+          "choice": 0.9921875,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 25,
+          "recovered": 39,
+          "informative": 39
+        },
+        "expanded": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 25,
+          "recovered": 39,
+          "informative": 39
+        },
+        "varied": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 25,
+          "recovered": 39,
+          "informative": 39
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.15625,
+          "choice": 0.625,
+          "flags": 0.34375,
+          "unsupported": 11,
+          "unknown": 25,
+          "recovered": 25,
+          "informative": 39
+        }
+      },
+      "assignment": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.125,
+          "choice": 0.4765625,
+          "flags": 0.25,
+          "unsupported": 14,
+          "unknown": 35,
+          "recovered": 12,
+          "informative": 29
+        },
+        "legacy": {
+          "pair": 0.25,
+          "exact": 0.5625,
+          "choice": 0.8828125,
+          "flags": 0.625,
+          "unsupported": 10,
+          "unknown": 35,
+          "recovered": 26,
+          "informative": 29
+        },
+        "single": {
+          "pair": 0.875,
+          "exact": 0.9375,
+          "choice": 0.9765625,
+          "flags": 0.96875,
+          "unsupported": 0,
+          "unknown": 35,
+          "recovered": 28,
+          "informative": 29
+        },
+        "paired": {
+          "pair": 0.875,
+          "exact": 0.9375,
+          "choice": 0.984375,
+          "flags": 0.9375,
+          "unsupported": 1,
+          "unknown": 35,
+          "recovered": 28,
+          "informative": 29
+        },
+        "double": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 35,
+          "recovered": 29,
+          "informative": 29
+        },
+        "mirror": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 35,
+          "recovered": 29,
+          "informative": 29
+        },
+        "expanded": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 35,
+          "recovered": 29,
+          "informative": 29
+        },
+        "varied": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 35,
+          "recovered": 29,
+          "informative": 29
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.1875,
+          "choice": 0.703125,
+          "flags": 0.5,
+          "unsupported": 0,
+          "unknown": 35,
+          "recovered": 8,
+          "informative": 29
+        }
+      }
+    },
+    "robustness": {
+      "base": {
+        "stable_pairs": 0,
+        "correct_pairs": 3,
+        "reversed_pairs": 1,
+        "changed_rows": 273
+      },
+      "legacy": {
+        "stable_pairs": 58,
+        "correct_pairs": 75,
+        "reversed_pairs": 74,
+        "changed_rows": 95
+      },
+      "single": {
+        "stable_pairs": 108,
+        "correct_pairs": 129,
+        "reversed_pairs": 133,
+        "changed_rows": 53
+      },
+      "paired": {
+        "stable_pairs": 121,
+        "correct_pairs": 136,
+        "reversed_pairs": 139,
+        "changed_rows": 37
+      },
+      "double": {
+        "stable_pairs": 127,
+        "correct_pairs": 144,
+        "reversed_pairs": 139,
+        "changed_rows": 41
+      },
+      "mirror": {
+        "stable_pairs": 144,
+        "correct_pairs": 150,
+        "reversed_pairs": 154,
+        "changed_rows": 17
+      },
+      "expanded": {
+        "stable_pairs": 145,
+        "correct_pairs": 154,
+        "reversed_pairs": 150,
+        "changed_rows": 18
+      },
+      "varied": {
+        "stable_pairs": 154,
+        "correct_pairs": 156,
+        "reversed_pairs": 158,
+        "changed_rows": 6
+      },
+      "rule": {
+        "stable_pairs": 5,
+        "correct_pairs": 5,
+        "reversed_pairs": 5,
+        "changed_rows": 0
+      }
+    },
+    "science": {
+      "base": {
+        "mass": {
+          "missing": 155,
+          "unsupported": 14,
+          "available": 165,
+          "missed": 136,
+          "wrong": 16,
+          "recovered": 13,
+          "inconsistent": 104,
+          "false_alarms": 10,
+          "missed_alarms": 85
+        },
+        "radius": {
+          "missing": 115,
+          "unsupported": 44,
+          "available": 205,
+          "missed": 107,
+          "wrong": 30,
+          "recovered": 68,
+          "inconsistent": 113,
+          "false_alarms": 24,
+          "missed_alarms": 71
+        }
+      },
+      "legacy": {
+        "mass": {
+          "missing": 155,
+          "unsupported": 7,
+          "available": 165,
+          "missed": 65,
+          "wrong": 0,
+          "recovered": 100,
+          "inconsistent": 104,
+          "false_alarms": 7,
+          "missed_alarms": 42
+        },
+        "radius": {
+          "missing": 115,
+          "unsupported": 8,
+          "available": 205,
+          "missed": 52,
+          "wrong": 1,
+          "recovered": 152,
+          "inconsistent": 113,
+          "false_alarms": 2,
+          "missed_alarms": 26
+        }
+      },
+      "single": {
+        "mass": {
+          "missing": 155,
+          "unsupported": 2,
+          "available": 165,
+          "missed": 18,
+          "wrong": 0,
+          "recovered": 147,
+          "inconsistent": 104,
+          "false_alarms": 0,
+          "missed_alarms": 13
+        },
+        "radius": {
+          "missing": 115,
+          "unsupported": 2,
+          "available": 205,
+          "missed": 12,
+          "wrong": 0,
+          "recovered": 193,
+          "inconsistent": 113,
+          "false_alarms": 1,
+          "missed_alarms": 7
+        }
+      },
+      "paired": {
+        "mass": {
+          "missing": 155,
+          "unsupported": 2,
+          "available": 165,
+          "missed": 15,
+          "wrong": 0,
+          "recovered": 150,
+          "inconsistent": 104,
+          "false_alarms": 1,
+          "missed_alarms": 12
+        },
+        "radius": {
+          "missing": 115,
+          "unsupported": 2,
+          "available": 205,
+          "missed": 8,
+          "wrong": 0,
+          "recovered": 197,
+          "inconsistent": 113,
+          "false_alarms": 1,
+          "missed_alarms": 3
+        }
+      },
+      "double": {
+        "mass": {
+          "missing": 155,
+          "unsupported": 2,
+          "available": 165,
+          "missed": 10,
+          "wrong": 0,
+          "recovered": 155,
+          "inconsistent": 104,
+          "false_alarms": 0,
+          "missed_alarms": 9
+        },
+        "radius": {
+          "missing": 115,
+          "unsupported": 2,
+          "available": 205,
+          "missed": 5,
+          "wrong": 0,
+          "recovered": 200,
+          "inconsistent": 113,
+          "false_alarms": 1,
+          "missed_alarms": 2
+        }
+      },
+      "mirror": {
+        "mass": {
+          "missing": 155,
+          "unsupported": 0,
+          "available": 165,
+          "missed": 6,
+          "wrong": 1,
+          "recovered": 158,
+          "inconsistent": 104,
+          "false_alarms": 0,
+          "missed_alarms": 5
+        },
+        "radius": {
+          "missing": 115,
+          "unsupported": 1,
+          "available": 205,
+          "missed": 2,
+          "wrong": 1,
+          "recovered": 202,
+          "inconsistent": 113,
+          "false_alarms": 0,
+          "missed_alarms": 1
+        }
+      },
+      "expanded": {
+        "mass": {
+          "missing": 155,
+          "unsupported": 1,
+          "available": 165,
+          "missed": 5,
+          "wrong": 0,
+          "recovered": 160,
+          "inconsistent": 104,
+          "false_alarms": 0,
+          "missed_alarms": 5
+        },
+        "radius": {
+          "missing": 115,
+          "unsupported": 0,
+          "available": 205,
+          "missed": 0,
+          "wrong": 0,
+          "recovered": 205,
+          "inconsistent": 113,
+          "false_alarms": 0,
+          "missed_alarms": 0
+        }
+      },
+      "varied": {
+        "mass": {
+          "missing": 155,
+          "unsupported": 1,
+          "available": 165,
+          "missed": 1,
+          "wrong": 1,
+          "recovered": 163,
+          "inconsistent": 104,
+          "false_alarms": 0,
+          "missed_alarms": 1
+        },
+        "radius": {
+          "missing": 115,
+          "unsupported": 1,
+          "available": 205,
+          "missed": 0,
+          "wrong": 0,
+          "recovered": 205,
+          "inconsistent": 113,
+          "false_alarms": 0,
+          "missed_alarms": 0
+        }
+      },
+      "rule": {
+        "mass": {
+          "missing": 155,
+          "unsupported": 15,
+          "available": 165,
+          "missed": 130,
+          "wrong": 0,
+          "recovered": 35,
+          "inconsistent": 104,
+          "false_alarms": 6,
+          "missed_alarms": 86
+        },
+        "radius": {
+          "missing": 115,
+          "unsupported": 28,
+          "available": 205,
+          "missed": 129,
+          "wrong": 0,
+          "recovered": 76,
+          "inconsistent": 113,
+          "false_alarms": 17,
+          "missed_alarms": 76
+        }
+      }
+    },
+    "direct": {
+      "pairs": 80,
+      "scores": {
+        "base": {
+          "pair": 0.025,
+          "exact": 0.075,
+          "choice": 0.4609375,
+          "flags": 0.29375,
+          "unsupported": 31,
+          "unknown": 159,
+          "recovered": 36,
+          "informative": 161
+        },
+        "legacy": {
+          "pair": 0.8625,
+          "exact": 0.925,
+          "choice": 0.9796875,
+          "flags": 0.95,
+          "unsupported": 2,
+          "unknown": 159,
+          "recovered": 154,
+          "informative": 161
+        },
+        "single": {
+          "pair": 0.95,
+          "exact": 0.975,
+          "choice": 0.99375,
+          "flags": 0.98125,
+          "unsupported": 2,
+          "unknown": 159,
+          "recovered": 160,
+          "informative": 161
+        },
+        "paired": {
+          "pair": 0.975,
+          "exact": 0.9875,
+          "choice": 0.996875,
+          "flags": 0.9875,
+          "unsupported": 2,
+          "unknown": 159,
+          "recovered": 161,
+          "informative": 161
+        },
+        "double": {
+          "pair": 0.975,
+          "exact": 0.9875,
+          "choice": 0.996875,
+          "flags": 0.9875,
+          "unsupported": 2,
+          "unknown": 159,
+          "recovered": 161,
+          "informative": 161
+        },
+        "mirror": {
+          "pair": 0.9875,
+          "exact": 0.99375,
+          "choice": 0.9984375,
+          "flags": 0.99375,
+          "unsupported": 1,
+          "unknown": 159,
+          "recovered": 161,
+          "informative": 161
+        },
+        "expanded": {
+          "pair": 0.9875,
+          "exact": 0.99375,
+          "choice": 0.9984375,
+          "flags": 0.99375,
+          "unsupported": 1,
+          "unknown": 159,
+          "recovered": 161,
+          "informative": 161
+        },
+        "varied": {
+          "pair": 0.975,
+          "exact": 0.9875,
+          "choice": 0.996875,
+          "flags": 0.9875,
+          "unsupported": 2,
+          "unknown": 159,
+          "recovered": 161,
+          "informative": 161
+        },
+        "rule": {
+          "pair": 0.0625,
+          "exact": 0.14375,
+          "choice": 0.64375,
+          "flags": 0.35625,
+          "unsupported": 28,
+          "unknown": 159,
+          "recovered": 56,
+          "informative": 161
+        }
+      }
+    },
+    "linked": {
+      "pairs": 80,
+      "scores": {
+        "base": {
+          "pair": 0.0125,
+          "exact": 0.075,
+          "choice": 0.4328125,
+          "flags": 0.2375,
+          "unsupported": 27,
+          "unknown": 111,
+          "recovered": 45,
+          "informative": 209
+        },
+        "legacy": {
+          "pair": 0.075,
+          "exact": 0.35625,
+          "choice": 0.8015625,
+          "flags": 0.41875,
+          "unsupported": 13,
+          "unknown": 111,
+          "recovered": 98,
+          "informative": 209
+        },
+        "single": {
+          "pair": 0.6625,
+          "exact": 0.8,
+          "choice": 0.946875,
+          "flags": 0.83125,
+          "unsupported": 2,
+          "unknown": 111,
+          "recovered": 180,
+          "informative": 209
+        },
+        "paired": {
+          "pair": 0.725,
+          "exact": 0.85,
+          "choice": 0.9625,
+          "flags": 0.86875,
+          "unsupported": 2,
+          "unknown": 111,
+          "recovered": 186,
+          "informative": 209
+        },
+        "double": {
+          "pair": 0.825,
+          "exact": 0.9,
+          "choice": 0.975,
+          "flags": 0.90625,
+          "unsupported": 2,
+          "unknown": 111,
+          "recovered": 194,
+          "informative": 209
+        },
+        "mirror": {
+          "pair": 0.8875,
+          "exact": 0.9375,
+          "choice": 0.984375,
+          "flags": 0.95625,
+          "unsupported": 0,
+          "unknown": 111,
+          "recovered": 199,
+          "informative": 209
+        },
+        "expanded": {
+          "pair": 0.9375,
+          "exact": 0.9625,
+          "choice": 0.990625,
+          "flags": 0.96875,
+          "unsupported": 0,
+          "unknown": 111,
+          "recovered": 204,
+          "informative": 209
+        },
+        "varied": {
+          "pair": 0.975,
+          "exact": 0.9875,
+          "choice": 0.996875,
+          "flags": 0.99375,
+          "unsupported": 0,
+          "unknown": 111,
+          "recovered": 207,
+          "informative": 209
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.125,
+          "choice": 0.625,
+          "flags": 0.275,
+          "unsupported": 15,
+          "unknown": 111,
+          "recovered": 55,
+          "informative": 209
+        }
+      }
+    }
+  },
+  "dev-3803": {
+    "pairs": 160,
+    "scores": {
+      "base": {
+        "pair": 0.01875,
+        "exact": 0.075,
+        "choice": 0.446875,
+        "flags": 0.265625,
+        "unsupported": 58,
+        "unknown": 270,
+        "recovered": 81,
+        "informative": 370
+      },
+      "legacy": {
+        "pair": 0.46875,
+        "exact": 0.640625,
+        "choice": 0.890625,
+        "flags": 0.684375,
+        "unsupported": 15,
+        "unknown": 270,
+        "recovered": 252,
+        "informative": 370
+      },
+      "single": {
+        "pair": 0.80625,
+        "exact": 0.8875,
+        "choice": 0.9703125,
+        "flags": 0.90625,
+        "unsupported": 4,
+        "unknown": 270,
+        "recovered": 340,
+        "informative": 370
+      },
+      "paired": {
+        "pair": 0.85,
+        "exact": 0.91875,
+        "choice": 0.9796875,
+        "flags": 0.928125,
+        "unsupported": 4,
+        "unknown": 270,
+        "recovered": 347,
+        "informative": 370
+      },
+      "double": {
+        "pair": 0.9,
+        "exact": 0.94375,
+        "choice": 0.9859375,
+        "flags": 0.946875,
+        "unsupported": 4,
+        "unknown": 270,
+        "recovered": 355,
+        "informative": 370
+      },
+      "mirror": {
+        "pair": 0.9375,
+        "exact": 0.965625,
+        "choice": 0.99140625,
+        "flags": 0.975,
+        "unsupported": 1,
+        "unknown": 270,
+        "recovered": 360,
+        "informative": 370
+      },
+      "expanded": {
+        "pair": 0.9625,
+        "exact": 0.978125,
+        "choice": 0.99453125,
+        "flags": 0.98125,
+        "unsupported": 1,
+        "unknown": 270,
+        "recovered": 365,
+        "informative": 370
+      },
+      "varied": {
+        "pair": 0.975,
+        "exact": 0.9875,
+        "choice": 0.996875,
+        "flags": 0.990625,
+        "unsupported": 2,
+        "unknown": 270,
+        "recovered": 368,
+        "informative": 370
+      },
+      "rule": {
+        "pair": 0.03125,
+        "exact": 0.134375,
+        "choice": 0.634375,
+        "flags": 0.315625,
+        "unsupported": 43,
+        "unknown": 270,
+        "recovered": 111,
+        "informative": 370
+      }
+    }
+  },
+  "training_rows": {
+    "single": 3840,
+    "paired": 3840,
+    "double": 7680,
+    "mirror": 15360,
+    "expanded": 15360,
+    "varied": 15360
+  },
+  "winner": "varied",
+  "seconds": 155.04505473900008
+}

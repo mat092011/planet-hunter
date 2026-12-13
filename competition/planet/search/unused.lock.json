@@ -1,0 +1,166 @@
+{
+  "inputs": {
+    "patterns.json": "7fc159d8c8ba304c3de38311247868360ae77135b7f6189b5c12ac002ba943d6",
+    "reserve.jsonl": "bf313fc6fbf399e79426811ba797b9cc6788b4ee080e2a86bf1ee93fc14bc304",
+    "residual.json": "8fd90248b13fca6710121f086294d1f945ecdbddff9cb832a4f7a2082fd29cde",
+    "results.json": "085e7eb20fdb1af40fbf220e70889e16f35ee46711f1618f02894cb9a6e2c0da"
+  },
+  "targets": [
+    {
+      "index": 0,
+      "original_depth": 1216.453531368949,
+      "scout_rank": 42,
+      "sectors": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        27,
+        28,
+        30,
+        31,
+        33,
+        34,
+        36,
+        37,
+        39,
+        61
+      ],
+      "tic": 38584799,
+      "timing": {
+        "duration": 0.125625,
+        "epoch": 2275.4129341880316,
+        "period": 17.13032364040153
+      }
+    },
+    {
+      "index": 0,
+      "original_depth": 635.6122028044165,
+      "scout_rank": 111,
+      "sectors": [
+        15,
+        20,
+        22,
+        26,
+        47,
+        49,
+        56,
+        74
+      ],
+      "tic": 270494650,
+      "timing": {
+        "duration": 0.18843749999999998,
+        "epoch": 2631.4229874442717,
+        "period": 16.086788631975157
+      }
+    },
+    {
+      "index": 0,
+      "original_depth": 2860.4954399413,
+      "scout_rank": 174,
+      "sectors": [
+        40
+      ],
+      "tic": 156512187,
+      "timing": {
+        "duration": 0.21775,
+        "epoch": 2611.413689760908,
+        "period": 16.26411970591081
+      }
+    },
+    {
+      "index": 1,
+      "original_depth": 771.513131350941,
+      "scout_rank": 295,
+      "sectors": [
+        4,
+        7,
+        9,
+        11,
+        28,
+        31,
+        35,
+        37,
+        61,
+        63
+      ],
+      "tic": 410449566,
+      "timing": {
+        "duration": 0.07475,
+        "epoch": 2993.960632818066,
+        "period": 7.1090975960591
+      }
+    },
+    {
+      "index": 1,
+      "original_depth": 901.3100107167438,
+      "scout_rank": 304,
+      "sectors": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        11,
+        13,
+        27,
+        29,
+        32,
+        33,
+        35,
+        37,
+        38
+      ],
+      "tic": 149179763,
+      "timing": {
+        "duration": 0.15491666666666665,
+        "epoch": 2161.7424072267654,
+        "period": 4.3820672499152495
+      }
+    },
+    {
+      "index": 0,
+      "original_depth": 294.9529010362819,
+      "scout_rank": 373,
+      "sectors": [
+        8,
+        27,
+        39
+      ],
+      "tic": 261108236,
+      "timing": {
+        "duration": 0.036250000000000004,
+        "epoch": 2156.713049126487,
+        "period": 0.4782875443027033
+      }
+    },
+    {
+      "index": 2,
+      "original_depth": 400.5543828633434,
+      "scout_rank": 486,
+      "sectors": [
+        15,
+        17,
+        20,
+        22,
+        25,
+        26,
+        41,
+        49,
+        51,
+        53
+      ],
+      "tic": 229786610,
+      "timing": {
+        "duration": 0.0145,
+        "epoch": 1938.4377399928535,
+        "period": 0.6804438471347845
+      }
+    }
+  ],
+  "test": "All primary or exploratory repeats with unused sectors. Keep discovery times and masks. Measure nominal and raw flux. No local refit."
+}

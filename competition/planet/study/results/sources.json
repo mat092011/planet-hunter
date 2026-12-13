@@ -1,0 +1,646 @@
+{
+  "table": "10.26133/NEA12",
+  "query": "SELECT pl_name,hostname,pl_refname,st_refname,rowupdate,pl_pubdate,releasedate,default_flag,tran_flag,rv_flag,pl_orbeccen,pl_orbeccenlim,pl_orbincl,pl_orbincllim,pl_bmassprov,st_mass,st_masserr1,st_masserr2,st_masslim,st_rad,st_raderr1,st_raderr2,st_radlim,pl_orbper,pl_orbpererr1,pl_orbpererr2,pl_orbperlim,pl_trandep,pl_trandeperr1,pl_trandeperr2,pl_trandeplim,pl_rvamp,pl_rvamperr1,pl_rvamperr2,pl_rvamplim,pl_masse,pl_masseerr1,pl_masseerr2,pl_masselim,pl_rade,pl_radeerr1,pl_radeerr2,pl_radelim FROM ps WHERE default_flag=1 AND tran_flag=1 AND rv_flag=1 AND pl_orbeccen BETWEEN 0 AND 0.05 AND pl_orbincl BETWEEN 87 AND 93 AND pl_bmassprov='Mass' AND st_mass>0 AND st_masslim=0 AND st_masserr1>0 AND st_masserr2<0 AND st_rad>0 AND st_radlim=0 AND st_raderr1>0 AND st_raderr2<0 AND pl_orbper>0 AND pl_orbperlim=0 AND pl_orbpererr1>0 AND pl_orbpererr2<0 AND pl_trandep>0 AND pl_trandeplim=0 AND pl_trandeperr1>0 AND pl_trandeperr2<0 AND pl_rvamp>0 AND pl_rvamplim=0 AND pl_rvamperr1>0 AND pl_rvamperr2<0 AND pl_masse>0 AND pl_masselim=0 AND pl_masseerr1>0 AND pl_masseerr2<0 AND pl_rade>0 AND pl_radelim=0 AND pl_radeerr1>0 AND pl_radeerr2<0 AND pl_orbeccenlim=0 AND pl_orbincllim=0 AND pl_trandep<=1 ORDER BY pl_name",
+  "sources": [
+    {
+      "planet": "CoRoT-8 b",
+      "host": "CoRoT-8",
+      "planet_reference": "Borde et al. 2010 [2010A&A...520A..66B]",
+      "star_reference": "Borde et al. 2010 [2010A&A...520A..66B]",
+      "rowupdate": "2014-05-14",
+      "sha256": "d0496054d992a81b617e2cfd5c0dfe73ef5f19a9458985472fb62bac6a01e888"
+    },
+    {
+      "planet": "GJ 1132 b",
+      "host": "GJ 1132",
+      "planet_reference": "Xue et al. 2024 [2024ApJ...973L...8X]",
+      "star_reference": "Xue et al. 2024 [2024ApJ...973L...8X]",
+      "rowupdate": "2024-09-03",
+      "sha256": "2ea60f8680576b3aeeda5de4bf26f543d439906d3eccfa09f114d358d7565797"
+    },
+    {
+      "planet": "GJ 486 b",
+      "host": "GJ 486",
+      "planet_reference": "Weiner Mansfield et al. 2024 [2024ApJ...975L..22W]",
+      "star_reference": "Weiner Mansfield et al. 2024 [2024ApJ...975L..22W]",
+      "rowupdate": "2025-04-16",
+      "sha256": "cd4b7505ea91c27fb2b6f09b031e124afba32223726e8bb5d0c4288e642841a2"
+    },
+    {
+      "planet": "HAT-P-40 b",
+      "host": "HAT-P-40",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "0821aa06a5f515d7764a6695785ad39bbde9b44a57d231aa285f495d5779d4d0"
+    },
+    {
+      "planet": "HAT-P-8 b",
+      "host": "HAT-P-8",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "666fa64cd43b6d8f6544e2081058875e75c061a4907f27ca65010bd54d111dd8"
+    },
+    {
+      "planet": "HD 136352 b",
+      "host": "HD 136352",
+      "planet_reference": "Delrez et al. 2021 [2021NatAs...5..775D]",
+      "star_reference": "Delrez et al. 2021 [2021NatAs...5..775D]",
+      "rowupdate": "2021-08-09",
+      "sha256": "6e64bbabb266e2ed753b594793b55a2c2c828cae73319049df60d2e25d95885d"
+    },
+    {
+      "planet": "HD 136352 c",
+      "host": "HD 136352",
+      "planet_reference": "Delrez et al. 2021 [2021NatAs...5..775D]",
+      "star_reference": "Delrez et al. 2021 [2021NatAs...5..775D]",
+      "rowupdate": "2021-08-09",
+      "sha256": "79838de80609f98b0584c30e14d619f89b65fa1dfd773fa9d6165ccd15b07d71"
+    },
+    {
+      "planet": "HD 136352 d",
+      "host": "HD 136352",
+      "planet_reference": "Delrez et al. 2021 [2021NatAs...5..775D]",
+      "star_reference": "Delrez et al. 2021 [2021NatAs...5..775D]",
+      "rowupdate": "2021-08-09",
+      "sha256": "0adb45864210ff5b70b4cadb6bafb9f72f8a7c2396d462386c8bdf71118d25fd"
+    },
+    {
+      "planet": "HD 28109 b",
+      "host": "HD 28109",
+      "planet_reference": "Barone et al. 2025 [2025A&A...704A..41B]",
+      "star_reference": "Barone et al. 2025 [2025A&A...704A..41B]",
+      "rowupdate": "2025-12-04",
+      "sha256": "296cd46be66190067a3ea4a3c39d2f3372f776a13cb9caa420aefe8e56c21e3e"
+    },
+    {
+      "planet": "HD 28109 c",
+      "host": "HD 28109",
+      "planet_reference": "Barone et al. 2025 [2025A&A...704A..41B]",
+      "star_reference": "Barone et al. 2025 [2025A&A...704A..41B]",
+      "rowupdate": "2025-12-04",
+      "sha256": "2fe90418814fd88b67450886c0af5f1bf0350fc2b7b0fc5b5f6f2d5a346460b1"
+    },
+    {
+      "planet": "HD 3167 b",
+      "host": "HD 3167",
+      "planet_reference": "Coy et al. 2026 [2026ApJ..1005L..77C]",
+      "star_reference": "Coy et al. 2026 [2026ApJ..1005L..77C]",
+      "rowupdate": "2026-07-30",
+      "sha256": "af25da9397759850cc7bd69df0554dc68b51266c19de12fb1fab3e9393eb01ac"
+    },
+    {
+      "planet": "HD 3167 c",
+      "host": "HD 3167",
+      "planet_reference": "Coy et al. 2026 [2026ApJ..1005L..77C]",
+      "star_reference": "Coy et al. 2026 [2026ApJ..1005L..77C]",
+      "rowupdate": "2026-07-30",
+      "sha256": "c0effc5d3b9912b4f36a75b15bb701686df9a58dc99a0c654242d2edc93a8bcd"
+    },
+    {
+      "planet": "HD 97658 b",
+      "host": "HD 97658",
+      "planet_reference": "Ellis et al. 2021 [2021AJ....162..118E]",
+      "star_reference": "Ellis et al. 2021 [2021AJ....162..118E]",
+      "rowupdate": "2023-03-28",
+      "sha256": "f41188f75f0e714e69f03e38b2b8deca77fc0d436a51f8151d30534e130ee2e3"
+    },
+    {
+      "planet": "HR 858 d",
+      "host": "HR 858",
+      "planet_reference": "Bonfanti et al. 2025 [2025A&A...693A..90B]",
+      "star_reference": "Bonfanti et al. 2025 [2025A&A...693A..90B]",
+      "rowupdate": "2025-03-03",
+      "sha256": "190c69700687af652ca575086b1e7eac4ff747c770fb4376cc92f9f8b6df69a4"
+    },
+    {
+      "planet": "K2-285 c",
+      "host": "K2-285",
+      "planet_reference": "Palle et al. 2019 [2019A&A...623A..41P]",
+      "star_reference": "Palle et al. 2019 [2019A&A...623A..41P]",
+      "rowupdate": "2018-12-11",
+      "sha256": "ae10a896eb3d943b6edf6a60218b9be2b4635138aba22542682b46843ab73154"
+    },
+    {
+      "planet": "KELT-15 b",
+      "host": "KELT-15",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "597887e95e48a2047dcd331f3858279e64d1cf363c8a1c64099ffbbecf030684"
+    },
+    {
+      "planet": "KELT-18 b",
+      "host": "KELT-18",
+      "planet_reference": "McLeod et al. 2017 [2017AJ....153..263M]",
+      "star_reference": "McLeod et al. 2017 [2017AJ....153..263M]",
+      "rowupdate": "2017-04-24",
+      "sha256": "c22e125cf533882c4493b26730ca3fb622a332a6505b6ff11b1291e896ea6118"
+    },
+    {
+      "planet": "KELT-2 A b",
+      "host": "KELT-2 A",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "2c26dae9f8337636d8a1ca06f0ee44c8dab180f9dfc30c546f3ffce0a5fc12a2"
+    },
+    {
+      "planet": "KELT-24 b",
+      "host": "KELT-24",
+      "planet_reference": "Giovinazzi et al. 2024 [2024AJ....168..118G]",
+      "star_reference": "Giovinazzi et al. 2024 [2024AJ....168..118G]",
+      "rowupdate": "2024-08-29",
+      "sha256": "ae6f3d06cded25644694b8738c9b9a12e109063f983468c18474181952ccc2eb"
+    },
+    {
+      "planet": "Kepler-18 c",
+      "host": "Kepler-18",
+      "planet_reference": "Cochran et al. 2011 [2011ApJS..197....7C]",
+      "star_reference": "Cochran et al. 2011 [2011ApJS..197....7C]",
+      "rowupdate": "2019-03-01",
+      "sha256": "b4a8e683affeaaa1486e0224b1d742842b7219b15256eb2750fa64b12447f792"
+    },
+    {
+      "planet": "Kepler-18 d",
+      "host": "Kepler-18",
+      "planet_reference": "Cochran et al. 2011 [2011ApJS..197....7C]",
+      "star_reference": "Cochran et al. 2011 [2011ApJS..197....7C]",
+      "rowupdate": "2014-05-14",
+      "sha256": "c2c12bb0b39561df2270e086a917df2831ea03704bca9d0ecdd4591363f083ea"
+    },
+    {
+      "planet": "Kepler-77 b",
+      "host": "Kepler-77",
+      "planet_reference": "Gandolfi et al. 2013 [2013A&A...557A..74G]",
+      "star_reference": "Gandolfi et al. 2013 [2013A&A...557A..74G]",
+      "rowupdate": "2014-05-14",
+      "sha256": "38f3fe60c7b21a45f5274dfcbc06c44774988fbc9183e5905836d6eb7f6f6874"
+    },
+    {
+      "planet": "LHS 1478 b",
+      "host": "LHS 1478",
+      "planet_reference": "August et al. 2025 [2025A&A...695A.171A]",
+      "star_reference": "August et al. 2025 [2025A&A...695A.171A]",
+      "rowupdate": "2026-09-25",
+      "sha256": "1fed481cfbac54f13077187c99a27c68635b6a8fbabeaa635ae7a84859b26a9c"
+    },
+    {
+      "planet": "LTT 3780 c",
+      "host": "LTT 3780",
+      "planet_reference": "Bonfanti et al. 2024 [2024A&A...682A..66B]",
+      "star_reference": "Bonfanti et al. 2024 [2024A&A...682A..66B]",
+      "rowupdate": "2024-03-26",
+      "sha256": "22f0bf64717a6d53402e8eb190acfb67ca5b46157e2bf5d1fe953ec82484f7c3"
+    },
+    {
+      "planet": "TIC 9344899 b",
+      "host": "TIC 9344899",
+      "planet_reference": "\u0160ubjak et al. 2026 [2026A&A...709A.130S]",
+      "star_reference": "\u0160ubjak et al. 2026 [2026A&A...709A.130S]",
+      "rowupdate": "2026-07-02",
+      "sha256": "a9876b8b98169d31720a5d89a16dabd5078ee9314004f285aa1d4e9e3c9d276b"
+    },
+    {
+      "planet": "TOI-1064 b",
+      "host": "TOI-1064",
+      "planet_reference": "Wilson et al. 2022 [2022MNRAS.511.1043W]",
+      "star_reference": "Wilson et al. 2022 [2022MNRAS.511.1043W]",
+      "rowupdate": "2022-01-31",
+      "sha256": "3a2f2f42efba68e6f333ca323ad0d1e60bd59bd5419437e0b4788ffdc3d6c2ed"
+    },
+    {
+      "planet": "TOI-1260 b",
+      "host": "TOI-1260",
+      "planet_reference": "Lam et al. 2023 [2023MNRAS.519.1437L]",
+      "star_reference": "Lam et al. 2023 [2023MNRAS.519.1437L]",
+      "rowupdate": "2022-12-17",
+      "sha256": "22f882897eb2a91f6eb50517054c048532a681978758e969cb1981351515023f"
+    },
+    {
+      "planet": "TOI-1260 c",
+      "host": "TOI-1260",
+      "planet_reference": "Lam et al. 2023 [2023MNRAS.519.1437L]",
+      "star_reference": "Lam et al. 2023 [2023MNRAS.519.1437L]",
+      "rowupdate": "2022-12-17",
+      "sha256": "ac087e42f12ab52170f460874b970b4468708fab1fa300b5824d447579873d74"
+    },
+    {
+      "planet": "TOI-1260 d",
+      "host": "TOI-1260",
+      "planet_reference": "Lam et al. 2023 [2023MNRAS.519.1437L]",
+      "star_reference": "Lam et al. 2023 [2023MNRAS.519.1437L]",
+      "rowupdate": "2022-12-17",
+      "sha256": "f90ebc92bc00431d425d1571bf31b46621153d465cbbac542f81c2a06872a9ba"
+    },
+    {
+      "planet": "TOI-1452 b",
+      "host": "TOI-1452",
+      "planet_reference": "Cadieux et al. 2022 [2022AJ....164...96C]",
+      "star_reference": "Cadieux et al. 2022 [2022AJ....164...96C]",
+      "rowupdate": "2022-08-30",
+      "sha256": "3e350de479624e09c7a6d76dc6b5524eaebd48bdf1748698268cbbbec38aff13"
+    },
+    {
+      "planet": "TOI-1468 b",
+      "host": "TOI-1468",
+      "planet_reference": "Meier Vald\u00e9s et al. 2025 [2025A&A...698A..68M]",
+      "star_reference": "Meier Vald\u00e9s et al. 2025 [2025A&A...698A..68M]",
+      "rowupdate": "2025-06-11",
+      "sha256": "3fcd05b87e458a897ad32e3ed004ae22335b8fb4ba1d9ba5d40910ae484f561c"
+    },
+    {
+      "planet": "TOI-1836 b",
+      "host": "TOI-1836",
+      "planet_reference": "Heidari et al. 2025 [2025A&A...694A..36H]",
+      "star_reference": "Heidari et al. 2025 [2025A&A...694A..36H]",
+      "rowupdate": "2025-03-03",
+      "sha256": "ac0fc96e908c6e926b9d4aed2790999a89ef1c4cdfcb0e2ed7d32608d9d9ab7e"
+    },
+    {
+      "planet": "TOI-2093 c",
+      "host": "TOI-2093",
+      "planet_reference": "Sanz-Forcada et al. 2025 [2025A&A...703A..93S]",
+      "star_reference": "Sanz-Forcada et al. 2025 [2025A&A...703A..93S]",
+      "rowupdate": "2025-10-30",
+      "sha256": "1de84280cb2e7567a46033dd8b045650687be70401c59bf80edccc7cded293b8"
+    },
+    {
+      "planet": "TOI-2364 b",
+      "host": "TOI-2364",
+      "planet_reference": "Yee et al. 2023 [2023ApJS..265....1Y]",
+      "star_reference": "Yee et al. 2023 [2023ApJS..265....1Y]",
+      "rowupdate": "2023-02-27",
+      "sha256": "572a24de9aa35392c3decb6f8e0f73e290ddc167162ded8f22a44615b9b315fa"
+    },
+    {
+      "planet": "TOI-2567 b",
+      "host": "TOI-2567",
+      "planet_reference": "Yee et al. 2022 [2022AJ....164...70Y]",
+      "star_reference": "Yee et al. 2022 [2022AJ....164...70Y]",
+      "rowupdate": "2022-08-29",
+      "sha256": "d167fe52af2528293eefc640175a960cc0c0856d775e88333f554570341996cd"
+    },
+    {
+      "planet": "TOI-257 b",
+      "host": "TOI-257",
+      "planet_reference": "Addison et al. 2021 [2021MNRAS.502.3704A]",
+      "star_reference": "Addison et al. 2021 [2021MNRAS.502.3704A]",
+      "rowupdate": "2021-04-23",
+      "sha256": "993f98985cf5ebfbbe17aa1841b1855e0523fbc0c232332a35633309dfcbcc43"
+    },
+    {
+      "planet": "TOI-2583 A b",
+      "host": "TOI-2583 A",
+      "planet_reference": "Yee et al. 2023 [2023ApJS..265....1Y]",
+      "star_reference": "Yee et al. 2023 [2023ApJS..265....1Y]",
+      "rowupdate": "2023-02-27",
+      "sha256": "b88312aabc0fe079552781a72fadfe05cc90feecf523e92336109d94fb1a8c7a"
+    },
+    {
+      "planet": "TOI-3023 b",
+      "host": "TOI-3023",
+      "planet_reference": "Yee et al. 2023 [2023ApJS..265....1Y]",
+      "star_reference": "Yee et al. 2023 [2023ApJS..265....1Y]",
+      "rowupdate": "2023-02-27",
+      "sha256": "dc1ab57eaf184d5f1d095d035f4e057d1f456455e4e7b66c025f8a6bd9cb4bb7"
+    },
+    {
+      "planet": "TOI-3364 b",
+      "host": "TOI-3364",
+      "planet_reference": "Yee et al. 2023 [2023ApJS..265....1Y]",
+      "star_reference": "Yee et al. 2023 [2023ApJS..265....1Y]",
+      "rowupdate": "2023-02-27",
+      "sha256": "60eb50bcf6f8e824bc55d44ed331b02318464b6af1936737ff8cf23bec91c4c8"
+    },
+    {
+      "planet": "TOI-3688 A b",
+      "host": "TOI-3688 A",
+      "planet_reference": "Yee et al. 2023 [2023ApJS..265....1Y]",
+      "star_reference": "Yee et al. 2023 [2023ApJS..265....1Y]",
+      "rowupdate": "2023-02-27",
+      "sha256": "80c29cab6cc2d17ff813bf4288e287b6c165fe9c912a734fea686077c7f9bf8a"
+    },
+    {
+      "planet": "TOI-3976 A b",
+      "host": "TOI-3976 A",
+      "planet_reference": "Yee et al. 2023 [2023ApJS..265....1Y]",
+      "star_reference": "Yee et al. 2023 [2023ApJS..265....1Y]",
+      "rowupdate": "2023-02-27",
+      "sha256": "4ad2aa938c8d7fa9913b481163e7c27bc66ee8c33391cbcfe5c93848f39392e3"
+    },
+    {
+      "planet": "TOI-4153 b",
+      "host": "TOI-4153",
+      "planet_reference": "Schulte et al. 2024 [2024AJ....168...32S]",
+      "star_reference": "Schulte et al. 2024 [2024AJ....168...32S]",
+      "rowupdate": "2024-11-04",
+      "sha256": "80c8c2f8f731a257dfa205fde3047347fd6fe6c7c33c5f9e3d7874a440440f1e"
+    },
+    {
+      "planet": "TOI-4458 b",
+      "host": "TOI-4458",
+      "planet_reference": "Guenther et al. 2026 [2026AJ....172...54G]",
+      "star_reference": "Guenther et al. 2026 [2026AJ....172...54G]",
+      "rowupdate": "2026-07-30",
+      "sha256": "00bd1a04f4a0317ab449b41c64c009338fcc55b0d7cb7dd14740f81f864c47a3"
+    },
+    {
+      "planet": "TOI-4552 b",
+      "host": "TOI-4552",
+      "planet_reference": "Srivastava et al. 2026 [2026A&A...709A..73S]",
+      "star_reference": "Srivastava et al. 2026 [2026A&A...709A..73S]",
+      "rowupdate": "2026-04-09",
+      "sha256": "4a088bac6f573ad3ab4e707f2c5541cf1d1ef3dec79cfdcc59afb5dc853caa5f"
+    },
+    {
+      "planet": "TOI-4602.01",
+      "host": "TOI-4602",
+      "planet_reference": "Di Maio et al. 2026 [2026A&A...709A.270D]",
+      "star_reference": "Di Maio et al. 2026 [2026A&A...709A.270D]",
+      "rowupdate": "2026-07-02",
+      "sha256": "f44fc6f7f619d9869a8c0f81fef49b31414f6549ceb362a1b6b1f38277b13cd1"
+    },
+    {
+      "planet": "TOI-5076 b",
+      "host": "TOI-5076",
+      "planet_reference": "Heidari et al. 2025 [2025A&A...694A..36H]",
+      "star_reference": "Heidari et al. 2025 [2025A&A...694A..36H]",
+      "rowupdate": "2025-03-03",
+      "sha256": "9a33fd46e9e5ea7cdcab334ebbf2a3e6d44061ee5a6b4371d285dd92788d3eba"
+    },
+    {
+      "planet": "TOI-512 b",
+      "host": "TOI-512",
+      "planet_reference": "Rodrigues et al. 2025 [2025A&A...695A.237R]",
+      "star_reference": "Rodrigues et al. 2025 [2025A&A...695A.237R]",
+      "rowupdate": "2025-03-09",
+      "sha256": "440dc4eb631ed5b5d22aa0e0ee5c4e8d906db245fc1420003d13706aa0436094"
+    },
+    {
+      "planet": "TOI-5232 b",
+      "host": "TOI-5232",
+      "planet_reference": "Schulte et al. 2024 [2024AJ....168...32S]",
+      "star_reference": "Schulte et al. 2024 [2024AJ....168...32S]",
+      "rowupdate": "2024-11-04",
+      "sha256": "c5d90a74891b3b70bae2c95c551d746a9f38bb427792cb07d6e4bae09dc455ea"
+    },
+    {
+      "planet": "TOI-5350 b",
+      "host": "TOI-5350",
+      "planet_reference": "Schulte et al. 2025 [2025MNRAS.543..292S]",
+      "star_reference": "Schulte et al. 2025 [2025MNRAS.543..292S]",
+      "rowupdate": "2025-09-25",
+      "sha256": "662fe20b2961ba2ec674454b2dd627499357db63b8e635d0ae8ebf40c6269c28"
+    },
+    {
+      "planet": "TOI-5624 b",
+      "host": "TOI-5624",
+      "planet_reference": "Bonfanti et al. 2026 [2026A&A...709A.265B]",
+      "star_reference": "Bonfanti et al. 2026 [2026A&A...709A.265B]",
+      "rowupdate": "2026-05-07",
+      "sha256": "c626c28a85dfe9edbc1221ec7fc3ed2cddda73b851551617b3b2d355f145934c"
+    },
+    {
+      "planet": "TOI-5624 e",
+      "host": "TOI-5624",
+      "planet_reference": "Bonfanti et al. 2026 [2026A&A...709A.265B]",
+      "star_reference": "Bonfanti et al. 2026 [2026A&A...709A.265B]",
+      "rowupdate": "2026-05-07",
+      "sha256": "883a225b2524b1799d7d3cc3991e2d8dccf9659cf6c0dc5d1d1abb58a6b3a5a1"
+    },
+    {
+      "planet": "TOI-5893 b",
+      "host": "TOI-5893",
+      "planet_reference": "Heidari et al. 2026 [2026arXiv261008584H]",
+      "star_reference": "Heidari et al. 2026 [2026arXiv261008584H]",
+      "rowupdate": "2026-11-05",
+      "sha256": "f97c67636c618bf03fc42c92ec5ac4193dc55ec983ae315994adaeba50daadfe"
+    },
+    {
+      "planet": "TOI-6457 b",
+      "host": "TOI-6457",
+      "planet_reference": "Heidari et al. 2026 [2026arXiv261008584H]",
+      "star_reference": "Heidari et al. 2026 [2026arXiv261008584H]",
+      "rowupdate": "2026-11-05",
+      "sha256": "f9c84965d65506a35281d5ec537d672ed6a491853bbfc5363e395c20a141592c"
+    },
+    {
+      "planet": "WASP-102 b",
+      "host": "WASP-102",
+      "planet_reference": "Schanche et al. 2025 [2025AJ....169..334S]",
+      "star_reference": "Schanche et al. 2025 [2025AJ....169..334S]",
+      "rowupdate": "2025-04-21",
+      "sha256": "7d871d687ba6bf02f40d195659b39fa9d6f2c06ac2d21ff162418b321fcae405"
+    },
+    {
+      "planet": "WASP-106 b",
+      "host": "WASP-106",
+      "planet_reference": "Wright et al. 2023 [2023AJ....166..217W]",
+      "star_reference": "Wright et al. 2023 [2023AJ....166..217W]",
+      "rowupdate": "2025-04-16",
+      "sha256": "526560ead40495c5457e18b99b56040c4d68d9f9474bf5ce27d1f966a8c15af5"
+    },
+    {
+      "planet": "WASP-116 b",
+      "host": "WASP-116",
+      "planet_reference": "Schanche et al. 2025 [2025AJ....169..334S]",
+      "star_reference": "Schanche et al. 2025 [2025AJ....169..334S]",
+      "rowupdate": "2025-04-21",
+      "sha256": "a275e875b57641e2e93d50e520c6d90bc843ad632cae2335fe175c30d354a44b"
+    },
+    {
+      "planet": "WASP-118 b",
+      "host": "WASP-118",
+      "planet_reference": "Hay et al. 2016 [2016MNRAS.463.3276H]",
+      "star_reference": "Hay et al. 2016 [2016MNRAS.463.3276H]",
+      "rowupdate": "2016-09-06",
+      "sha256": "be014ebad6fce7c862861069bf3aa057eb06f6e225697bbbb9c3d8de83489340"
+    },
+    {
+      "planet": "WASP-130 b",
+      "host": "WASP-130",
+      "planet_reference": "Hellier et al. 2017 [2017MNRAS.465.3693H]",
+      "star_reference": "Hellier et al. 2017 [2017MNRAS.465.3693H]",
+      "rowupdate": "2016-11-30",
+      "sha256": "fc9f0443bf3a99993f22aabe3a75a7c62701caa28fb80cb4991caa07abbdd2ab"
+    },
+    {
+      "planet": "WASP-141 b",
+      "host": "WASP-141",
+      "planet_reference": "Hellier et al. 2017 [2017MNRAS.465.3693H]",
+      "star_reference": "Hellier et al. 2017 [2017MNRAS.465.3693H]",
+      "rowupdate": "2016-11-30",
+      "sha256": "6db8de655fca926bf914563cdc9f52f0c831c1298e1e90cce58e4e2e878e8240"
+    },
+    {
+      "planet": "WASP-147 b",
+      "host": "WASP-147",
+      "planet_reference": "Lendl et al. 2019 [2019MNRAS.482..301L]",
+      "star_reference": "Lendl et al. 2019 [2019MNRAS.482..301L]",
+      "rowupdate": "2018-11-02",
+      "sha256": "1f6dfa8f7404b91958d8057339e25c8729229b125a42fa088aa6294a6273013f"
+    },
+    {
+      "planet": "WASP-158 b",
+      "host": "WASP-158",
+      "planet_reference": "Hellier et al. 2019 [2019MNRAS.482.1379H]",
+      "star_reference": "Hellier et al. 2019 [2019MNRAS.482.1379H]",
+      "rowupdate": "2018-10-24",
+      "sha256": "edeba193c80e8351ef99e430314b1261cfb61898b8f4502a06e2c19d81637d4a"
+    },
+    {
+      "planet": "WASP-159 b",
+      "host": "WASP-159",
+      "planet_reference": "Hellier et al. 2019 [2019MNRAS.482.1379H]",
+      "star_reference": "Hellier et al. 2019 [2019MNRAS.482.1379H]",
+      "rowupdate": "2018-10-24",
+      "sha256": "9fdffd21b5bffa2312eb16fbbbeb057455a8a458d6dffaac4df2dcea09610d83"
+    },
+    {
+      "planet": "WASP-166 b",
+      "host": "WASP-166",
+      "planet_reference": "Hellier et al. 2019 [2019MNRAS.488.3067H]",
+      "star_reference": "Hellier et al. 2019 [2019MNRAS.488.3067H]",
+      "rowupdate": "2019-07-19",
+      "sha256": "1435cc72db7fd997631306706498f6012905270216cb3af19dedd78d2662ed3a"
+    },
+    {
+      "planet": "WASP-169 b",
+      "host": "WASP-169",
+      "planet_reference": "Nielsen et al. 2019 [2019MNRAS.489.2478N]",
+      "star_reference": "Nielsen et al. 2019 [2019MNRAS.489.2478N]",
+      "rowupdate": "2019-09-04",
+      "sha256": "3a7f48410c0864e2cd658c1b35dfb33556f5a030fc89579a14ae4a043b233bb5"
+    },
+    {
+      "planet": "WASP-171 b",
+      "host": "WASP-171",
+      "planet_reference": "Nielsen et al. 2019 [2019MNRAS.489.2478N]",
+      "star_reference": "Nielsen et al. 2019 [2019MNRAS.489.2478N]",
+      "rowupdate": "2019-09-04",
+      "sha256": "40b2492e3171ab7ab52ffb30f5336ddbeaf8259d1dd6e205b2dbecda00a0f6ca"
+    },
+    {
+      "planet": "WASP-190 b",
+      "host": "WASP-190",
+      "planet_reference": "Temple et al. 2019 [2019AJ....157..141T]",
+      "star_reference": "Temple et al. 2019 [2019AJ....157..141T]",
+      "rowupdate": "2019-03-01",
+      "sha256": "f463de3f03b171b15f6f5df604d2fa9215e94303e90073919a3504769c14eec2"
+    },
+    {
+      "planet": "WASP-22 b",
+      "host": "WASP-22",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "5eee812b2040359b992aa0feaac109385b1d8d122531a1ab2fa4f8891634f430"
+    },
+    {
+      "planet": "WASP-29 b",
+      "host": "WASP-29",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "4fed32f298b0b0bd0dfb39b9b2464ac90e6b8ef8400655d0e10f0166dda004ab"
+    },
+    {
+      "planet": "WASP-38 b",
+      "host": "WASP-38",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "0d28e90d32d34fef0aa978fbf8b68d1c6d0e36d44f23a0613d56f2db0e4cde15"
+    },
+    {
+      "planet": "WASP-56 b",
+      "host": "WASP-56",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "7531ad97dee5aa31eb93bff5b8868eec7483f8cb78059dcbb34f45a174601431"
+    },
+    {
+      "planet": "WASP-60 b",
+      "host": "WASP-60",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "30b81545f1ad74d39c25811650ed1335c347273df5e86981fce2dc9983d69c9b"
+    },
+    {
+      "planet": "WASP-63 b",
+      "host": "WASP-63",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "0ae6ed47c83f84da6e12b9e61f9ff111b6ea0e777848bbd39a64a92a45620fc4"
+    },
+    {
+      "planet": "WASP-68 b",
+      "host": "WASP-68",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "e3af1fd729d14d0932865e1a274b52666cec47d7a191676383e609b6c51ad929"
+    },
+    {
+      "planet": "WASP-70 A b",
+      "host": "WASP-70 A",
+      "planet_reference": "Anderson et al. 2014 [2014MNRAS.445.1114A]",
+      "star_reference": "Anderson et al. 2014 [2014MNRAS.445.1114A]",
+      "rowupdate": "2014-10-15",
+      "sha256": "c89f572e6b7add10afbf0219d081c6b9972ee83afabf57fd69e2f93a6023b9ec"
+    },
+    {
+      "planet": "WASP-73 b",
+      "host": "WASP-73",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "f64f100ae05db3a654a7fea6feffe2b97746e387446600a06818c4de3787da0f"
+    },
+    {
+      "planet": "WASP-82 b",
+      "host": "WASP-82",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "3069e437cb9e00fecec4b6215b9a6ba3716273f3b90435db848da27dfb6673b9"
+    },
+    {
+      "planet": "WASP-88 b",
+      "host": "WASP-88",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "a1b9d44cb98e9f9c9026b871f9bdb039718170ba262f9eafa67197a571709235"
+    },
+    {
+      "planet": "WASP-95 b",
+      "host": "WASP-95",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "c24688b3ef02593086012a6142c098d1b49c42e25f5ce934281088d8c20dcfe0"
+    },
+    {
+      "planet": "WASP-99 b",
+      "host": "WASP-99",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "38952e132d9c7fff73c034ff12578189caaf55f96adb67ce01f18707fc8fc1b8"
+    },
+    {
+      "planet": "XO-4 b",
+      "host": "XO-4",
+      "planet_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "star_reference": "Stassun et al. 2017 [2017AJ....153..136S]",
+      "rowupdate": "2018-04-25",
+      "sha256": "1950b0777e587e88e08f146090b1aa86ac57bf061c678c992091ffc6097426b8"
+    }
+  ]
+}

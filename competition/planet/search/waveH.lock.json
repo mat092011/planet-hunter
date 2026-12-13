@@ -1,0 +1,6 @@
+{
+  "wave": "waveH",
+  "field_sha256": "8dc0bdaa911ea88b8a70fa9c8c475733870bbe0a3be58a997fb051fb0a0fca7b",
+  "forecasts": [],
+  "check": "Fixed box at the saved period, epoch and duration. Report event and sector counts and sign, raw and alternate apertures, half-phase, alternating depths and strongest-event removal. No timing changes."
+}

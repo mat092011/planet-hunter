@@ -1,0 +1,36 @@
+{
+  "base": {
+    "changed_order": 129,
+    "correct_pairs": 16,
+    "correct_reviews": 162,
+    "missed_radii": 9,
+    "unsupported_radii": 58,
+    "withhold_cases": 239
+  },
+  "phrase": {
+    "changed_order": null,
+    "correct_pairs": 18,
+    "correct_reviews": 18,
+    "missed_radii": 0,
+    "unsupported_radii": 239,
+    "withhold_cases": 239
+  },
+  "predictions_sha256": "1a34ca8e863ff4f76174c301dfe6ed4ebfa4d2d2541bfab9fb671cb6a0ac4c98",
+  "stars": 257,
+  "structured": {
+    "changed_order": null,
+    "correct_pairs": 257,
+    "correct_reviews": 257,
+    "missed_radii": 0,
+    "unsupported_radii": 0,
+    "withhold_cases": 239
+  },
+  "tuned": {
+    "changed_order": 9,
+    "correct_pairs": 252,
+    "correct_reviews": 252,
+    "missed_radii": 3,
+    "unsupported_radii": 1,
+    "withhold_cases": 239
+  }
+}

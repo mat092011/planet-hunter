@@ -1,0 +1,71 @@
+/* Follow-up on reading order, with the original replay's palette and type. */
+body { background: radial-gradient(ellipse 75% 34rem at 82% 0, #12293a 0, transparent 98%), var(--night) }
+header { background: #0a1119a8 }
+h1 { font-size: clamp(2.85rem, 6.6vw, 5.2rem) }
+h2 { font-size: clamp(1.95rem, 3.2vw, 2.7rem); margin-bottom: 1.05rem }
+.opening { padding: 2.3rem 0 2.2rem }
+.lead { font-size: clamp(1rem, 1.45vw, 1.19rem); max-width: 77ch }
+.tools, .price, .notebook, .ends { display: flex; align-items: center; justify-content: space-between; gap: .8rem }
+.tools { margin: 1.6rem 0 1.2rem; flex-wrap: wrap; align-items: end; justify-content: flex-start }
+.tools label { display: grid; gap: .3rem; color: var(--muted); font-size: .85rem; max-width: 100% }
+.tools select, button { padding: .5rem .85rem; max-width: 100% }
+select { min-width: 0 }
+#model { min-width: 12rem }
+.twins, .compare, .inspect, .design-text { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.7rem }
+.twins { gap: 1rem }
+.twins > div { background: #10212d; border-top: 2px solid var(--red); padding: 1.25rem 1.6rem 1.4rem }
+.twins > div + div { border-color: var(--mint) }
+.twins h2 { font: 500 1.03rem/1.5 "Segoe UI", "Helvetica Neue", sans-serif; letter-spacing: 0; margin: 0 }
+.total { font: 400 clamp(2.25rem, 4vw, 3.6rem)/1.3 var(--serif); color: var(--text); margin: .25rem 0 .45rem }
+.total strong { font-weight: inherit; color: var(--red) }
+.total span { font: .9rem var(--mono); color: var(--muted); white-space: nowrap }
+#recovered strong { color: var(--mint) }
+#interval, .small { margin-top: .9rem }
+.compare { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); align-items: start }
+.price { margin-top: 1.4rem }
+#factor { color: var(--gold); font: 500 1.7rem var(--mono); white-space: nowrap }
+#weight { width: 100%; accent-color: var(--gold); cursor: pointer; margin: .45rem 0; height: 1.8rem }
+.ends { color: var(--muted); font: .87rem var(--mono) }
+.ends button { min-height: 34px; font-size: .8rem }
+#change { color: var(--text); font-size: 1.1rem; margin-top: 1rem }
+caption { color: var(--text); font-size: 1.08rem; text-align: left; font-family: "Segoe UI", "Helvetica Neue", sans-serif; margin-bottom: .75rem }
+td, th { padding: .85rem .28rem }
+td { font-size: .95rem }
+#scores tr:nth-child(-n+2), #choices tr:nth-child(3), #estimates tr:nth-child(2) { background: #11232d }
+#scores th, #choices th, #estimates th { padding-left: .55rem; color: var(--text) }
+#scores td:last-child { color: var(--gold) }
+#scores td:nth-child(3), .disagreed { color: var(--red) }
+#scores td:nth-child(4), .matched { color: var(--mint) }
+#status { color: var(--gold); margin-top: .7rem }
+.inspect { margin-top: 1.6rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) }
+.notebook h3 { font: 1.05rem var(--mono); color: var(--mint) }
+.notebook button { font-size: .8rem; min-height: 36px }
+#notes { list-style: none; padding: 0; margin: .75rem 0 0 }
+#notes li { display: grid; grid-template-columns: 2rem auto; padding: .75rem; border-left: 2px solid var(--border); font-size: .94rem; color: #ccd7e4 }
+#notes li.edited { color: var(--text); border-color: var(--gold); background: #282520 }
+#notes li strong { color: var(--gold); font: 1rem/1.5 var(--mono) }
+.numbers { margin-top: 2.2rem }
+.numbers td { font-size: .84rem; line-height: 1.5 }
+.design-text { gap: 1rem 2.6rem }
+footer { flex-wrap: wrap; gap: .75rem }
+@media (max-width: 1020px) {
+  .compare, .inspect { grid-template-columns: minmax(0, 1fr); gap: 2rem }
+  .compare { max-width: 48rem }
+  .numbers { margin-top: 1.6rem }
+}
+@media (max-width: 670px) {
+  .twins, .design-text { grid-template-columns: minmax(0, 1fr) }
+  .twins { gap: .75rem }
+  .twins > div { padding: .8rem 1rem }
+  .twins p:not(.total) { font-size: .9rem }
+  .opening { padding: 1.8rem 0 1.4rem }
+  .tools { margin: 1.2rem 0 }
+  .tools label, .tools select { width: 100%; min-width: 0 }
+  table { table-layout: fixed }
+  th, td, .numbers td { padding: .66rem .08rem; font-size: .74rem; overflow-wrap: anywhere }
+  th:first-child { width: 29% }
+  #scores th, #choices th, #estimates th { padding-left: .24rem }
+  .comparison th:nth-child(3) { width: 23% }
+  .comparison th:nth-child(2) { width: 12.5% }
+  #notes li { padding: .65rem .5rem; grid-template-columns: 1.45rem auto }
+}

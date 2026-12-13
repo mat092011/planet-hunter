@@ -1,0 +1,29 @@
+{
+  "tic": 12096456,
+  "ra": 91.6017733923554,
+  "dec": -0.963367575729028,
+  "fit": {
+    "period": 2.688107696088792,
+    "duration": 0.13324405911856999,
+    "ingress_fraction": 0.383565837994548,
+    "depth_ppm": 339.54856161956513,
+    "epoch": 3142.196273110952
+  },
+  "prior": [
+    6,
+    33,
+    87,
+    110
+  ],
+  "extra": [
+    [
+      111,
+      1,
+      4
+    ]
+  ],
+  "mask": [],
+  "curve_sha256": "d94071d0d505f7f362eada3c0658e79feacb875e8c5567c81279baa5499add8f",
+  "visits_sha256": "fb05148e684e3dd005f5ebd434ddaf456453907038abb111ce5f5e30987307bc",
+  "purpose": "Additional timing check on an apparent offset signal. Fixed aperture, small and large. No timing changes. Use pixel localization to check a neighboring source roughly 15 arcseconds east and 7 arcseconds south."
+}

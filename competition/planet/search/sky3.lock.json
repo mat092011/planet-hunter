@@ -1,0 +1,50 @@
+{
+  "controls": {
+    "sky": {
+      "eligible": 6783,
+      "input": 10000,
+      "insufficient": 1,
+      "searched": 9999
+    }
+  },
+  "counts": {
+    "eligible": 6783,
+    "insufficient": 1,
+    "requested": 10000,
+    "searched": 9999,
+    "visit_errors": 2060
+  },
+  "first_twenty": [
+    342168734,
+    192928767,
+    374860024,
+    284363569,
+    396255067,
+    351679664,
+    445388474,
+    289536102,
+    343168139,
+    176956551,
+    199617483,
+    219846066,
+    238932690,
+    452629382,
+    259472345,
+    273653245,
+    166760122,
+    274974844,
+    161618437,
+    200372038
+  ],
+  "hashes": {
+    "checks.json": "5e06a38eda3c917405ebc3f81b4c46f1d7920fb0f6cddc9d588c1f722f87f49d",
+    "leads.json": "de44caea6d7f10876be6ba7dd2664c3dfba5fa8180a7858c0aabbd12b906e9d9",
+    "predictions.json": "3b07437ec56862e3ec234138a13c6198e51ff3aaa79aa1f0f0d1dc74fa8cd80f",
+    "source.json": "f0a1d40c390ef510f7ef4b75c086c000aa7b60a5a4eabc4e7a1277c1414f8bc4"
+  },
+  "model": "3dccf2d0f77302d7435ded40e24f3fddbf62b1064ab53f777c4e0bb301fda7c6",
+  "output": "c525ae7a71d7f2b5ca180f27b04ee8c6de9888baa13aa1a9b6076119590c7009",
+  "part": "sky3",
+  "source": "survey-15000-25000.jsonl",
+  "source_sha256": "b4e902cfc097ce075790afb1803001234dd5b1d1cdc8ffb4704901999a1a9fc7"
+}

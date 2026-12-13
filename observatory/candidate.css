@@ -1,0 +1,111 @@
+.namedCandidate h1{overflow-wrap:anywhere;letter-spacing:-.04em}
+@media(max-width:640px){
+  .headline .eyebrow{flex-wrap:wrap;font-size:10px;gap:6px;letter-spacing:.045em}
+  .namedCandidate h1{font-size:clamp(25px,7vw,34px)}
+  .case h3{overflow-wrap:anywhere}
+}
+.showcase strong{font-weight:550;color:var(--text)}
+.showcase .legend{flex-wrap:wrap}
+.showcase #chartKey{display:flex;align-items:center;gap:14px;min-height:20px;flex-wrap:wrap}
+.showcase .legendmark{color:var(--soft);display:inline-flex;gap:6px;align-items:center}
+.legendmark:before{content:"";width:7px;height:7px;border-radius:20px;background:var(--ink)}
+.legendmark.line:before{width:17px;height:0;border-top:2px solid var(--ink);background:none}
+.legendmark.dashes:before{border-top-style:dashed}
+.showcase .number{font-size:clamp(19px,1.8vw,25px)}
+.showcase .metrics .sub{font-size:12px}
+.showcase .chartfooter .csv,.showcase .row .csv{flex-shrink:0}
+.twoFits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}
+.twoFits h3{margin:6px 0}
+.twoFits .mint{color:var(--mint)}.twoFits .amber{color:var(--amber)}
+.twoFits p{font-size:14px;line-height:1.55}.twoFits>p{border-left:1px solid var(--border);padding-left:22px}
+.skyFrame{position:relative;margin:19px 0 16px}
+#vista{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--border)}
+.skyNorth,.skyScale{position:absolute;color:#e3eefa;font:13px var(--mono);text-shadow:0 1px 3px #000}
+.skyNorth{right:6%;top:6%}
+.skyScale{bottom:6%;left:6%;width:14.18%;text-align:center;border-bottom:2px solid #ccdbea;padding-bottom:5px}
+.skyLabels .seg{flex-wrap:wrap}.skyLabels button{flex:auto;padding-inline:5px;font-size:12.5px}
+.showcase .mini{min-width:0;margin-top:10px}
+.showcase .mini th,.showcase .mini td{font-size:13px;padding:12px 4px;white-space:normal}
+.showcase .mini tr:nth-child(2) td{color:var(--mint)}
+.contrastRow{margin-top:11px}
+.contrastRow select{width:105px;font-size:13px}
+#range{display:block;width:100%;margin:16px 0;cursor:pointer}
+#sectorGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(36px,1fr));gap:6px;margin-block:19px}
+#sectorGrid button{border:1px solid var(--border);background:var(--low);border-radius:6px;padding:8px 0;font:13px var(--mono);color:var(--soft)}
+#sectorGrid button:hover{border-color:var(--mint)}
+#sectorGrid [aria-pressed=true]{background:#193a3c;border-color:#50998c;color:var(--mint)}
+#sectorInfo{padding-top:18px;border-top:1px solid var(--border)}
+.showcase .barrow{grid-template-columns:77px auto 60px}
+.showcase .barrow .track::after{left:47%}
+.showcase .barrow .track{overflow:hidden}
+.showcase .tip{z-index:3}
+@media(max-width:1100px){
+  .showcase .plotPanel .row{flex-wrap:wrap}
+  .showcase .seg button{padding-inline:9px}
+  .showcase .skyLabels button{padding-inline:3px}
+  .showcase .metrics .number{font-size:19px}
+}
+@media(max-width:640px){
+ .showcase .legend{margin-inline:16px;gap:3px}
+ .showcase .seg button{font-size:12px;padding-inline:5px}
+ .showcase .twoFits{grid-template-columns:1fr;gap:17px}
+ .twoFits>p{border-left:none;padding-left:0}
+ .showcase .tip{font-size:11px}
+ .showcase .mini th,.showcase .mini td{font-size:12px}
+ .showcase .barrow{grid-template-columns:67px auto 44px}
+}
+@media(max-width:385px){
+ .showcase .seg button{font-size:11px;padding-inline:2px}
+ .showcase .plot{margin-inline:6px}
+ .showcase #chartKey{gap:9px}
+}
+/* Signed detector loss and the aggregate review budget share a compact row. */
+.cycleLabel,.budgetRange{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cycleLabel{margin:12px 0 16px}
+.cycleLabel .csv{flex-shrink:0}
+.budgetRange{margin-top:22px;color:var(--soft)}
+.budgetRange input{flex:1;min-width:40px;cursor:pointer}
+.budgetRange output{font:600 16px var(--mono);min-width:2.1em;color:var(--mint);text-align:right}
+.stripes{display:grid;gap:14px;margin:23px 0 17px}
+.barline{display:grid;grid-template-columns:125px 1fr 54px 74px;align-items:center;gap:15px;font-size:14px}
+.barline b,.barline span:last-child{text-align:right;font:14px var(--mono)}
+.barline span:last-child{font-size:12px;color:var(--soft)}
+.barline b{font-weight:600}
+.gauge{height:13px;border-radius:4px;background:var(--border);overflow:hidden}
+.gauge i{height:100%;display:block;border-radius:4px}
+@media(max-width:640px){
+  .barline{grid-template-columns:64px 1fr 42px 57px;font-size:12px;gap:6px}
+  .barline b,.barline span:last-child{font-size:11px}
+  .budgetRange{font-size:12px;gap:7px}
+  .gauge{height:10px}
+}
+#planner{margin-top:20px}
+.planGrid{display:grid;grid-template-columns:1.75fr 1fr;gap:32px;margin-top:22px}
+.planGrid>div{min-width:0}
+.mapTitle{flex-wrap:wrap}
+#earth{width:100%;height:auto;display:block;margin:14px 0;border-radius:10px;cursor:crosshair;outline:1px solid var(--border)}
+.mapLegend{display:flex;flex-wrap:wrap;gap:6px 21px;color:var(--soft);font-size:13px}
+.mapLegend span{display:flex;align-items:center;gap:7px}
+.mapLegend span:before{content:"";width:12px;height:12px;border-radius:3px;background:#1d7e70;border:1px solid #ffffff3b}
+.mapLegend span:nth-child(2):before{background:#223656}
+.mapLegend span:nth-child(3):before{background:#121b2a}
+.siteData>.picker{display:block;margin:8px 0 15px}
+.coords{display:flex;gap:12px;font-size:13px;color:var(--soft)}
+.coords label{min-width:0;flex:1}
+.coords input,.siteData select{width:100%;max-width:100%;min-width:0}
+.coords input{padding:10px 12px;color:var(--text);margin-top:6px}
+.planGrid .small{margin:8px 0}
+#viewSite h3{margin:17px 0 7px;font-size:17px}
+#viewSite .mint{color:var(--mint)}
+#viewSite .amber{color:var(--amber)}
+#firstFit{margin-top:12px}
+#firstFit[hidden]{display:none}
+.zAxis,.zRow{display:flex;align-items:center;justify-content:space-between;font:13px var(--mono);color:var(--soft)}
+.zAxis{margin:18px 0 3px;padding-inline:3%}
+#ztfPlot svg{background:var(--low);border-radius:8px;display:block;margin-bottom:8px}
+.zRow{display:grid;grid-template-columns:1fr .85fr 1.5fr;gap:8px;padding:12px 0;border-bottom:1px solid var(--border)}
+.zRow b:last-child{text-align:right;font-weight:550;color:var(--text)}
+.zRow span{text-align:center}
+@media(max-width:520px){.zRow{font-size:11px;grid-template-columns:.95fr 1fr 1.56fr;gap:4px}}
+@media(max-width:890px){.planGrid{grid-template-columns:1fr;gap:18px}}
+@media(max-width:640px){.mapTitle .picker,.mapTitle select{width:100%;max-width:100%}.mapTitle select{font-size:13px}}

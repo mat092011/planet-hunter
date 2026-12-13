@@ -1,0 +1,30 @@
+{
+  "part": "fast2",
+  "report": "16a1c6167768f4001b974f244629ecf6bc08dd174fc9ab48c0d727bd61535aac",
+  "forecasts": [
+    {
+      "tic": 147605393,
+      "prior": [
+        14,
+        20,
+        21,
+        40,
+        41,
+        47
+      ],
+      "extra": [
+        60,
+        74
+      ],
+      "timing": {
+        "period": 14.563269399364524,
+        "duration": 0.22051637595454912,
+        "ingress_fraction": 0.2672563406720096,
+        "depth_ppm": 171.01021167004967,
+        "epoch": 2153.382524999827
+      },
+      "fit_sha256": "64e283cb14e5cbd1af025b2810eb93ba1e622b6cbd633d9b2ed695da082adeab"
+    }
+  ],
+  "method": "Selected after the two-minute study. Evaluate the QLP product at this unmodified timing on additional visits in the footprint. Use deep_follow.measure with visits.summary with a linear baseline, report both signed depths and all missed windows. Check the same exposures with SPOC full-frame pixels and a 2.25 pixel aperture. No timing adjustment."
+}

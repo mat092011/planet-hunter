@@ -1,0 +1,41 @@
+{
+  "first_twenty": [
+    287868705,
+    298755723,
+    168060244,
+    336752218,
+    407087462,
+    159848273,
+    442923242,
+    65900294,
+    234571455,
+    259000798,
+    327125077,
+    432467800,
+    229764501,
+    229775789,
+    230124762,
+    243354245,
+    269747214,
+    284649682,
+    289569195,
+    309558698
+  ],
+  "inputs_sha256": "7257c56d65dce17c62d27996f7afa2f12ea9e3fd6ec9e7488b1e8ee32f386b48",
+  "measured": 4311,
+  "predictions_sha256": "07f62795118963a892a8da8178c57a5715edd9e690d6a9be992d541b2ec626d3",
+  "rankings_sha256": "098494162b29517cd4c3159024f0b92c736363c4cd6621d4125643689193ca07",
+  "surveys": {
+    "coolG": {
+      "early.jsonl": "ccb5e6a76d460d68b0b9c52236e1058fa46bf8faa45392bc48a7234f18133667",
+      "leads.json": "6b86df873f8878a235e19e18e015d0ff01c2fe8494e6d3f45c53137151af39bd",
+      "ordered.json": "5704f8cfb51f7878b58996e61b85af8c7cf61abb5583302600b63b655fc7e565"
+    },
+    "warmF": {
+      "early.jsonl": "d0cc9bb57dbb59f7ecc88b518f8f37af81a11c7494b91c3df27f2fd34dbcc3e3",
+      "leads.json": "150a8003fc913d86c9e812735e5689df8569620c43b7b0cc0d1b868779f7bf27",
+      "ordered.json": "10e24b2c7cf7f43fd036ef108be481bb6597d28951cc143928cd9b406220d9ae"
+    }
+  },
+  "tag": "prospect3"
+}

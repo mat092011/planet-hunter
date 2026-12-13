@@ -1,0 +1,22 @@
+{
+  "target": "4655020799648691328",
+  "tic": 294671640,
+  "purpose": "Check for unresolved light near the proposed host. The example unseen binary would contribute roughly ten percent of the measured Gaia G flux under one color assumption. Its existence is uncertain.",
+  "identified_before_fit": "Examined the public Gaia DR4 source flags, sample geometry, a few raw windows, control list and neighbor coordinates. Follow-up planned after seeing the TESS and VISTA data. No directional scores or injections yet.",
+  "epoch_image": {
+    "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/EpochImageGoldenSample/data/region=801030/sector_001/EpochImageGoldenSample_801030_001_003.parquet",
+    "bytes": 75698786,
+    "sha256": "95e83c4a33d375a943778901b493a5a5370497e7f9e3347f037c82768577ec40"
+  },
+  "epoch_astrometry": {
+    "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/EpochAstrometryGoldenSample/data/region=801030/sector_001/EpochAstrometryGoldenSample_801030_001_001.parquet",
+    "bytes": 197636730,
+    "sha256": "32232dfca80e09d194718d52cf76df07e31549901d664a0fb0a2f5b9f9d4783e"
+  },
+  "method": "Use untruncated one-dimensional AF2 through AF9 windows of class 2. Estimate a common profile from other field stars. Remove a baseline, slope, primary amplitude and small centering error per window. For a second profile displaced by a fixed angle on the sky, combine the matched residuals within a transit, then use a median across scans with enough projected separation. Report sensitivity to assumptions.",
+  "controls": "From other stars in this same image file with at least 45 class 2 transits in 14.45 < G < 15.95 and no flagged blends or multiple peaks, sort on the absolute difference in effective wavenumber plus 0.01 times the magnitude difference. Use the closest 24 to estimate the profile and the next 64 as comparison stars. Treat them as empirical controls with unknown companions. Also check the brighter components of all distinct close pairs within the same file at separations of 100 to 450 milliarcseconds. These are known to us before measuring the image residuals.",
+  "grid_mas": [100, 125, 150, 175, 200, 225, 250, 275, 300, 325, 350, 375, 400, 425, 450],
+  "angles_deg": [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160, 170, 180, 190, 200, 210, 220, 230, 240, 250, 260, 270, 280, 290, 300, 310, 320, 330, 340, 350],
+  "relative_to_primary": [0.02, 0.05, 0.1],
+  "trial": "Inject shifted copies into the actual target residuals. Count a recovery when the peak across the full grid exceeds every comparison star peak and lies within 60 milliarcseconds of the added source. This is a fixed-window diagnostic. It cannot test the original onboard selection or completely rule out a companion."
+}

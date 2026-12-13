@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "eligible": 6755,
+    "requested": 9000,
+    "searched": 9000,
+    "visit_errors": 939
+  },
+  "filter_output": "da711d5348108af7225cd3b1d10076b814ed34e9bfd6efbf91665993bad8615d",
+  "first_twenty": [
+    25079172,
+    394030249,
+    377050945,
+    470679785,
+    308308097,
+    160420695,
+    233612176,
+    207494956,
+    303835586,
+    367755564,
+    258875279,
+    441796612,
+    383553107,
+    240412205,
+    268403289,
+    237304895,
+    160073171,
+    416402198,
+    400250484,
+    377049653
+  ],
+  "forecast_output": "8d48a95a25e902007d89d0887323dc29dc979cad47be009860caf74b9a941de6",
+  "hashes": {
+    "checks.json": "a0befa2a06c4db1b95ca489701f20c7be941621fb4302384961eb2a855aa525f",
+    "leads.json": "04c73bfff79453f1d9b877b35a622f07c92dcff062171ccf20d60a132c670a17",
+    "predictions.json": "9777386c55e9f1cc53a702b813b0a04cc1868a070bfec4d6cf1077a804361ac0",
+    "source.json": "424aa19d405e63a2927e21ca1c201e3fcfe9761fb0cddbf842bcaba501e65474"
+  },
+  "part": "more1",
+  "source": "extension-0-9000.jsonl",
+  "source_sha256": "b3901ce3a2124599387c86a07fe2dbe3b5bcdef9742da8a9cdcb6c6b5c97317f"
+}

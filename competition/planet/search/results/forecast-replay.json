@@ -1,0 +1,41 @@
+{
+  "adapters": {
+    "e3s3217": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "3d53a855a68e4ab2737cc8200ff71636a17772586a01cc7858b94866b6d0bb6d"
+    }
+  },
+  "checkout": "bdaeb0f7fe4a9733bfb9a51c3220407823e18f9c",
+  "checks": {
+    "fit": {
+      "different_margins": {
+        "base": 0,
+        "e3s3217": 0
+      },
+      "score_sha256": "05d4f104c12ddb9a09bf4febb6eca7e1b71040fa3ce9c1125720c494d07fe5ed",
+      "scoring_seconds": 77.521,
+      "train_loss": 0.06695,
+      "train_runtime_seconds": 53.66,
+      "wall_seconds": 206.203
+    },
+    "predict": {
+      "different_margins": {
+        "base": 0,
+        "e3s3217": 0
+      },
+      "score_sha256": "05d4f104c12ddb9a09bf4febb6eca7e1b71040fa3ce9c1125720c494d07fe5ed",
+      "scoring_seconds": 90.767,
+      "wall_seconds": 112.482
+    }
+  },
+  "epochs": 3,
+  "external_cases": 2928,
+  "hardware": "NVIDIA H200",
+  "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.1",
+  "input_sha256": "90e13d664879e454291b838d7045134d8795500419c3f513e9f6a13d2ede3764",
+  "max_train_tokens": 302,
+  "messages": 684,
+  "seed": 3217,
+  "train_sha256": "e2a41acb1e70f80f76e81a578d4cc33cf2023fc2cfbf3e1286e08310eb7db0bf",
+  "training_steps": 129
+}

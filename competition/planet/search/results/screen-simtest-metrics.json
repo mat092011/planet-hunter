@@ -1,0 +1,102 @@
+{
+  "controls": {
+    "blend": {
+      "eligible": 408,
+      "input": 500,
+      "matched": 114,
+      "searched": 500
+    },
+    "planet": {
+      "eligible": 894,
+      "input": 1000,
+      "matched": 701,
+      "searched": 1000
+    },
+    "quiet": {
+      "eligible": 338,
+      "input": 500,
+      "matched": 0,
+      "searched": 500
+    }
+  },
+  "counts": {
+    "eligible": 1640,
+    "requested": 2000,
+    "searched": 2000,
+    "visit_errors": 466
+  },
+  "metrics": {
+    "base": {
+      "100": {
+        "blend": 11,
+        "planet_match": 79,
+        "planet_miss": 6,
+        "quiet": 4
+      },
+      "1640": {
+        "blend": 408,
+        "planet_match": 701,
+        "planet_miss": 193,
+        "quiet": 338
+      },
+      "20": {
+        "planet_match": 20
+      },
+      "auroc": 0.69677731036903,
+      "average_precision": 0.6180609205373462
+    },
+    "e3s3217": {
+      "100": {
+        "planet_match": 100
+      },
+      "1640": {
+        "blend": 408,
+        "planet_match": 701,
+        "planet_miss": 193,
+        "quiet": 338
+      },
+      "20": {
+        "planet_match": 20
+      },
+      "auroc": 0.9851801549285291,
+      "average_precision": 0.9738706817210535
+    },
+    "snr": {
+      "100": {
+        "blend": 1,
+        "planet_match": 98,
+        "quiet": 1
+      },
+      "1640": {
+        "blend": 408,
+        "planet_match": 701,
+        "planet_miss": 193,
+        "quiet": 338
+      },
+      "20": {
+        "planet_match": 20
+      },
+      "auroc": 0.8597492704017841,
+      "average_precision": 0.8174471106473364
+    },
+    "trees": {
+      "100": {
+        "planet_match": 100
+      },
+      "1640": {
+        "blend": 408,
+        "planet_match": 701,
+        "planet_miss": 193,
+        "quiet": 338
+      },
+      "20": {
+        "planet_match": 20
+      },
+      "auroc": 0.9871946207988284,
+      "average_precision": 0.9815794996428249
+    }
+  },
+  "part": "simtest",
+  "source": "validation-0-2000.jsonl",
+  "source_sha256": "0cfa6f2c292ae0dd98689f5c1db1fc261eddc69aa64833e0ae601a41ba3c504f"
+}

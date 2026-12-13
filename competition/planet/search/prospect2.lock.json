@@ -1,0 +1,41 @@
+{
+  "first_twenty": [
+    295276896,
+    92580363,
+    376925910,
+    382309998,
+    78815918,
+    229595346,
+    233098692,
+    235990463,
+    329170865,
+    188639620,
+    198240513,
+    219798832,
+    256183080,
+    406836408,
+    154847925,
+    237305543,
+    286247926,
+    359981490,
+    409171147,
+    410371245
+  ],
+  "inputs_sha256": "1093ad71c8013b35d371cb6e71787cd1d234cbd404c7f3d82f5c3f549e5ca858",
+  "measured": 3366,
+  "predictions_sha256": "eca18e4e73346bae5f80313a9ad0770bdc54b8847203f4ea5f0552208c84d2d3",
+  "rankings_sha256": "3cc182ed481a0c509f013998f84a6ff65b5bccb2cd4591e409501fad11ee1ad1",
+  "surveys": {
+    "coolF": {
+      "early.jsonl": "81b793f73d2836d0558ac4fd3180f9f52cbd8df15ce38873fdaa145e99287fa3",
+      "leads.json": "f3fe1947459664e4f71f7a2be67422658ea58fa67892bf886a13b4e67a3c59c4",
+      "ordered.json": "d476c7ca3705d094d0af7b33769146b78fc579f8b12bcaf1385297b7f4c2615c"
+    },
+    "warmE": {
+      "early.jsonl": "c6aa5c05e439fa863f12389f1a6d7ec819eec83bdfbd17a2ab4e7ae463fb3af9",
+      "leads.json": "af128dcc42ef4131a4aa6e0eba3a609fc30fc9c5c501d5d1bae2320033530ff9",
+      "ordered.json": "978dec3ed320f4b23fc877c3f982369bfe4754f3c33eee473d61a73c772b7d93"
+    }
+  },
+  "tag": "prospect2"
+}

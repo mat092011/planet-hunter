@@ -1,0 +1,1129 @@
+{
+  "followup": {
+    "bright1": {
+      "n": 15,
+      "positions": {
+        "inconclusive": 10,
+        "offset": 5
+      },
+      "warnings": {
+        "alternating": 2,
+        "any": 14,
+        "catalog": 8,
+        "duration": 10,
+        "offset": 5,
+        "shorter": 5,
+        "smooth": 4
+      }
+    },
+    "bright2": {
+      "n": 42,
+      "positions": {
+        "consistent": 2,
+        "inconclusive": 26,
+        "offset": 14
+      },
+      "warnings": {
+        "alternating": 10,
+        "any": 42,
+        "catalog": 15,
+        "duration": 33,
+        "offset": 14,
+        "shorter": 25,
+        "smooth": 13
+      }
+    },
+    "deep1": {
+      "n": 18,
+      "positions": {
+        "consistent": 2,
+        "inconclusive": 10,
+        "offset": 6
+      },
+      "warnings": {
+        "alternating": 2,
+        "any": 18,
+        "catalog": 11,
+        "duration": 11,
+        "offset": 6,
+        "shorter": 10,
+        "smooth": 3
+      }
+    },
+    "deep2": {
+      "n": 66,
+      "positions": {
+        "consistent": 4,
+        "inconclusive": 38,
+        "offset": 24
+      },
+      "warnings": {
+        "alternating": 20,
+        "any": 63,
+        "catalog": 44,
+        "duration": 49,
+        "longer": 4,
+        "offset": 24,
+        "shorter": 32,
+        "smooth": 16
+      }
+    },
+    "deep3": {
+      "n": 86,
+      "positions": {
+        "inconclusive": 66,
+        "offset": 20
+      },
+      "warnings": {
+        "alternating": 22,
+        "any": 81,
+        "catalog": 43,
+        "duration": 53,
+        "longer": 2,
+        "offset": 20,
+        "shorter": 37,
+        "smooth": 26
+      }
+    },
+    "deep4": {
+      "n": 87,
+      "positions": {
+        "consistent": 3,
+        "inconclusive": 43,
+        "offset": 41
+      },
+      "warnings": {
+        "alternating": 23,
+        "any": 84,
+        "catalog": 42,
+        "duration": 62,
+        "offset": 41,
+        "shorter": 43,
+        "smooth": 22
+      }
+    },
+    "fast1": {
+      "n": 2,
+      "positions": {
+        "consistent": 1,
+        "inconclusive": 1
+      },
+      "warnings": {
+        "alternating": 1,
+        "any": 2,
+        "catalog": 2,
+        "shorter": 2,
+        "smooth": 2
+      }
+    },
+    "fast2": {
+      "n": 4,
+      "positions": {
+        "consistent": 2,
+        "inconclusive": 2
+      },
+      "warnings": {
+        "any": 3,
+        "catalog": 1,
+        "duration": 1,
+        "smooth": 2
+      }
+    },
+    "fast3": {
+      "n": 7,
+      "positions": {
+        "consistent": 2,
+        "inconclusive": 5
+      },
+      "warnings": {
+        "alternating": 2,
+        "any": 7,
+        "catalog": 3,
+        "duration": 5,
+        "shorter": 3,
+        "smooth": 1
+      }
+    },
+    "more1": {
+      "n": 103,
+      "positions": {
+        "consistent": 6,
+        "inconclusive": 66,
+        "offset": 31
+      },
+      "warnings": {
+        "alternating": 27,
+        "any": 97,
+        "catalog": 29,
+        "duration": 68,
+        "longer": 5,
+        "offset": 31,
+        "shorter": 48,
+        "smooth": 25
+      }
+    },
+    "more2": {
+      "n": 142,
+      "positions": {
+        "consistent": 14,
+        "inconclusive": 67,
+        "offset": 61
+      },
+      "warnings": {
+        "alternating": 23,
+        "any": 131,
+        "catalog": 35,
+        "duration": 88,
+        "longer": 4,
+        "offset": 61,
+        "shorter": 61,
+        "smooth": 24
+      }
+    },
+    "more3": {
+      "n": 151,
+      "positions": {
+        "consistent": 10,
+        "inconclusive": 73,
+        "offset": 68
+      },
+      "warnings": {
+        "alternating": 33,
+        "any": 144,
+        "catalog": 26,
+        "duration": 108,
+        "longer": 7,
+        "offset": 68,
+        "shorter": 71,
+        "smooth": 25
+      }
+    },
+    "more4": {
+      "n": 182,
+      "positions": {
+        "consistent": 5,
+        "inconclusive": 103,
+        "offset": 74
+      },
+      "warnings": {
+        "alternating": 50,
+        "any": 175,
+        "catalog": 29,
+        "duration": 125,
+        "longer": 7,
+        "offset": 74,
+        "shorter": 85,
+        "smooth": 50
+      }
+    },
+    "more5": {
+      "n": 190,
+      "positions": {
+        "consistent": 7,
+        "inconclusive": 90,
+        "offset": 93
+      },
+      "warnings": {
+        "alternating": 56,
+        "any": 180,
+        "catalog": 34,
+        "duration": 115,
+        "longer": 8,
+        "offset": 93,
+        "shorter": 97,
+        "smooth": 35
+      }
+    },
+    "more6": {
+      "n": 176,
+      "positions": {
+        "consistent": 11,
+        "inconclusive": 97,
+        "offset": 68
+      },
+      "warnings": {
+        "alternating": 41,
+        "any": 163,
+        "catalog": 30,
+        "duration": 110,
+        "longer": 10,
+        "offset": 68,
+        "shorter": 75,
+        "smooth": 36
+      }
+    },
+    "more7": {
+      "n": 191,
+      "positions": {
+        "consistent": 9,
+        "inconclusive": 111,
+        "offset": 71
+      },
+      "warnings": {
+        "alternating": 59,
+        "any": 182,
+        "catalog": 24,
+        "duration": 121,
+        "longer": 6,
+        "offset": 71,
+        "shorter": 86,
+        "smooth": 48
+      }
+    },
+    "more8": {
+      "n": 180,
+      "positions": {
+        "consistent": 4,
+        "inconclusive": 95,
+        "offset": 81
+      },
+      "warnings": {
+        "alternating": 54,
+        "any": 169,
+        "catalog": 20,
+        "duration": 124,
+        "longer": 8,
+        "offset": 81,
+        "shorter": 75,
+        "smooth": 41
+      }
+    },
+    "sky1": {
+      "n": 29,
+      "positions": {
+        "consistent": 1,
+        "inconclusive": 22,
+        "offset": 6
+      },
+      "warnings": {
+        "alternating": 8,
+        "any": 28,
+        "catalog": 20,
+        "duration": 13,
+        "offset": 6,
+        "shorter": 13,
+        "smooth": 7
+      }
+    },
+    "sky2": {
+      "n": 85,
+      "positions": {
+        "consistent": 4,
+        "inconclusive": 60,
+        "offset": 20,
+        "unavailable": 1
+      },
+      "warnings": {
+        "alternating": 26,
+        "any": 77,
+        "catalog": 49,
+        "duration": 43,
+        "longer": 3,
+        "offset": 20,
+        "shorter": 40,
+        "smooth": 27
+      }
+    },
+    "sky3": {
+      "n": 108,
+      "positions": {
+        "inconclusive": 84,
+        "offset": 24
+      },
+      "warnings": {
+        "alternating": 26,
+        "any": 101,
+        "catalog": 71,
+        "duration": 50,
+        "longer": 1,
+        "offset": 24,
+        "shorter": 46,
+        "smooth": 29
+      }
+    },
+    "sky4": {
+      "n": 129,
+      "positions": {
+        "consistent": 3,
+        "inconclusive": 93,
+        "offset": 33
+      },
+      "warnings": {
+        "alternating": 34,
+        "any": 119,
+        "catalog": 85,
+        "duration": 63,
+        "longer": 5,
+        "offset": 33,
+        "shorter": 54,
+        "smooth": 31
+      }
+    },
+    "sky5": {
+      "n": 171,
+      "positions": {
+        "consistent": 4,
+        "inconclusive": 113,
+        "offset": 54
+      },
+      "warnings": {
+        "alternating": 42,
+        "any": 163,
+        "catalog": 110,
+        "duration": 95,
+        "longer": 5,
+        "offset": 54,
+        "shorter": 67,
+        "smooth": 41
+      }
+    }
+  },
+  "surveys": {
+    "bright": {
+      "batches": 2,
+      "counts": {
+        "forecast": {
+          "100": {
+            "available": 190,
+            "fixed": 25,
+            "supported": 25
+          },
+          "20": {
+            "available": 38,
+            "fixed": 9,
+            "supported": 9
+          },
+          "all": {
+            "available": 9418,
+            "fixed": 57,
+            "supported": 56
+          }
+        },
+        "forecast_base": {
+          "100": {
+            "available": 170,
+            "fixed": 3,
+            "supported": 3
+          },
+          "20": {
+            "available": 31,
+            "fixed": 1,
+            "supported": 1
+          },
+          "all": {
+            "available": 9418,
+            "fixed": 57,
+            "supported": 56
+          }
+        },
+        "forecast_trees": {
+          "100": {
+            "available": 200,
+            "fixed": 30,
+            "supported": 30
+          },
+          "20": {
+            "available": 40,
+            "fixed": 12,
+            "supported": 12
+          },
+          "all": {
+            "available": 9418,
+            "fixed": 57,
+            "supported": 56
+          }
+        },
+        "joint": {
+          "100": {
+            "available": 158,
+            "fixed": 7,
+            "supported": 7
+          },
+          "20": {
+            "available": 36,
+            "fixed": 2,
+            "supported": 2
+          },
+          "all": {
+            "available": 9418,
+            "fixed": 57,
+            "supported": 56
+          }
+        },
+        "scout": {
+          "100": {
+            "available": 146,
+            "fixed": 2,
+            "supported": 2
+          },
+          "20": {
+            "available": 30,
+            "fixed": 0,
+            "supported": 0
+          },
+          "all": {
+            "available": 9418,
+            "fixed": 57,
+            "supported": 56
+          }
+        },
+        "scout_base": {
+          "100": {
+            "available": 192,
+            "fixed": 3,
+            "supported": 3
+          },
+          "20": {
+            "available": 38,
+            "fixed": 0,
+            "supported": 0
+          },
+          "all": {
+            "available": 9418,
+            "fixed": 57,
+            "supported": 56
+          }
+        },
+        "scout_trees": {
+          "100": {
+            "available": 145,
+            "fixed": 0,
+            "supported": 0
+          },
+          "20": {
+            "available": 24,
+            "fixed": 0,
+            "supported": 0
+          },
+          "all": {
+            "available": 9418,
+            "fixed": 57,
+            "supported": 56
+          }
+        },
+        "snr": {
+          "100": {
+            "available": 180,
+            "fixed": 8,
+            "supported": 8
+          },
+          "20": {
+            "available": 38,
+            "fixed": 2,
+            "supported": 2
+          },
+          "all": {
+            "available": 9418,
+            "fixed": 57,
+            "supported": 56
+          }
+        }
+      },
+      "ranked": 10703
+    },
+    "deep": {
+      "batches": 4,
+      "counts": {
+        "forecast": {
+          "100": {
+            "available": 386,
+            "fixed": 119,
+            "supported": 119
+          },
+          "20": {
+            "available": 79,
+            "fixed": 51,
+            "supported": 51
+          },
+          "all": {
+            "available": 18285,
+            "fixed": 257,
+            "supported": 255
+          }
+        },
+        "forecast_base": {
+          "100": {
+            "available": 367,
+            "fixed": 10,
+            "supported": 10
+          },
+          "20": {
+            "available": 73,
+            "fixed": 3,
+            "supported": 3
+          },
+          "all": {
+            "available": 18285,
+            "fixed": 257,
+            "supported": 255
+          }
+        },
+        "forecast_trees": {
+          "100": {
+            "available": 399,
+            "fixed": 151,
+            "supported": 150
+          },
+          "20": {
+            "available": 80,
+            "fixed": 54,
+            "supported": 54
+          },
+          "all": {
+            "available": 18285,
+            "fixed": 257,
+            "supported": 255
+          }
+        },
+        "joint": {
+          "100": {
+            "available": 359,
+            "fixed": 43,
+            "supported": 43
+          },
+          "20": {
+            "available": 72,
+            "fixed": 26,
+            "supported": 26
+          },
+          "all": {
+            "available": 18285,
+            "fixed": 257,
+            "supported": 255
+          }
+        },
+        "scout": {
+          "100": {
+            "available": 354,
+            "fixed": 17,
+            "supported": 17
+          },
+          "20": {
+            "available": 64,
+            "fixed": 7,
+            "supported": 7
+          },
+          "all": {
+            "available": 18285,
+            "fixed": 257,
+            "supported": 255
+          }
+        },
+        "scout_base": {
+          "100": {
+            "available": 388,
+            "fixed": 15,
+            "supported": 15
+          },
+          "20": {
+            "available": 78,
+            "fixed": 3,
+            "supported": 3
+          },
+          "all": {
+            "available": 18285,
+            "fixed": 257,
+            "supported": 255
+          }
+        },
+        "scout_trees": {
+          "100": {
+            "available": 321,
+            "fixed": 0,
+            "supported": 0
+          },
+          "20": {
+            "available": 63,
+            "fixed": 0,
+            "supported": 0
+          },
+          "all": {
+            "available": 18285,
+            "fixed": 257,
+            "supported": 255
+          }
+        },
+        "snr": {
+          "100": {
+            "available": 384,
+            "fixed": 75,
+            "supported": 75
+          },
+          "20": {
+            "available": 77,
+            "fixed": 34,
+            "supported": 34
+          },
+          "all": {
+            "available": 18285,
+            "fixed": 257,
+            "supported": 255
+          }
+        }
+      },
+      "ranked": 19108
+    },
+    "fast": {
+      "batches": 3,
+      "counts": {
+        "forecast": {
+          "100": {
+            "available": 230,
+            "fixed": 9,
+            "supported": 9
+          },
+          "20": {
+            "available": 51,
+            "fixed": 6,
+            "supported": 6
+          },
+          "all": {
+            "available": 2220,
+            "fixed": 13,
+            "supported": 13
+          }
+        },
+        "forecast_base": {
+          "100": {
+            "available": 203,
+            "fixed": 1,
+            "supported": 1
+          },
+          "20": {
+            "available": 41,
+            "fixed": 0,
+            "supported": 0
+          },
+          "all": {
+            "available": 2220,
+            "fixed": 13,
+            "supported": 13
+          }
+        },
+        "forecast_trees": {
+          "100": {
+            "available": 292,
+            "fixed": 10,
+            "supported": 10
+          },
+          "20": {
+            "available": 60,
+            "fixed": 8,
+            "supported": 8
+          },
+          "all": {
+            "available": 2220,
+            "fixed": 13,
+            "supported": 13
+          }
+        },
+        "joint": {
+          "100": {
+            "available": 157,
+            "fixed": 3,
+            "supported": 3
+          },
+          "20": {
+            "available": 25,
+            "fixed": 0,
+            "supported": 0
+          },
+          "all": {
+            "available": 2220,
+            "fixed": 13,
+            "supported": 13
+          }
+        },
+        "scout": {
+          "100": {
+            "available": 155,
+            "fixed": 0,
+            "supported": 0
+          },
+          "20": {
+            "available": 27,
+            "fixed": 0,
+            "supported": 0
+          },
+          "all": {
+            "available": 2220,
+            "fixed": 13,
+            "supported": 13
+          }
+        },
+        "scout_base": {
+          "100": {
+            "available": 212,
+            "fixed": 0,
+            "supported": 0
+          },
+          "20": {
+            "available": 50,
+            "fixed": 0,
+            "supported": 0
+          },
+          "all": {
+            "available": 2220,
+            "fixed": 13,
+            "supported": 13
+          }
+        },
+        "scout_trees": {
+          "100": {
+            "available": 152,
+            "fixed": 0,
+            "supported": 0
+          },
+          "20": {
+            "available": 28,
+            "fixed": 0,
+            "supported": 0
+          },
+          "all": {
+            "available": 2220,
+            "fixed": 13,
+            "supported": 13
+          }
+        },
+        "snr": {
+          "100": {
+            "available": 158,
+            "fixed": 8,
+            "supported": 8
+          },
+          "20": {
+            "available": 33,
+            "fixed": 5,
+            "supported": 5
+          },
+          "all": {
+            "available": 2220,
+            "fixed": 13,
+            "supported": 13
+          }
+        }
+      },
+      "ranked": 3075
+    },
+    "more": {
+      "batches": 8,
+      "counts": {
+        "filter": {
+          "100": {
+            "available": 761,
+            "fixed": 227,
+            "supported": 227
+          },
+          "20": {
+            "available": 156,
+            "fixed": 103,
+            "supported": 103
+          },
+          "all": {
+            "available": 39527,
+            "fixed": 1315,
+            "supported": 1306
+          }
+        },
+        "filter_base": {
+          "100": {
+            "available": 687,
+            "fixed": 51,
+            "supported": 51
+          },
+          "20": {
+            "available": 134,
+            "fixed": 11,
+            "supported": 11
+          },
+          "all": {
+            "available": 39527,
+            "fixed": 1315,
+            "supported": 1306
+          }
+        },
+        "filter_trees": {
+          "100": {
+            "available": 792,
+            "fixed": 409,
+            "supported": 409
+          },
+          "20": {
+            "available": 159,
+            "fixed": 126,
+            "supported": 126
+          },
+          "all": {
+            "available": 39527,
+            "fixed": 1315,
+            "supported": 1306
+          }
+        },
+        "forecast": {
+          "100": {
+            "available": 796,
+            "fixed": 486,
+            "supported": 481
+          },
+          "20": {
+            "available": 160,
+            "fixed": 137,
+            "supported": 135
+          },
+          "all": {
+            "available": 39527,
+            "fixed": 1315,
+            "supported": 1306
+          }
+        },
+        "forecast_base": {
+          "100": {
+            "available": 684,
+            "fixed": 34,
+            "supported": 34
+          },
+          "20": {
+            "available": 127,
+            "fixed": 6,
+            "supported": 6
+          },
+          "all": {
+            "available": 39527,
+            "fixed": 1315,
+            "supported": 1306
+          }
+        },
+        "forecast_trees": {
+          "100": {
+            "available": 800,
+            "fixed": 479,
+            "supported": 474
+          },
+          "20": {
+            "available": 160,
+            "fixed": 139,
+            "supported": 137
+          },
+          "all": {
+            "available": 39527,
+            "fixed": 1315,
+            "supported": 1306
+          }
+        },
+        "joint": {
+          "100": {
+            "available": 789,
+            "fixed": 401,
+            "supported": 399
+          },
+          "20": {
+            "available": 160,
+            "fixed": 136,
+            "supported": 136
+          },
+          "all": {
+            "available": 39527,
+            "fixed": 1315,
+            "supported": 1306
+          }
+        },
+        "joint_base": {
+          "100": {
+            "available": 674,
+            "fixed": 48,
+            "supported": 48
+          },
+          "20": {
+            "available": 134,
+            "fixed": 11,
+            "supported": 11
+          },
+          "all": {
+            "available": 39527,
+            "fixed": 1315,
+            "supported": 1306
+          }
+        },
+        "joint_trees": {
+          "100": {
+            "available": 798,
+            "fixed": 509,
+            "supported": 508
+          },
+          "20": {
+            "available": 160,
+            "fixed": 140,
+            "supported": 140
+          },
+          "all": {
+            "available": 39527,
+            "fixed": 1315,
+            "supported": 1306
+          }
+        },
+        "snr": {
+          "100": {
+            "available": 729,
+            "fixed": 448,
+            "supported": 444
+          },
+          "20": {
+            "available": 158,
+            "fixed": 138,
+            "supported": 136
+          },
+          "all": {
+            "available": 39527,
+            "fixed": 1315,
+            "supported": 1306
+          }
+        }
+      },
+      "forecast_minus": {
+        "forecast_base": {
+          "gains": [
+            47,
+            55,
+            66,
+            58,
+            61,
+            55,
+            52,
+            58
+          ],
+          "range": [
+            422,
+            482
+          ],
+          "total": 452
+        },
+        "forecast_trees": {
+          "gains": [
+            -6,
+            6,
+            1,
+            2,
+            4,
+            1,
+            2,
+            -3
+          ],
+          "range": [
+            -14,
+            25
+          ],
+          "total": 7
+        },
+        "joint": {
+          "gains": [
+            15,
+            9,
+            19,
+            13,
+            8,
+            8,
+            3,
+            10
+          ],
+          "range": [
+            60,
+            111
+          ],
+          "total": 85
+        },
+        "snr": {
+          "gains": [
+            15,
+            15,
+            15,
+            4,
+            4,
+            -7,
+            -11,
+            3
+          ],
+          "range": [
+            -14,
+            87
+          ],
+          "total": 38
+        }
+      },
+      "ranked": 44914
+    },
+    "sky": {
+      "batches": 5,
+      "counts": {
+        "base": {
+          "100": {
+            "available": 455,
+            "fixed": 9,
+            "supported": 9
+          },
+          "20": {
+            "available": 90,
+            "fixed": 2,
+            "supported": 2
+          },
+          "all": {
+            "available": 28759,
+            "fixed": 522,
+            "supported": 512
+          }
+        },
+        "e3s3217": {
+          "100": {
+            "available": 481,
+            "fixed": 24,
+            "supported": 24
+          },
+          "20": {
+            "available": 94,
+            "fixed": 13,
+            "supported": 13
+          },
+          "all": {
+            "available": 28759,
+            "fixed": 522,
+            "supported": 512
+          }
+        },
+        "snr": {
+          "100": {
+            "available": 488,
+            "fixed": 98,
+            "supported": 96
+          },
+          "20": {
+            "available": 99,
+            "fixed": 41,
+            "supported": 40
+          },
+          "all": {
+            "available": 28759,
+            "fixed": 522,
+            "supported": 512
+          }
+        },
+        "trees": {
+          "100": {
+            "available": 491,
+            "fixed": 94,
+            "supported": 93
+          },
+          "20": {
+            "available": 100,
+            "fixed": 48,
+            "supported": 48
+          },
+          "all": {
+            "available": 28759,
+            "fixed": 522,
+            "supported": 512
+          }
+        }
+      },
+      "ranked": 29761
+    }
+  }
+}

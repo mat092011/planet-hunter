@@ -1,0 +1,91 @@
+{
+  "wave": "waveL",
+  "field_sha256": "29162027a88716bc372d0446134346f1488d68a0f44e8bfb35540bfdb895c3aa",
+  "forecasts": [
+    {
+      "tic": 138100090,
+      "source": "warmK",
+      "used": [
+        40,
+        54,
+        55,
+        74,
+        75,
+        81,
+        82
+      ],
+      "new": [
+        41
+      ],
+      "ephemeris": {
+        "period": 2.406235971022787,
+        "epoch": 3508.2801222080093,
+        "duration": 0.13576388888888893
+      },
+      "earlier_depth_ppm": 439.47673059260296,
+      "ranks": {
+        "base": 80,
+        "e3s3217": 36,
+        "trees": 135,
+        "mean": 85.5
+      },
+      "evidence_review": {
+        "both_correct": true,
+        "stable": false,
+        "review_ids": [
+          "U",
+          "N",
+          "E",
+          "-"
+        ],
+        "review_radius": 2.017068269506386
+      }
+    },
+    {
+      "tic": 321988332,
+      "source": "warmL",
+      "used": [
+        16,
+        58,
+        59,
+        77,
+        78,
+        84,
+        85,
+        86
+      ],
+      "new": [
+        17,
+        18,
+        24,
+        25,
+        52,
+        57
+      ],
+      "ephemeris": {
+        "period": 0.7858038295435871,
+        "epoch": 3584.676085111789,
+        "duration": 0.04017857142857143
+      },
+      "earlier_depth_ppm": 539.3862706448645,
+      "ranks": {
+        "base": 406,
+        "e3s3217": 343,
+        "trees": 208,
+        "mean": 275.5
+      },
+      "evidence_review": {
+        "both_correct": true,
+        "stable": true,
+        "review_ids": [
+          "Y",
+          "R",
+          "P",
+          "-"
+        ],
+        "review_radius": 3.0265558705175613
+      }
+    }
+  ],
+  "check": "Fixed box at the saved period, epoch and duration. Report event and sector counts and sign, raw and alternate apertures, half-phase, alternating depths and strongest-event removal. No timing changes."
+}

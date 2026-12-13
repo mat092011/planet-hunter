@@ -1,0 +1,90 @@
+{
+  "expanded": {
+    "legacy_train": {
+      "unique_prompts": 1600,
+      "unique_systems": 800,
+      "unique_note_texts": 5645,
+      "most_measurements_shared_with_one_earlier_system": 0
+    },
+    "train": {
+      "unique_prompts": 15360,
+      "unique_systems": 7680,
+      "unique_note_texts": 54216,
+      "most_measurements_shared_with_one_earlier_system": 1
+    },
+    "dev-3803": {
+      "unique_prompts": 320,
+      "unique_systems": 160,
+      "unique_note_texts": 1131,
+      "most_measurements_shared_with_one_earlier_system": 1
+    },
+    "test-18731": {
+      "unique_prompts": 240,
+      "unique_systems": 120,
+      "unique_note_texts": 834,
+      "most_measurements_shared_with_one_earlier_system": 1
+    },
+    "test-25609": {
+      "unique_prompts": 240,
+      "unique_systems": 120,
+      "unique_note_texts": 867,
+      "most_measurements_shared_with_one_earlier_system": 1
+    },
+    "test-34963": {
+      "unique_prompts": 240,
+      "unique_systems": 120,
+      "unique_note_texts": 821,
+      "most_measurements_shared_with_one_earlier_system": 1
+    },
+    "field": {
+      "unique_prompts": 40,
+      "unique_systems": 20,
+      "unique_note_texts": 180,
+      "most_measurements_shared_with_one_earlier_system": 0
+    }
+  },
+  "varied": {
+    "legacy_train": {
+      "unique_prompts": 1600,
+      "unique_systems": 800,
+      "unique_note_texts": 5645,
+      "most_measurements_shared_with_one_earlier_system": 0
+    },
+    "train": {
+      "unique_prompts": 15360,
+      "unique_systems": 7680,
+      "unique_note_texts": 54216,
+      "most_measurements_shared_with_one_earlier_system": 1
+    },
+    "dev-3803": {
+      "unique_prompts": 320,
+      "unique_systems": 160,
+      "unique_note_texts": 1131,
+      "most_measurements_shared_with_one_earlier_system": 1
+    },
+    "test-18731": {
+      "unique_prompts": 240,
+      "unique_systems": 120,
+      "unique_note_texts": 834,
+      "most_measurements_shared_with_one_earlier_system": 1
+    },
+    "test-25609": {
+      "unique_prompts": 240,
+      "unique_systems": 120,
+      "unique_note_texts": 867,
+      "most_measurements_shared_with_one_earlier_system": 1
+    },
+    "test-34963": {
+      "unique_prompts": 240,
+      "unique_systems": 120,
+      "unique_note_texts": 821,
+      "most_measurements_shared_with_one_earlier_system": 1
+    },
+    "field": {
+      "unique_prompts": 40,
+      "unique_systems": 20,
+      "unique_note_texts": 180,
+      "most_measurements_shared_with_one_earlier_system": 0
+    }
+  }
+}

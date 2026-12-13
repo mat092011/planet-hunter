@@ -1,0 +1,13 @@
+{
+  "revision": "e274dd4eeb922a1f2ba9ed4b13fc13de4f7f454e",
+  "files": {
+    "north.json": "1034e2e17ab112c7b83f9ad2f2ac901f2235b82e6fe02bba50ba03f74225c707",
+    "south.json": "0830699649354063e425dc57e146a435baa1515f7e6be919272cf0958f6f4d47"
+  },
+  "control_seed": 583079,
+  "fingerprints": {
+    "north": "f07b710da87da2a6f2dd8b9e74f44646733621363ae11af473de1e7e835bf868",
+    "south": "1cd1217bf7ff7d0e41f9b51dc5dbc1c824ac6bfc431a01fb6547ff3f5fe6db00",
+    "control": "d3f62a01e0746d74c8f8b2729014f0967e6d526a6ef685541d9101672badb347"
+  }
+}

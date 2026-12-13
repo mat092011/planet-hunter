@@ -1,0 +1,4 @@
+competition/planet/** text eol=lf
+LICENSE text eol=lf
+observatory/** -text
+screenshots/*.png binary

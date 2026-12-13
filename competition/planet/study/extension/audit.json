@@ -1,0 +1,362 @@
+{
+  "files": {
+    "north.json": "1034e2e17ab112c7b83f9ad2f2ac901f2235b82e6fe02bba50ba03f74225c707",
+    "south.json": "0830699649354063e425dc57e146a435baa1515f7e6be919272cf0958f6f4d47"
+  },
+  "control_seed": 583079,
+  "fingerprints": {
+    "north": "f07b710da87da2a6f2dd8b9e74f44646733621363ae11af473de1e7e835bf868",
+    "south": "1cd1217bf7ff7d0e41f9b51dc5dbc1c824ac6bfc431a01fb6547ff3f5fe6db00",
+    "control": "d3f62a01e0746d74c8f8b2729014f0967e6d526a6ef685541d9101672badb347"
+  },
+  "sets": {
+    "north": {
+      "pairs": 30,
+      "typed_measurements": 199,
+      "min_prompt_tokens": 269,
+      "max_prompt_tokens": 429,
+      "scenario_counts": {
+        "replacement": 10,
+        "abstention": 20
+      }
+    },
+    "south": {
+      "pairs": 30,
+      "typed_measurements": 202,
+      "min_prompt_tokens": 258,
+      "max_prompt_tokens": 415,
+      "scenario_counts": {
+        "replacement": 10,
+        "abstention": 20
+      }
+    },
+    "control": {
+      "pairs": 120,
+      "typed_measurements": 711,
+      "min_prompt_tokens": 255,
+      "max_prompt_tokens": 445,
+      "scenario_counts": {
+        "withdrawal": 12,
+        "conflict": 12,
+        "scope": 12,
+        "revision": 12,
+        "limit": 12,
+        "replace_id": 12,
+        "replace_source": 12,
+        "tie": 12,
+        "clearance": 12,
+        "assignment": 12
+      }
+    }
+  },
+  "authored_missing": {
+    "mass": 30,
+    "radius": 20
+  },
+  "checks": {
+    "expanded": {
+      "legacy_train": {
+        "unique_prompts": 1600,
+        "unique_systems": 800,
+        "unique_note_texts": 5645,
+        "most_measurements_shared_with_one_earlier_system": 0,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "train": {
+        "unique_prompts": 15360,
+        "unique_systems": 7680,
+        "unique_note_texts": 54216,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 1,
+          "control": 0
+        }
+      },
+      "legacy-dev-123": {
+        "unique_prompts": 60,
+        "unique_systems": 30,
+        "unique_note_texts": 205,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "legacy-test-1907": {
+        "unique_prompts": 120,
+        "unique_systems": 60,
+        "unique_note_texts": 422,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "legacy-test-2273": {
+        "unique_prompts": 120,
+        "unique_systems": 60,
+        "unique_note_texts": 432,
+        "most_measurements_shared_with_one_earlier_system": 0,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "legacy-test-3121": {
+        "unique_prompts": 120,
+        "unique_systems": 60,
+        "unique_note_texts": 438,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "legacy-field": {
+        "unique_prompts": 32,
+        "unique_systems": 16,
+        "unique_note_texts": 88,
+        "most_measurements_shared_with_one_earlier_system": 0,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "dev-3803": {
+        "unique_prompts": 320,
+        "unique_systems": 160,
+        "unique_note_texts": 1131,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 1
+        }
+      },
+      "test-18731": {
+        "unique_prompts": 240,
+        "unique_systems": 120,
+        "unique_note_texts": 834,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "test-25609": {
+        "unique_prompts": 240,
+        "unique_systems": 120,
+        "unique_note_texts": 867,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "test-34963": {
+        "unique_prompts": 240,
+        "unique_systems": 120,
+        "unique_note_texts": 821,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "field": {
+        "unique_prompts": 40,
+        "unique_systems": 20,
+        "unique_note_texts": 180,
+        "most_measurements_shared_with_one_earlier_system": 0,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "north": {
+        "unique_prompts": 60,
+        "unique_systems": 30,
+        "unique_note_texts": 229,
+        "most_measurements_shared_with_one_earlier_system": 0
+      },
+      "south": {
+        "unique_prompts": 60,
+        "unique_systems": 30,
+        "unique_note_texts": 232,
+        "most_measurements_shared_with_one_earlier_system": 1
+      },
+      "control": {
+        "unique_prompts": 240,
+        "unique_systems": 120,
+        "unique_note_texts": 843,
+        "most_measurements_shared_with_one_earlier_system": 1
+      }
+    },
+    "varied": {
+      "legacy_train": {
+        "unique_prompts": 1600,
+        "unique_systems": 800,
+        "unique_note_texts": 5645,
+        "most_measurements_shared_with_one_earlier_system": 0,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "train": {
+        "unique_prompts": 15360,
+        "unique_systems": 7680,
+        "unique_note_texts": 54216,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 1,
+          "control": 0
+        }
+      },
+      "legacy-dev-123": {
+        "unique_prompts": 60,
+        "unique_systems": 30,
+        "unique_note_texts": 205,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "legacy-test-1907": {
+        "unique_prompts": 120,
+        "unique_systems": 60,
+        "unique_note_texts": 422,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "legacy-test-2273": {
+        "unique_prompts": 120,
+        "unique_systems": 60,
+        "unique_note_texts": 432,
+        "most_measurements_shared_with_one_earlier_system": 0,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "legacy-test-3121": {
+        "unique_prompts": 120,
+        "unique_systems": 60,
+        "unique_note_texts": 438,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "legacy-field": {
+        "unique_prompts": 32,
+        "unique_systems": 16,
+        "unique_note_texts": 88,
+        "most_measurements_shared_with_one_earlier_system": 0,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "dev-3803": {
+        "unique_prompts": 320,
+        "unique_systems": 160,
+        "unique_note_texts": 1131,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 1
+        }
+      },
+      "test-18731": {
+        "unique_prompts": 240,
+        "unique_systems": 120,
+        "unique_note_texts": 834,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "test-25609": {
+        "unique_prompts": 240,
+        "unique_systems": 120,
+        "unique_note_texts": 867,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "test-34963": {
+        "unique_prompts": 240,
+        "unique_systems": 120,
+        "unique_note_texts": 821,
+        "most_measurements_shared_with_one_earlier_system": 1,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "field": {
+        "unique_prompts": 40,
+        "unique_systems": 20,
+        "unique_note_texts": 180,
+        "most_measurements_shared_with_one_earlier_system": 0,
+        "shared_individual_measurements": {
+          "north": 0,
+          "south": 0,
+          "control": 0
+        }
+      },
+      "north": {
+        "unique_prompts": 60,
+        "unique_systems": 30,
+        "unique_note_texts": 229,
+        "most_measurements_shared_with_one_earlier_system": 0
+      },
+      "south": {
+        "unique_prompts": 60,
+        "unique_systems": 30,
+        "unique_note_texts": 232,
+        "most_measurements_shared_with_one_earlier_system": 1
+      },
+      "control": {
+        "unique_prompts": 240,
+        "unique_systems": 120,
+        "unique_note_texts": 843,
+        "most_measurements_shared_with_one_earlier_system": 1
+      }
+    }
+  }
+}

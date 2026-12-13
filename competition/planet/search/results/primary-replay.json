@@ -1,0 +1,44 @@
+{
+  "adapters": {
+    "legacy": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "432ef6ca7ada12fad70ab7401135eb83749209d7d8faf5cf61987abee15cc00b"
+    },
+    "repeat": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "c5f89b23e0576821a6f8362b2183f0104bd93d6ef9748725d7abcef0728fa5db"
+    },
+    "tuned": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "6d380b558e2a20b3bf711e36a61d94c1875e6bf19291a0e9bf4a26ef6bd9d5f6"
+    }
+  },
+  "batch_size": 8,
+  "checkout": "bdaeb0f7fe4a9733bfb9a51c3220407823e18f9c",
+  "command": "python -m competition.planet.study.reproduce",
+  "hardware": "NVIDIA H200",
+  "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.1",
+  "offline": true,
+  "predictions": {
+    "test-18731-reverse.jsonl": "17405d111a5bcbaebf72bfa2301e45c45ec684a632bb6b81872c43dbc78734e5",
+    "test-18731.jsonl": "841d70f29da773b0bcf30b37e6bb73411455b8ecfe22fe4dca7e730df505d44c",
+    "test-25609-reverse.jsonl": "11b3e00151cd2375b4f60b1e62254cb0489fa3d3212c8095f2558f3e603589aa",
+    "test-25609.jsonl": "f713055554d4259ec6d4a6a5f9c87e06793f1516e6a1084a15841243536912f2",
+    "test-34963-reverse.jsonl": "602c50abdef6de4e6b05193b24ae9d5992e32cde2d6f0ed8562974c49ee3a3e6",
+    "test-34963.jsonl": "bd45e03b583115dae1d97f5f87df71031b7b2a00658c1a72184d51fe75e4cba8"
+  },
+  "seconds": 189.126733143,
+  "seeds": [
+    18731,
+    25609,
+    34963
+  ],
+  "survey_pairs": {
+    "base": 2,
+    "legacy": 117,
+    "repeat": 289,
+    "rule": 13,
+    "tuned": 306
+  },
+  "wall_seconds": 206.09
+}

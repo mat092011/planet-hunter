@@ -1,0 +1,365 @@
+{
+  "files": {
+    "lumen.json": "15bf728b113bbf3c2284f489300e76afdbd472c931d1b331c5c1973acfa19bc4",
+    "mica.json": "a6622dabdf99a236d000c84f523eacdf20c49a4792c56d6a2054d21f6dbf2114",
+    "opal.json": "9d1595cfb803b03ec01de27d0fe5df2049517db14e46fe07a0ba515103e4d511",
+    "vale.json": "2441842a2433bc98412a5f5dc5506b31486d024886d7a748b8e21b1cd646c9a7"
+  },
+  "fingerprints": {
+    "lumen": "37d459159d7b8d124a26d97385bc33e1cc6b0fc1f0f69ebadd3ab5eda0916170",
+    "mica": "e1fa4cff80154907d57c71fb75a164a6949dd029d4e58b6780e686fd4646cd09",
+    "opal": "a42b941668485af06c20bc8307942d7f47c168500f1b1a0b6c43454a1889d295",
+    "vale": "71d21b055747138c0a6a6d6b0e753aea6cf632cc997168eee34d823e31ba97a7",
+    "same": "d4bd99a609e92c38e1c40bff20aa6d6427377167e582b54f749866eacc624a8c",
+    "distant": "890ca6e3bdcb724c38c20c26cff1a5505f1e8c7e73c66e4184346e24db54ac97",
+    "survey": "252d1f5ce53f06ea32dcf6a0f6cb6b13af61094d219770a9b2f253cc3e9210c8"
+  },
+  "sets": {
+    "lumen": {
+      "pairs": 16,
+      "min_prompt_tokens": 356,
+      "max_prompt_tokens": 395,
+      "scenario_counts": {
+        "authority": 4,
+        "unavailable": 4,
+        "condition": 4,
+        "conflict": 4
+      }
+    },
+    "mica": {
+      "pairs": 16,
+      "min_prompt_tokens": 374,
+      "max_prompt_tokens": 407,
+      "scenario_counts": {
+        "authority": 4,
+        "unavailable": 4,
+        "condition": 4,
+        "conflict": 4
+      }
+    },
+    "opal": {
+      "pairs": 16,
+      "min_prompt_tokens": 411,
+      "max_prompt_tokens": 439,
+      "scenario_counts": {
+        "condition": 4,
+        "unavailable": 4,
+        "authority": 4,
+        "conflict": 4
+      }
+    },
+    "vale": {
+      "pairs": 16,
+      "min_prompt_tokens": 375,
+      "max_prompt_tokens": 413,
+      "scenario_counts": {
+        "condition": 4,
+        "unavailable": 4,
+        "authority": 4,
+        "conflict": 4
+      }
+    },
+    "same": {
+      "pairs": 128,
+      "min_prompt_tokens": 440,
+      "max_prompt_tokens": 540,
+      "scenario_counts": {
+        "condition": 32,
+        "authority": 32,
+        "conflict": 32,
+        "unavailable": 32
+      }
+    },
+    "distant": {
+      "pairs": 128,
+      "min_prompt_tokens": 440,
+      "max_prompt_tokens": 540,
+      "scenario_counts": {
+        "condition": 32,
+        "authority": 32,
+        "conflict": 32,
+        "unavailable": 32
+      }
+    },
+    "survey": {
+      "pairs": 120,
+      "min_prompt_tokens": 253,
+      "max_prompt_tokens": 446,
+      "scenario_counts": {
+        "withdrawal": 12,
+        "conflict": 12,
+        "scope": 12,
+        "revision": 12,
+        "limit": 12,
+        "replace_id": 12,
+        "replace_source": 12,
+        "tie": 12,
+        "clearance": 12,
+        "assignment": 12
+      }
+    }
+  },
+  "authored_missing": {
+    "mass": 24,
+    "radius": 16
+  },
+  "authored_distinct_measurements": 510,
+  "alignment": {
+    "same": {
+      "rows": 15360,
+      "min": 230,
+      "max": 505,
+      "tokens": 6031893,
+      "sha256": "a40e7a154ea1ff6c7b545650e0985e0dee2ac27581a9ac8df8b6295424197157"
+    },
+    "distant": {
+      "rows": 15360,
+      "min": 230,
+      "max": 505,
+      "tokens": 6031829,
+      "sha256": "8ce7f078bfe6034d53dd9cca4392b967f594c2f64e9ef931292813ac0e0470f1"
+    },
+    "same_rows": 7680,
+    "aligned_word_sets_and_labels": 15360
+  },
+  "train": {
+    "pairs": 3840,
+    "pairs_per_cell": 240,
+    "readings_reconstructed_from_text": 30720,
+    "edits": {
+      "distant_depth": 960,
+      "distant_host": 960,
+      "distant_period": 960,
+      "distant_rv": 960,
+      "same_depth": 960,
+      "same_host": 960,
+      "same_period": 960,
+      "same_rv": 960
+    },
+    "choices_in_first_version": {
+      "depth_first_log_option_0": 1750,
+      "depth_first_log_option_1": 1828,
+      "depth_first_log_option_2": 262,
+      "host_first_log_option_0": 1814,
+      "host_first_log_option_1": 1782,
+      "host_first_log_option_2": 244,
+      "period_first_log_option_0": 1820,
+      "period_first_log_option_1": 1789,
+      "period_first_log_option_2": 231,
+      "rv_first_log_option_0": 1801,
+      "rv_first_log_option_1": 1792,
+      "rv_first_log_option_2": 247
+    }
+  },
+  "control": {
+    "pairs": 128,
+    "pairs_per_cell": 8,
+    "readings_reconstructed_from_text": 1024,
+    "edits": {
+      "distant_depth": 32,
+      "distant_host": 32,
+      "distant_period": 32,
+      "distant_rv": 32,
+      "same_depth": 32,
+      "same_host": 32,
+      "same_period": 32,
+      "same_rv": 32
+    },
+    "choices_in_first_version": {
+      "depth_first_log_option_0": 62,
+      "depth_first_log_option_1": 57,
+      "depth_first_log_option_2": 9,
+      "host_first_log_option_0": 57,
+      "host_first_log_option_1": 59,
+      "host_first_log_option_2": 12,
+      "period_first_log_option_0": 61,
+      "period_first_log_option_1": 58,
+      "period_first_log_option_2": 9,
+      "rv_first_log_option_0": 53,
+      "rv_first_log_option_1": 65,
+      "rv_first_log_option_2": 10
+    }
+  },
+  "checks": {
+    "same": {
+      "expanded": {
+        "new_train": {
+          "unique_prompts": 7680,
+          "unique_systems": 3840,
+          "unique_note_texts": 34560,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "synthetic": {
+          "unique_prompts": 256,
+          "unique_systems": 128,
+          "unique_note_texts": 1152,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "survey": {
+          "unique_prompts": 240,
+          "unique_systems": 120,
+          "unique_note_texts": 866,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "lumen": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 0
+        },
+        "mica": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "opal": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 0
+        },
+        "vale": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 1
+        }
+      },
+      "varied": {
+        "new_train": {
+          "unique_prompts": 7680,
+          "unique_systems": 3840,
+          "unique_note_texts": 34560,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "synthetic": {
+          "unique_prompts": 256,
+          "unique_systems": 128,
+          "unique_note_texts": 1152,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "survey": {
+          "unique_prompts": 240,
+          "unique_systems": 120,
+          "unique_note_texts": 866,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "lumen": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 0
+        },
+        "mica": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "opal": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 0
+        },
+        "vale": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 1
+        }
+      }
+    },
+    "distant": {
+      "expanded": {
+        "new_train": {
+          "unique_prompts": 7680,
+          "unique_systems": 3840,
+          "unique_note_texts": 34560,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "synthetic": {
+          "unique_prompts": 256,
+          "unique_systems": 128,
+          "unique_note_texts": 1152,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "survey": {
+          "unique_prompts": 240,
+          "unique_systems": 120,
+          "unique_note_texts": 866,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "lumen": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 0
+        },
+        "mica": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "opal": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 0
+        },
+        "vale": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 1
+        }
+      },
+      "varied": {
+        "new_train": {
+          "unique_prompts": 7680,
+          "unique_systems": 3840,
+          "unique_note_texts": 34560,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "synthetic": {
+          "unique_prompts": 256,
+          "unique_systems": 128,
+          "unique_note_texts": 1152,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "survey": {
+          "unique_prompts": 240,
+          "unique_systems": 120,
+          "unique_note_texts": 866,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "lumen": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 0
+        },
+        "mica": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 1
+        },
+        "opal": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 0
+        },
+        "vale": {
+          "unique_prompts": 32,
+          "unique_systems": 16,
+          "unique_note_texts": 144,
+          "most_measurements_shared_with_one_earlier_system": 1
+        }
+      }
+    }
+  }
+}

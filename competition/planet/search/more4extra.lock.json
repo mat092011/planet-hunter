@@ -1,0 +1,61 @@
+{
+  "part": "more4",
+  "report": "69b5b178d49e5633fa796dd896dd0805f04cdb5eec413cc02802ff22101ca530",
+  "forecasts": [
+    {
+      "tic": 343328112,
+      "prior": [
+        55,
+        58,
+        76,
+        78,
+        84,
+        85,
+        56,
+        75,
+        77,
+        83
+      ],
+      "extra": [
+        57,
+        82
+      ],
+      "timing": {
+        "period": 0.5480197473163809,
+        "duration": 0.10862207823312126,
+        "ingress_fraction": 0.24342712761660226,
+        "depth_ppm": 4105.766533743188,
+        "epoch": 3271.8918216396933
+      },
+      "fit_sha256": "c8b542b9c2b64e43770045d1b5e174dc0bb6c2ef2c4165b88ee078e34f820c6c"
+    },
+    {
+      "tic": 356345652,
+      "prior": [
+        40,
+        53,
+        58,
+        78,
+        81,
+        85,
+        41,
+        54,
+        74,
+        80
+      ],
+      "extra": [
+        52,
+        79
+      ],
+      "timing": {
+        "period": 1.2673363466057213,
+        "duration": 0.06530007850497806,
+        "ingress_fraction": 0.3647424717969284,
+        "depth_ppm": 17519.70623107632,
+        "epoch": 3031.4879648449787
+      },
+      "fit_sha256": "939dc4dc92cef6c014508d15373f23622a0bec9dc3a269e871bb817c13270900"
+    }
+  ],
+  "method": "All fitted fixed repeats with available extra visits. Apply the saved template and a linear baseline on extra visits. Report all, including weak and failed cases. No timing adjustments."
+}

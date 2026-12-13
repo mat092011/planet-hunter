@@ -1,0 +1,41 @@
+{
+  "source": "faint-12000-21000.jsonl",
+  "source_sha256": "afeb5cf9734a0fd0068ec3fc71c3ed8baf700a12c9da6817c0313ba788176d81",
+  "part": "deep3",
+  "counts": {
+    "searched": 8990,
+    "insufficient": 10,
+    "requested": 9000,
+    "eligible": 6094
+  },
+  "hashes": {
+    "leads.json": "3d56ad79af08cc37c531aa0229c700449022402aac20cbf587b63d206b0d2ca5",
+    "predictions.json": "e7fb04af00d5f31eb428c6f3cc21a33cb9b6f48e181ae6429eab12de3fdd69f2",
+    "checks.json": "dc87822e517feabf6345228eb9e1bdcb0569c439f602b34857f6aafa1bbf86f2",
+    "source.json": "8f60aa2ea9a25ef252c5a85109d8a9c84e7c17dd99a042d34929d3bc38985757"
+  },
+  "scout_output": "33a07e53ffb6a3244285063c25ebc26d16956f8a307a74f28ecb83c52f5c8596",
+  "forecast_output": "ddf9b350bfab430b67672186a09211be2c690981410bdc64b8482a6f37847fbc",
+  "first_twenty": [
+    198241706,
+    366472438,
+    270508496,
+    307854763,
+    229399078,
+    71247907,
+    349519545,
+    387807937,
+    41590400,
+    157649493,
+    55451552,
+    198187847,
+    198239611,
+    387328405,
+    219159277,
+    387447305,
+    141806312,
+    149665673,
+    140893563,
+    340458933
+  ]
+}

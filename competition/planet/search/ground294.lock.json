@@ -1,0 +1,22 @@
+{
+  "tic": 294671640,
+  "source": "4655020799648691328",
+  "ra": 70.63383095726874,
+  "dec": -69.80227316215424,
+  "source_clock": "precise.py nominal circular fit of 270 windows from the 43 visits in exterior/cubes. The sky-cancelling pixel weights use no event data. No refit on the external releases.",
+  "initial_cubes_receipt_sha256": "06ab5824f48f8bedf175b7e909fcaeff1175eeef5a2aff63b7d1072c8fce95b3",
+  "precise_sha256": "415579b810255f4866e08eca519688878091cb5f74745ab1c7a21eac82bcab96",
+  "fit": {
+    "epoch": 3676.1156325322963,
+    "period": 3.9930574441851316,
+    "duration": 0.0747263437079612,
+    "ingress_fraction": 0.06
+  },
+  "depth_reference_ppm": 3000,
+  "checks": [
+    "Prior to examining the new independent light curves here. Earlier public Gaia G, Gaia RVS and catalog information were already seen.",
+    "First check NEOWISE-R W1 at the nearest AllWISE target, within 2.5 arcsec. Retain clean finite detections with positive frame quality, separated from SAA, no moon mask, and no W1 artifact flag, S/N >= 10. Fit in flux on a common scale with a separate intercept per season split by gaps over five days, equal weights and no timing adjustment.",
+    "Compare slopes with season-cluster and event uncertainties, omitting one epoch or season at a time, and 300 uniformly shifted clocks at the fixed period excluding offsets within 2.6 durations of primary. State if limited by timing errors or coverage. An independent positive check requires at least five distinct events, larger than 3 times the largest of the noise scales, positive omitting the deepest event and consistent with signal order of magnitude (0.25 to 3 times optical reference).",
+    "W2 and ASAS-SN bands are additional diagnostics. Report all available outcomes and season coverage, check the timing covariance from 384 sector resamples. These checks do not prove source identity or planet status."
+  ]
+}

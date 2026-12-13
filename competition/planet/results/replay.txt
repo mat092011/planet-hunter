@@ -1,0 +1,11 @@
+432ef6ca7ada12fad70ab7401135eb83749209d7d8faf5cf61987abee15cc00b  /tmp/planet/adapter/adapter_model.safetensors
+base test-1907 120 rows, 19.0 s elapsed
+base test-2273 120 rows, 21.9 s elapsed
+base test-3121 120 rows, 24.8 s elapsed
+base field 32 rows, 25.5 s elapsed
+tuned test-1907 120 rows, 29.6 s elapsed
+tuned test-2273 120 rows, 32.9 s elapsed
+tuned test-3121 120 rows, 36.2 s elapsed
+tuned field 32 rows, 37.0 s elapsed
+All predictions match
+Exit 0 after 57.5 s

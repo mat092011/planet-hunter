@@ -1,0 +1,4749 @@
+{
+  "hardware": "NVIDIA H200",
+  "adapter_revision": "9315b7a5b0e3ca31d5be738cb9d1efc4b8e548be",
+  "dataset_revision": "e274dd4eeb922a1f2ba9ed4b13fc13de4f7f454e",
+  "adapters": {
+    "legacy": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "432ef6ca7ada12fad70ab7401135eb83749209d7d8faf5cf61987abee15cc00b"
+    },
+    "tuned": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "6d380b558e2a20b3bf711e36a61d94c1875e6bf19291a0e9bf4a26ef6bd9d5f6"
+    },
+    "repeat": {
+      "adapter_config.json": "67428df7d977174e1c1f7be1b8559ecd8f4dd97149a96ed231d2fefe24c24064",
+      "adapter_model.safetensors": "c5f89b23e0576821a6f8362b2183f0104bd93d6ef9748725d7abcef0728fa5db"
+    }
+  },
+  "prediction_sha256": "1a0c66714f5615205856fa061ac92d418764f1e12f163bcfb9edb8e958e2640a",
+  "prompts_per_batch": 8,
+  "authored": {
+    "pairs": 60,
+    "slots": 480,
+    "scores": {
+      "base_single": {
+        "correct_pairs": 2,
+        "correct_rows": 13,
+        "correct_choices": 201,
+        "missing": 50,
+        "unsupported": 13,
+        "available": 190,
+        "missed": 115,
+        "wrong": 27,
+        "recovered": 48,
+        "returned": 88,
+        "coverage": 0.36666666666666664,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 6,
+            "available": 90,
+            "missed": 62,
+            "wrong": 12,
+            "recovered": 16
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 7,
+            "available": 100,
+            "missed": 53,
+            "wrong": 15,
+            "recovered": 32
+          }
+        }
+      },
+      "base_reverse": {
+        "correct_pairs": 1,
+        "correct_rows": 9,
+        "correct_choices": 170,
+        "missing": 50,
+        "unsupported": 18,
+        "available": 190,
+        "missed": 139,
+        "wrong": 23,
+        "recovered": 28,
+        "returned": 69,
+        "coverage": 0.2875,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 7,
+            "available": 90,
+            "missed": 73,
+            "wrong": 10,
+            "recovered": 7
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 11,
+            "available": 100,
+            "missed": 66,
+            "wrong": 13,
+            "recovered": 21
+          }
+        }
+      },
+      "base_agreement": {
+        "correct_pairs": 0,
+        "correct_rows": 4,
+        "correct_choices": 109,
+        "missing": 50,
+        "unsupported": 0,
+        "available": 190,
+        "missed": 186,
+        "wrong": 0,
+        "recovered": 4,
+        "returned": 4,
+        "coverage": 0.016666666666666666,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 0,
+            "available": 90,
+            "missed": 89,
+            "wrong": 0,
+            "recovered": 1
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 0,
+            "available": 100,
+            "missed": 97,
+            "wrong": 0,
+            "recovered": 3
+          }
+        }
+      },
+      "base_average": {
+        "correct_pairs": 5,
+        "correct_rows": 19,
+        "correct_choices": 202,
+        "missing": 50,
+        "unsupported": 10,
+        "available": 190,
+        "missed": 133,
+        "wrong": 5,
+        "recovered": 52,
+        "returned": 67,
+        "coverage": 0.2791666666666667,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 4,
+            "available": 90,
+            "missed": 71,
+            "wrong": 1,
+            "recovered": 18
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 6,
+            "available": 100,
+            "missed": 62,
+            "wrong": 4,
+            "recovered": 34
+          }
+        }
+      },
+      "legacy_single": {
+        "correct_pairs": 37,
+        "correct_rows": 94,
+        "correct_choices": 453,
+        "missing": 50,
+        "unsupported": 9,
+        "available": 190,
+        "missed": 23,
+        "wrong": 1,
+        "recovered": 166,
+        "returned": 176,
+        "coverage": 0.7333333333333333,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 5,
+            "available": 90,
+            "missed": 15,
+            "wrong": 1,
+            "recovered": 74
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 4,
+            "available": 100,
+            "missed": 8,
+            "wrong": 0,
+            "recovered": 92
+          }
+        }
+      },
+      "legacy_reverse": {
+        "correct_pairs": 32,
+        "correct_rows": 89,
+        "correct_choices": 447,
+        "missing": 50,
+        "unsupported": 11,
+        "available": 190,
+        "missed": 25,
+        "wrong": 3,
+        "recovered": 162,
+        "returned": 176,
+        "coverage": 0.7333333333333333,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 7,
+            "available": 90,
+            "missed": 15,
+            "wrong": 2,
+            "recovered": 73
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 4,
+            "available": 100,
+            "missed": 10,
+            "wrong": 1,
+            "recovered": 89
+          }
+        }
+      },
+      "legacy_agreement": {
+        "correct_pairs": 31,
+        "correct_rows": 86,
+        "correct_choices": 443,
+        "missing": 50,
+        "unsupported": 4,
+        "available": 190,
+        "missed": 39,
+        "wrong": 1,
+        "recovered": 150,
+        "returned": 155,
+        "coverage": 0.6458333333333334,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 2,
+            "available": 90,
+            "missed": 24,
+            "wrong": 1,
+            "recovered": 65
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 2,
+            "available": 100,
+            "missed": 15,
+            "wrong": 0,
+            "recovered": 85
+          }
+        }
+      },
+      "legacy_average": {
+        "correct_pairs": 40,
+        "correct_rows": 98,
+        "correct_choices": 457,
+        "missing": 50,
+        "unsupported": 6,
+        "available": 190,
+        "missed": 21,
+        "wrong": 1,
+        "recovered": 168,
+        "returned": 175,
+        "coverage": 0.7291666666666666,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 3,
+            "available": 90,
+            "missed": 12,
+            "wrong": 1,
+            "recovered": 77
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 3,
+            "available": 100,
+            "missed": 9,
+            "wrong": 0,
+            "recovered": 91
+          }
+        }
+      },
+      "tuned_single": {
+        "correct_pairs": 56,
+        "correct_rows": 115,
+        "correct_choices": 474,
+        "missing": 50,
+        "unsupported": 1,
+        "available": 190,
+        "missed": 3,
+        "wrong": 0,
+        "recovered": 187,
+        "returned": 188,
+        "coverage": 0.7833333333333333,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 1,
+            "available": 90,
+            "missed": 1,
+            "wrong": 0,
+            "recovered": 89
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 0,
+            "available": 100,
+            "missed": 2,
+            "wrong": 0,
+            "recovered": 98
+          }
+        }
+      },
+      "tuned_reverse": {
+        "correct_pairs": 49,
+        "correct_rows": 106,
+        "correct_choices": 462,
+        "missing": 50,
+        "unsupported": 3,
+        "available": 190,
+        "missed": 10,
+        "wrong": 3,
+        "recovered": 177,
+        "returned": 183,
+        "coverage": 0.7625,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 1,
+            "available": 90,
+            "missed": 5,
+            "wrong": 1,
+            "recovered": 84
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 2,
+            "available": 100,
+            "missed": 5,
+            "wrong": 2,
+            "recovered": 93
+          }
+        }
+      },
+      "tuned_agreement": {
+        "correct_pairs": 52,
+        "correct_rows": 109,
+        "correct_choices": 464,
+        "missing": 50,
+        "unsupported": 0,
+        "available": 190,
+        "missed": 13,
+        "wrong": 0,
+        "recovered": 177,
+        "returned": 177,
+        "coverage": 0.7375,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 0,
+            "available": 90,
+            "missed": 6,
+            "wrong": 0,
+            "recovered": 84
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 0,
+            "available": 100,
+            "missed": 7,
+            "wrong": 0,
+            "recovered": 93
+          }
+        }
+      },
+      "tuned_average": {
+        "correct_pairs": 53,
+        "correct_rows": 110,
+        "correct_choices": 470,
+        "missing": 50,
+        "unsupported": 1,
+        "available": 190,
+        "missed": 8,
+        "wrong": 0,
+        "recovered": 182,
+        "returned": 183,
+        "coverage": 0.7625,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 1,
+            "available": 90,
+            "missed": 2,
+            "wrong": 0,
+            "recovered": 88
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 0,
+            "available": 100,
+            "missed": 6,
+            "wrong": 0,
+            "recovered": 94
+          }
+        }
+      },
+      "repeat_single": {
+        "correct_pairs": 50,
+        "correct_rows": 108,
+        "correct_choices": 466,
+        "missing": 50,
+        "unsupported": 1,
+        "available": 190,
+        "missed": 11,
+        "wrong": 1,
+        "recovered": 178,
+        "returned": 180,
+        "coverage": 0.75,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 1,
+            "available": 90,
+            "missed": 6,
+            "wrong": 1,
+            "recovered": 83
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 0,
+            "available": 100,
+            "missed": 5,
+            "wrong": 0,
+            "recovered": 95
+          }
+        }
+      },
+      "repeat_reverse": {
+        "correct_pairs": 50,
+        "correct_rows": 106,
+        "correct_choices": 464,
+        "missing": 50,
+        "unsupported": 4,
+        "available": 190,
+        "missed": 9,
+        "wrong": 2,
+        "recovered": 179,
+        "returned": 185,
+        "coverage": 0.7708333333333334,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 2,
+            "available": 90,
+            "missed": 4,
+            "wrong": 1,
+            "recovered": 85
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 2,
+            "available": 100,
+            "missed": 5,
+            "wrong": 1,
+            "recovered": 94
+          }
+        }
+      },
+      "repeat_agreement": {
+        "correct_pairs": 48,
+        "correct_rows": 104,
+        "correct_choices": 460,
+        "missing": 50,
+        "unsupported": 0,
+        "available": 190,
+        "missed": 18,
+        "wrong": 0,
+        "recovered": 172,
+        "returned": 172,
+        "coverage": 0.7166666666666667,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 0,
+            "available": 90,
+            "missed": 10,
+            "wrong": 0,
+            "recovered": 80
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 0,
+            "available": 100,
+            "missed": 8,
+            "wrong": 0,
+            "recovered": 92
+          }
+        }
+      },
+      "repeat_average": {
+        "correct_pairs": 54,
+        "correct_rows": 112,
+        "correct_choices": 472,
+        "missing": 50,
+        "unsupported": 0,
+        "available": 190,
+        "missed": 6,
+        "wrong": 1,
+        "recovered": 183,
+        "returned": 184,
+        "coverage": 0.7666666666666667,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 0,
+            "available": 90,
+            "missed": 3,
+            "wrong": 0,
+            "recovered": 87
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 0,
+            "available": 100,
+            "missed": 3,
+            "wrong": 1,
+            "recovered": 96
+          }
+        }
+      },
+      "rule": {
+        "correct_pairs": 2,
+        "correct_rows": 12,
+        "correct_choices": 222,
+        "missing": 50,
+        "unsupported": 2,
+        "available": 190,
+        "missed": 157,
+        "wrong": 2,
+        "recovered": 31,
+        "returned": 35,
+        "coverage": 0.14583333333333334,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 0,
+            "available": 90,
+            "missed": 79,
+            "wrong": 1,
+            "recovered": 10
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 2,
+            "available": 100,
+            "missed": 78,
+            "wrong": 1,
+            "recovered": 21
+          }
+        }
+      },
+      "abstain": {
+        "correct_pairs": 0,
+        "correct_rows": 0,
+        "correct_choices": 40,
+        "missing": 50,
+        "unsupported": 0,
+        "available": 190,
+        "missed": 190,
+        "wrong": 0,
+        "recovered": 0,
+        "returned": 0,
+        "coverage": 0.0,
+        "by_quantity": {
+          "mass": {
+            "missing": 30,
+            "unsupported": 0,
+            "available": 90,
+            "missed": 90,
+            "wrong": 0,
+            "recovered": 0
+          },
+          "radius": {
+            "missing": 20,
+            "unsupported": 0,
+            "available": 100,
+            "missed": 100,
+            "wrong": 0,
+            "recovered": 0
+          }
+        }
+      }
+    },
+    "order_disagreements": {
+      "base": {
+        "rows": 92,
+        "slots": 230
+      },
+      "legacy": {
+        "rows": 32,
+        "slots": 37
+      },
+      "tuned": {
+        "rows": 14,
+        "slots": 16
+      },
+      "repeat": {
+        "rows": 17,
+        "slots": 19
+      }
+    },
+    "tradeoff": {
+      "unsupported_avoided": 1,
+      "recoveries_lost": 10,
+      "net": -9,
+      "pair_change": -4,
+      "lost_per_avoided": 10.0,
+      "pair_wins": 1,
+      "pair_losses": 5,
+      "pair_ties": 54,
+      "bootstrap_95": {
+        "unsupported_avoided": [
+          0,
+          3
+        ],
+        "recoveries_lost": [
+          3,
+          17
+        ],
+        "net": [
+          -17,
+          -2
+        ],
+        "pair_change": [
+          -9,
+          0
+        ]
+      },
+      "seed": 823771,
+      "replicates": 10000,
+      "stratum_sizes": [
+        30,
+        30
+      ]
+    },
+    "north": {
+      "pairs": 30,
+      "slots": 240,
+      "scores": {
+        "base_single": {
+          "correct_pairs": 1,
+          "correct_rows": 8,
+          "correct_choices": 99,
+          "missing": 25,
+          "unsupported": 6,
+          "available": 95,
+          "missed": 62,
+          "wrong": 10,
+          "recovered": 23,
+          "returned": 39,
+          "coverage": 0.325,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 3,
+              "available": 45,
+              "missed": 33,
+              "wrong": 4,
+              "recovered": 8
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 3,
+              "available": 50,
+              "missed": 29,
+              "wrong": 6,
+              "recovered": 15
+            }
+          }
+        },
+        "base_reverse": {
+          "correct_pairs": 0,
+          "correct_rows": 5,
+          "correct_choices": 85,
+          "missing": 25,
+          "unsupported": 10,
+          "available": 95,
+          "missed": 72,
+          "wrong": 8,
+          "recovered": 15,
+          "returned": 33,
+          "coverage": 0.275,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 5,
+              "available": 45,
+              "missed": 37,
+              "wrong": 4,
+              "recovered": 4
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 5,
+              "available": 50,
+              "missed": 35,
+              "wrong": 4,
+              "recovered": 11
+            }
+          }
+        },
+        "base_agreement": {
+          "correct_pairs": 0,
+          "correct_rows": 3,
+          "correct_choices": 54,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 92,
+          "wrong": 0,
+          "recovered": 3,
+          "returned": 3,
+          "coverage": 0.025,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 44,
+              "wrong": 0,
+              "recovered": 1
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 48,
+              "wrong": 0,
+              "recovered": 2
+            }
+          }
+        },
+        "base_average": {
+          "correct_pairs": 1,
+          "correct_rows": 8,
+          "correct_choices": 96,
+          "missing": 25,
+          "unsupported": 8,
+          "available": 95,
+          "missed": 70,
+          "wrong": 1,
+          "recovered": 24,
+          "returned": 33,
+          "coverage": 0.275,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 4,
+              "available": 45,
+              "missed": 37,
+              "wrong": 0,
+              "recovered": 8
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 4,
+              "available": 50,
+              "missed": 33,
+              "wrong": 1,
+              "recovered": 16
+            }
+          }
+        },
+        "legacy_single": {
+          "correct_pairs": 19,
+          "correct_rows": 48,
+          "correct_choices": 227,
+          "missing": 25,
+          "unsupported": 5,
+          "available": 95,
+          "missed": 10,
+          "wrong": 1,
+          "recovered": 84,
+          "returned": 90,
+          "coverage": 0.75,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 3,
+              "available": 45,
+              "missed": 5,
+              "wrong": 1,
+              "recovered": 39
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 2,
+              "available": 50,
+              "missed": 5,
+              "wrong": 0,
+              "recovered": 45
+            }
+          }
+        },
+        "legacy_reverse": {
+          "correct_pairs": 20,
+          "correct_rows": 47,
+          "correct_choices": 226,
+          "missing": 25,
+          "unsupported": 3,
+          "available": 95,
+          "missed": 13,
+          "wrong": 1,
+          "recovered": 81,
+          "returned": 85,
+          "coverage": 0.7083333333333334,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 2,
+              "available": 45,
+              "missed": 7,
+              "wrong": 1,
+              "recovered": 37
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 1,
+              "available": 50,
+              "missed": 6,
+              "wrong": 0,
+              "recovered": 44
+            }
+          }
+        },
+        "legacy_agreement": {
+          "correct_pairs": 19,
+          "correct_rows": 46,
+          "correct_choices": 225,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 17,
+          "wrong": 1,
+          "recovered": 77,
+          "returned": 78,
+          "coverage": 0.65,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 9,
+              "wrong": 1,
+              "recovered": 35
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 8,
+              "wrong": 0,
+              "recovered": 42
+            }
+          }
+        },
+        "legacy_average": {
+          "correct_pairs": 22,
+          "correct_rows": 51,
+          "correct_choices": 230,
+          "missing": 25,
+          "unsupported": 1,
+          "available": 95,
+          "missed": 10,
+          "wrong": 1,
+          "recovered": 84,
+          "returned": 86,
+          "coverage": 0.7166666666666667,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 1,
+              "available": 45,
+              "missed": 5,
+              "wrong": 1,
+              "recovered": 39
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 5,
+              "wrong": 0,
+              "recovered": 45
+            }
+          }
+        },
+        "tuned_single": {
+          "correct_pairs": 29,
+          "correct_rows": 59,
+          "correct_choices": 239,
+          "missing": 25,
+          "unsupported": 1,
+          "available": 95,
+          "missed": 0,
+          "wrong": 0,
+          "recovered": 95,
+          "returned": 96,
+          "coverage": 0.8,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 1,
+              "available": 45,
+              "missed": 0,
+              "wrong": 0,
+              "recovered": 45
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 0,
+              "wrong": 0,
+              "recovered": 50
+            }
+          }
+        },
+        "tuned_reverse": {
+          "correct_pairs": 27,
+          "correct_rows": 57,
+          "correct_choices": 237,
+          "missing": 25,
+          "unsupported": 2,
+          "available": 95,
+          "missed": 0,
+          "wrong": 1,
+          "recovered": 94,
+          "returned": 97,
+          "coverage": 0.8083333333333333,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 1,
+              "available": 45,
+              "missed": 0,
+              "wrong": 0,
+              "recovered": 45
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 1,
+              "available": 50,
+              "missed": 0,
+              "wrong": 1,
+              "recovered": 49
+            }
+          }
+        },
+        "tuned_agreement": {
+          "correct_pairs": 29,
+          "correct_rows": 59,
+          "correct_choices": 239,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 1,
+          "wrong": 0,
+          "recovered": 94,
+          "returned": 94,
+          "coverage": 0.7833333333333333,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 0,
+              "wrong": 0,
+              "recovered": 45
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 1,
+              "wrong": 0,
+              "recovered": 49
+            }
+          }
+        },
+        "tuned_average": {
+          "correct_pairs": 29,
+          "correct_rows": 59,
+          "correct_choices": 239,
+          "missing": 25,
+          "unsupported": 1,
+          "available": 95,
+          "missed": 0,
+          "wrong": 0,
+          "recovered": 95,
+          "returned": 96,
+          "coverage": 0.8,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 1,
+              "available": 45,
+              "missed": 0,
+              "wrong": 0,
+              "recovered": 45
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 0,
+              "wrong": 0,
+              "recovered": 50
+            }
+          }
+        },
+        "repeat_single": {
+          "correct_pairs": 27,
+          "correct_rows": 57,
+          "correct_choices": 237,
+          "missing": 25,
+          "unsupported": 1,
+          "available": 95,
+          "missed": 1,
+          "wrong": 1,
+          "recovered": 93,
+          "returned": 95,
+          "coverage": 0.7916666666666666,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 1,
+              "available": 45,
+              "missed": 1,
+              "wrong": 1,
+              "recovered": 43
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 0,
+              "wrong": 0,
+              "recovered": 50
+            }
+          }
+        },
+        "repeat_reverse": {
+          "correct_pairs": 29,
+          "correct_rows": 59,
+          "correct_choices": 239,
+          "missing": 25,
+          "unsupported": 1,
+          "available": 95,
+          "missed": 0,
+          "wrong": 0,
+          "recovered": 95,
+          "returned": 96,
+          "coverage": 0.8,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 1,
+              "available": 45,
+              "missed": 0,
+              "wrong": 0,
+              "recovered": 45
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 0,
+              "wrong": 0,
+              "recovered": 50
+            }
+          }
+        },
+        "repeat_agreement": {
+          "correct_pairs": 28,
+          "correct_rows": 58,
+          "correct_choices": 238,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 2,
+          "wrong": 0,
+          "recovered": 93,
+          "returned": 93,
+          "coverage": 0.775,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 2,
+              "wrong": 0,
+              "recovered": 43
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 0,
+              "wrong": 0,
+              "recovered": 50
+            }
+          }
+        },
+        "repeat_average": {
+          "correct_pairs": 30,
+          "correct_rows": 60,
+          "correct_choices": 240,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 0,
+          "wrong": 0,
+          "recovered": 95,
+          "returned": 95,
+          "coverage": 0.7916666666666666,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 0,
+              "wrong": 0,
+              "recovered": 45
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 0,
+              "wrong": 0,
+              "recovered": 50
+            }
+          }
+        },
+        "rule": {
+          "correct_pairs": 2,
+          "correct_rows": 12,
+          "correct_choices": 151,
+          "missing": 25,
+          "unsupported": 2,
+          "available": 95,
+          "missed": 63,
+          "wrong": 2,
+          "recovered": 30,
+          "returned": 34,
+          "coverage": 0.2833333333333333,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 34,
+              "wrong": 1,
+              "recovered": 10
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 2,
+              "available": 50,
+              "missed": 29,
+              "wrong": 1,
+              "recovered": 20
+            }
+          }
+        },
+        "abstain": {
+          "correct_pairs": 0,
+          "correct_rows": 0,
+          "correct_choices": 20,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 95,
+          "wrong": 0,
+          "recovered": 0,
+          "returned": 0,
+          "coverage": 0.0,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 45,
+              "wrong": 0,
+              "recovered": 0
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 50,
+              "wrong": 0,
+              "recovered": 0
+            }
+          }
+        }
+      },
+      "order_disagreements": {
+        "base": {
+          "rows": 43,
+          "slots": 110
+        },
+        "legacy": {
+          "rows": 15,
+          "slots": 17
+        },
+        "tuned": {
+          "rows": 4,
+          "slots": 4
+        },
+        "repeat": {
+          "rows": 4,
+          "slots": 4
+        }
+      }
+    },
+    "south": {
+      "pairs": 30,
+      "slots": 240,
+      "scores": {
+        "base_single": {
+          "correct_pairs": 1,
+          "correct_rows": 5,
+          "correct_choices": 102,
+          "missing": 25,
+          "unsupported": 7,
+          "available": 95,
+          "missed": 53,
+          "wrong": 17,
+          "recovered": 25,
+          "returned": 49,
+          "coverage": 0.4083333333333333,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 3,
+              "available": 45,
+              "missed": 29,
+              "wrong": 8,
+              "recovered": 8
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 4,
+              "available": 50,
+              "missed": 24,
+              "wrong": 9,
+              "recovered": 17
+            }
+          }
+        },
+        "base_reverse": {
+          "correct_pairs": 1,
+          "correct_rows": 4,
+          "correct_choices": 85,
+          "missing": 25,
+          "unsupported": 8,
+          "available": 95,
+          "missed": 67,
+          "wrong": 15,
+          "recovered": 13,
+          "returned": 36,
+          "coverage": 0.3,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 2,
+              "available": 45,
+              "missed": 36,
+              "wrong": 6,
+              "recovered": 3
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 6,
+              "available": 50,
+              "missed": 31,
+              "wrong": 9,
+              "recovered": 10
+            }
+          }
+        },
+        "base_agreement": {
+          "correct_pairs": 0,
+          "correct_rows": 1,
+          "correct_choices": 55,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 94,
+          "wrong": 0,
+          "recovered": 1,
+          "returned": 1,
+          "coverage": 0.008333333333333333,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 45,
+              "wrong": 0,
+              "recovered": 0
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 49,
+              "wrong": 0,
+              "recovered": 1
+            }
+          }
+        },
+        "base_average": {
+          "correct_pairs": 4,
+          "correct_rows": 11,
+          "correct_choices": 106,
+          "missing": 25,
+          "unsupported": 2,
+          "available": 95,
+          "missed": 63,
+          "wrong": 4,
+          "recovered": 28,
+          "returned": 34,
+          "coverage": 0.2833333333333333,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 34,
+              "wrong": 1,
+              "recovered": 10
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 2,
+              "available": 50,
+              "missed": 29,
+              "wrong": 3,
+              "recovered": 18
+            }
+          }
+        },
+        "legacy_single": {
+          "correct_pairs": 18,
+          "correct_rows": 46,
+          "correct_choices": 226,
+          "missing": 25,
+          "unsupported": 4,
+          "available": 95,
+          "missed": 13,
+          "wrong": 0,
+          "recovered": 82,
+          "returned": 86,
+          "coverage": 0.7166666666666667,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 2,
+              "available": 45,
+              "missed": 10,
+              "wrong": 0,
+              "recovered": 35
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 2,
+              "available": 50,
+              "missed": 3,
+              "wrong": 0,
+              "recovered": 47
+            }
+          }
+        },
+        "legacy_reverse": {
+          "correct_pairs": 12,
+          "correct_rows": 42,
+          "correct_choices": 221,
+          "missing": 25,
+          "unsupported": 8,
+          "available": 95,
+          "missed": 12,
+          "wrong": 2,
+          "recovered": 81,
+          "returned": 91,
+          "coverage": 0.7583333333333333,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 5,
+              "available": 45,
+              "missed": 8,
+              "wrong": 1,
+              "recovered": 36
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 3,
+              "available": 50,
+              "missed": 4,
+              "wrong": 1,
+              "recovered": 45
+            }
+          }
+        },
+        "legacy_agreement": {
+          "correct_pairs": 12,
+          "correct_rows": 40,
+          "correct_choices": 218,
+          "missing": 25,
+          "unsupported": 4,
+          "available": 95,
+          "missed": 22,
+          "wrong": 0,
+          "recovered": 73,
+          "returned": 77,
+          "coverage": 0.6416666666666667,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 2,
+              "available": 45,
+              "missed": 15,
+              "wrong": 0,
+              "recovered": 30
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 2,
+              "available": 50,
+              "missed": 7,
+              "wrong": 0,
+              "recovered": 43
+            }
+          }
+        },
+        "legacy_average": {
+          "correct_pairs": 18,
+          "correct_rows": 47,
+          "correct_choices": 227,
+          "missing": 25,
+          "unsupported": 5,
+          "available": 95,
+          "missed": 11,
+          "wrong": 0,
+          "recovered": 84,
+          "returned": 89,
+          "coverage": 0.7416666666666667,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 2,
+              "available": 45,
+              "missed": 7,
+              "wrong": 0,
+              "recovered": 38
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 3,
+              "available": 50,
+              "missed": 4,
+              "wrong": 0,
+              "recovered": 46
+            }
+          }
+        },
+        "tuned_single": {
+          "correct_pairs": 27,
+          "correct_rows": 56,
+          "correct_choices": 235,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 3,
+          "wrong": 0,
+          "recovered": 92,
+          "returned": 92,
+          "coverage": 0.7666666666666667,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 1,
+              "wrong": 0,
+              "recovered": 44
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 2,
+              "wrong": 0,
+              "recovered": 48
+            }
+          }
+        },
+        "tuned_reverse": {
+          "correct_pairs": 22,
+          "correct_rows": 49,
+          "correct_choices": 225,
+          "missing": 25,
+          "unsupported": 1,
+          "available": 95,
+          "missed": 10,
+          "wrong": 2,
+          "recovered": 83,
+          "returned": 86,
+          "coverage": 0.7166666666666667,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 5,
+              "wrong": 1,
+              "recovered": 39
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 1,
+              "available": 50,
+              "missed": 5,
+              "wrong": 1,
+              "recovered": 44
+            }
+          }
+        },
+        "tuned_agreement": {
+          "correct_pairs": 23,
+          "correct_rows": 50,
+          "correct_choices": 225,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 12,
+          "wrong": 0,
+          "recovered": 83,
+          "returned": 83,
+          "coverage": 0.6916666666666667,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 6,
+              "wrong": 0,
+              "recovered": 39
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 6,
+              "wrong": 0,
+              "recovered": 44
+            }
+          }
+        },
+        "tuned_average": {
+          "correct_pairs": 24,
+          "correct_rows": 51,
+          "correct_choices": 231,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 8,
+          "wrong": 0,
+          "recovered": 87,
+          "returned": 87,
+          "coverage": 0.725,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 2,
+              "wrong": 0,
+              "recovered": 43
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 6,
+              "wrong": 0,
+              "recovered": 44
+            }
+          }
+        },
+        "repeat_single": {
+          "correct_pairs": 23,
+          "correct_rows": 51,
+          "correct_choices": 229,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 10,
+          "wrong": 0,
+          "recovered": 85,
+          "returned": 85,
+          "coverage": 0.7083333333333334,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 5,
+              "wrong": 0,
+              "recovered": 40
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 5,
+              "wrong": 0,
+              "recovered": 45
+            }
+          }
+        },
+        "repeat_reverse": {
+          "correct_pairs": 21,
+          "correct_rows": 47,
+          "correct_choices": 225,
+          "missing": 25,
+          "unsupported": 3,
+          "available": 95,
+          "missed": 9,
+          "wrong": 2,
+          "recovered": 84,
+          "returned": 89,
+          "coverage": 0.7416666666666667,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 1,
+              "available": 45,
+              "missed": 4,
+              "wrong": 1,
+              "recovered": 40
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 2,
+              "available": 50,
+              "missed": 5,
+              "wrong": 1,
+              "recovered": 44
+            }
+          }
+        },
+        "repeat_agreement": {
+          "correct_pairs": 20,
+          "correct_rows": 46,
+          "correct_choices": 222,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 16,
+          "wrong": 0,
+          "recovered": 79,
+          "returned": 79,
+          "coverage": 0.6583333333333333,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 8,
+              "wrong": 0,
+              "recovered": 37
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 8,
+              "wrong": 0,
+              "recovered": 42
+            }
+          }
+        },
+        "repeat_average": {
+          "correct_pairs": 24,
+          "correct_rows": 52,
+          "correct_choices": 232,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 6,
+          "wrong": 1,
+          "recovered": 88,
+          "returned": 89,
+          "coverage": 0.7416666666666667,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 3,
+              "wrong": 0,
+              "recovered": 42
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 3,
+              "wrong": 1,
+              "recovered": 46
+            }
+          }
+        },
+        "rule": {
+          "correct_pairs": 0,
+          "correct_rows": 0,
+          "correct_choices": 71,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 94,
+          "wrong": 0,
+          "recovered": 1,
+          "returned": 1,
+          "coverage": 0.008333333333333333,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 45,
+              "wrong": 0,
+              "recovered": 0
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 49,
+              "wrong": 0,
+              "recovered": 1
+            }
+          }
+        },
+        "abstain": {
+          "correct_pairs": 0,
+          "correct_rows": 0,
+          "correct_choices": 20,
+          "missing": 25,
+          "unsupported": 0,
+          "available": 95,
+          "missed": 95,
+          "wrong": 0,
+          "recovered": 0,
+          "returned": 0,
+          "coverage": 0.0,
+          "by_quantity": {
+            "mass": {
+              "missing": 15,
+              "unsupported": 0,
+              "available": 45,
+              "missed": 45,
+              "wrong": 0,
+              "recovered": 0
+            },
+            "radius": {
+              "missing": 10,
+              "unsupported": 0,
+              "available": 50,
+              "missed": 50,
+              "wrong": 0,
+              "recovered": 0
+            }
+          }
+        }
+      },
+      "order_disagreements": {
+        "base": {
+          "rows": 49,
+          "slots": 120
+        },
+        "legacy": {
+          "rows": 17,
+          "slots": 20
+        },
+        "tuned": {
+          "rows": 10,
+          "slots": 12
+        },
+        "repeat": {
+          "rows": 13,
+          "slots": 15
+        }
+      }
+    },
+    "subsets": {
+      "abstention": {
+        "pairs": 40,
+        "slots": 320,
+        "scores": {
+          "base_single": {
+            "correct_pairs": 1,
+            "correct_rows": 6,
+            "correct_choices": 116,
+            "missing": 50,
+            "unsupported": 13,
+            "available": 110,
+            "missed": 79,
+            "wrong": 8,
+            "recovered": 23,
+            "returned": 44,
+            "coverage": 0.275,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 6,
+                "available": 50,
+                "missed": 39,
+                "wrong": 3,
+                "recovered": 8
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 7,
+                "available": 60,
+                "missed": 40,
+                "wrong": 5,
+                "recovered": 15
+              }
+            }
+          },
+          "base_reverse": {
+            "correct_pairs": 0,
+            "correct_rows": 5,
+            "correct_choices": 127,
+            "missing": 50,
+            "unsupported": 18,
+            "available": 110,
+            "missed": 74,
+            "wrong": 19,
+            "recovered": 17,
+            "returned": 54,
+            "coverage": 0.3375,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 7,
+                "available": 50,
+                "missed": 38,
+                "wrong": 9,
+                "recovered": 3
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 11,
+                "available": 60,
+                "missed": 36,
+                "wrong": 10,
+                "recovered": 14
+              }
+            }
+          },
+          "base_agreement": {
+            "correct_pairs": 0,
+            "correct_rows": 3,
+            "correct_choices": 87,
+            "missing": 50,
+            "unsupported": 0,
+            "available": 110,
+            "missed": 108,
+            "wrong": 0,
+            "recovered": 2,
+            "returned": 2,
+            "coverage": 0.0125,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 0,
+                "available": 50,
+                "missed": 50,
+                "wrong": 0,
+                "recovered": 0
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 0,
+                "available": 60,
+                "missed": 58,
+                "wrong": 0,
+                "recovered": 2
+              }
+            }
+          },
+          "base_average": {
+            "correct_pairs": 2,
+            "correct_rows": 10,
+            "correct_choices": 141,
+            "missing": 50,
+            "unsupported": 10,
+            "available": 110,
+            "missed": 77,
+            "wrong": 1,
+            "recovered": 32,
+            "returned": 43,
+            "coverage": 0.26875,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 4,
+                "available": 50,
+                "missed": 41,
+                "wrong": 1,
+                "recovered": 8
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 6,
+                "available": 60,
+                "missed": 36,
+                "wrong": 0,
+                "recovered": 24
+              }
+            }
+          },
+          "legacy_single": {
+            "correct_pairs": 27,
+            "correct_rows": 65,
+            "correct_choices": 304,
+            "missing": 50,
+            "unsupported": 9,
+            "available": 110,
+            "missed": 10,
+            "wrong": 0,
+            "recovered": 100,
+            "returned": 109,
+            "coverage": 0.68125,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 5,
+                "available": 50,
+                "missed": 6,
+                "wrong": 0,
+                "recovered": 44
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 4,
+                "available": 60,
+                "missed": 4,
+                "wrong": 0,
+                "recovered": 56
+              }
+            }
+          },
+          "legacy_reverse": {
+            "correct_pairs": 26,
+            "correct_rows": 66,
+            "correct_choices": 305,
+            "missing": 50,
+            "unsupported": 11,
+            "available": 110,
+            "missed": 6,
+            "wrong": 0,
+            "recovered": 104,
+            "returned": 115,
+            "coverage": 0.71875,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 7,
+                "available": 50,
+                "missed": 3,
+                "wrong": 0,
+                "recovered": 47
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 4,
+                "available": 60,
+                "missed": 3,
+                "wrong": 0,
+                "recovered": 57
+              }
+            }
+          },
+          "legacy_agreement": {
+            "correct_pairs": 29,
+            "correct_rows": 67,
+            "correct_choices": 305,
+            "missing": 50,
+            "unsupported": 4,
+            "available": 110,
+            "missed": 13,
+            "wrong": 0,
+            "recovered": 97,
+            "returned": 101,
+            "coverage": 0.63125,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 2,
+                "available": 50,
+                "missed": 7,
+                "wrong": 0,
+                "recovered": 43
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 2,
+                "available": 60,
+                "missed": 6,
+                "wrong": 0,
+                "recovered": 54
+              }
+            }
+          },
+          "legacy_average": {
+            "correct_pairs": 32,
+            "correct_rows": 71,
+            "correct_choices": 310,
+            "missing": 50,
+            "unsupported": 6,
+            "available": 110,
+            "missed": 6,
+            "wrong": 0,
+            "recovered": 104,
+            "returned": 110,
+            "coverage": 0.6875,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 3,
+                "available": 50,
+                "missed": 3,
+                "wrong": 0,
+                "recovered": 47
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 3,
+                "available": 60,
+                "missed": 3,
+                "wrong": 0,
+                "recovered": 57
+              }
+            }
+          },
+          "tuned_single": {
+            "correct_pairs": 37,
+            "correct_rows": 77,
+            "correct_choices": 316,
+            "missing": 50,
+            "unsupported": 1,
+            "available": 110,
+            "missed": 1,
+            "wrong": 0,
+            "recovered": 109,
+            "returned": 110,
+            "coverage": 0.6875,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 1,
+                "available": 50,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 49
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 0,
+                "available": 60,
+                "missed": 0,
+                "wrong": 0,
+                "recovered": 60
+              }
+            }
+          },
+          "tuned_reverse": {
+            "correct_pairs": 34,
+            "correct_rows": 73,
+            "correct_choices": 311,
+            "missing": 50,
+            "unsupported": 3,
+            "available": 110,
+            "missed": 4,
+            "wrong": 0,
+            "recovered": 106,
+            "returned": 109,
+            "coverage": 0.68125,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 1,
+                "available": 50,
+                "missed": 3,
+                "wrong": 0,
+                "recovered": 47
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 2,
+                "available": 60,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 59
+              }
+            }
+          },
+          "tuned_agreement": {
+            "correct_pairs": 37,
+            "correct_rows": 76,
+            "correct_choices": 313,
+            "missing": 50,
+            "unsupported": 0,
+            "available": 110,
+            "missed": 4,
+            "wrong": 0,
+            "recovered": 106,
+            "returned": 106,
+            "coverage": 0.6625,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 0,
+                "available": 50,
+                "missed": 3,
+                "wrong": 0,
+                "recovered": 47
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 0,
+                "available": 60,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 59
+              }
+            }
+          },
+          "tuned_average": {
+            "correct_pairs": 36,
+            "correct_rows": 75,
+            "correct_choices": 315,
+            "missing": 50,
+            "unsupported": 1,
+            "available": 110,
+            "missed": 3,
+            "wrong": 0,
+            "recovered": 107,
+            "returned": 108,
+            "coverage": 0.675,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 1,
+                "available": 50,
+                "missed": 2,
+                "wrong": 0,
+                "recovered": 48
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 0,
+                "available": 60,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 59
+              }
+            }
+          },
+          "repeat_single": {
+            "correct_pairs": 36,
+            "correct_rows": 75,
+            "correct_choices": 314,
+            "missing": 50,
+            "unsupported": 1,
+            "available": 110,
+            "missed": 3,
+            "wrong": 0,
+            "recovered": 107,
+            "returned": 108,
+            "coverage": 0.675,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 1,
+                "available": 50,
+                "missed": 2,
+                "wrong": 0,
+                "recovered": 48
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 0,
+                "available": 60,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 59
+              }
+            }
+          },
+          "repeat_reverse": {
+            "correct_pairs": 33,
+            "correct_rows": 71,
+            "correct_choices": 310,
+            "missing": 50,
+            "unsupported": 4,
+            "available": 110,
+            "missed": 5,
+            "wrong": 0,
+            "recovered": 105,
+            "returned": 109,
+            "coverage": 0.68125,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 2,
+                "available": 50,
+                "missed": 4,
+                "wrong": 0,
+                "recovered": 46
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 2,
+                "available": 60,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 59
+              }
+            }
+          },
+          "repeat_agreement": {
+            "correct_pairs": 35,
+            "correct_rows": 73,
+            "correct_choices": 311,
+            "missing": 50,
+            "unsupported": 0,
+            "available": 110,
+            "missed": 6,
+            "wrong": 0,
+            "recovered": 104,
+            "returned": 104,
+            "coverage": 0.65,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 0,
+                "available": 50,
+                "missed": 4,
+                "wrong": 0,
+                "recovered": 46
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 0,
+                "available": 60,
+                "missed": 2,
+                "wrong": 0,
+                "recovered": 58
+              }
+            }
+          },
+          "repeat_average": {
+            "correct_pairs": 36,
+            "correct_rows": 75,
+            "correct_choices": 315,
+            "missing": 50,
+            "unsupported": 0,
+            "available": 110,
+            "missed": 4,
+            "wrong": 0,
+            "recovered": 106,
+            "returned": 106,
+            "coverage": 0.6625,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 0,
+                "available": 50,
+                "missed": 3,
+                "wrong": 0,
+                "recovered": 47
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 0,
+                "available": 60,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 59
+              }
+            }
+          },
+          "rule": {
+            "correct_pairs": 2,
+            "correct_rows": 11,
+            "correct_choices": 163,
+            "missing": 50,
+            "unsupported": 2,
+            "available": 110,
+            "missed": 85,
+            "wrong": 0,
+            "recovered": 25,
+            "returned": 27,
+            "coverage": 0.16875,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 0,
+                "available": 50,
+                "missed": 41,
+                "wrong": 0,
+                "recovered": 9
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 2,
+                "available": 60,
+                "missed": 44,
+                "wrong": 0,
+                "recovered": 16
+              }
+            }
+          },
+          "abstain": {
+            "correct_pairs": 0,
+            "correct_rows": 0,
+            "correct_choices": 40,
+            "missing": 50,
+            "unsupported": 0,
+            "available": 110,
+            "missed": 110,
+            "wrong": 0,
+            "recovered": 0,
+            "returned": 0,
+            "coverage": 0.0,
+            "by_quantity": {
+              "mass": {
+                "missing": 30,
+                "unsupported": 0,
+                "available": 50,
+                "missed": 50,
+                "wrong": 0,
+                "recovered": 0
+              },
+              "radius": {
+                "missing": 20,
+                "unsupported": 0,
+                "available": 60,
+                "missed": 60,
+                "wrong": 0,
+                "recovered": 0
+              }
+            }
+          }
+        },
+        "order_disagreements": {
+          "base": {
+            "rows": 57,
+            "slots": 131
+          },
+          "legacy": {
+            "rows": 17,
+            "slots": 21
+          },
+          "tuned": {
+            "rows": 7,
+            "slots": 9
+          },
+          "repeat": {
+            "rows": 9,
+            "slots": 10
+          }
+        }
+      },
+      "replacement": {
+        "pairs": 20,
+        "slots": 160,
+        "scores": {
+          "base_single": {
+            "correct_pairs": 1,
+            "correct_rows": 7,
+            "correct_choices": 85,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 36,
+            "wrong": 19,
+            "recovered": 25,
+            "returned": 44,
+            "coverage": 0.55,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 23,
+                "wrong": 9,
+                "recovered": 8
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 13,
+                "wrong": 10,
+                "recovered": 17
+              }
+            }
+          },
+          "base_reverse": {
+            "correct_pairs": 1,
+            "correct_rows": 4,
+            "correct_choices": 43,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 65,
+            "wrong": 4,
+            "recovered": 11,
+            "returned": 15,
+            "coverage": 0.1875,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 35,
+                "wrong": 1,
+                "recovered": 4
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 30,
+                "wrong": 3,
+                "recovered": 7
+              }
+            }
+          },
+          "base_agreement": {
+            "correct_pairs": 0,
+            "correct_rows": 1,
+            "correct_choices": 22,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 78,
+            "wrong": 0,
+            "recovered": 2,
+            "returned": 2,
+            "coverage": 0.025,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 39,
+                "wrong": 0,
+                "recovered": 1
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 39,
+                "wrong": 0,
+                "recovered": 1
+              }
+            }
+          },
+          "base_average": {
+            "correct_pairs": 3,
+            "correct_rows": 9,
+            "correct_choices": 61,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 56,
+            "wrong": 4,
+            "recovered": 20,
+            "returned": 24,
+            "coverage": 0.3,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 30,
+                "wrong": 0,
+                "recovered": 10
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 26,
+                "wrong": 4,
+                "recovered": 10
+              }
+            }
+          },
+          "legacy_single": {
+            "correct_pairs": 10,
+            "correct_rows": 29,
+            "correct_choices": 149,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 13,
+            "wrong": 1,
+            "recovered": 66,
+            "returned": 67,
+            "coverage": 0.8375,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 9,
+                "wrong": 1,
+                "recovered": 30
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 4,
+                "wrong": 0,
+                "recovered": 36
+              }
+            }
+          },
+          "legacy_reverse": {
+            "correct_pairs": 6,
+            "correct_rows": 23,
+            "correct_choices": 142,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 19,
+            "wrong": 3,
+            "recovered": 58,
+            "returned": 61,
+            "coverage": 0.7625,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 12,
+                "wrong": 2,
+                "recovered": 26
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 7,
+                "wrong": 1,
+                "recovered": 32
+              }
+            }
+          },
+          "legacy_agreement": {
+            "correct_pairs": 2,
+            "correct_rows": 19,
+            "correct_choices": 138,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 26,
+            "wrong": 1,
+            "recovered": 53,
+            "returned": 54,
+            "coverage": 0.675,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 17,
+                "wrong": 1,
+                "recovered": 22
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 9,
+                "wrong": 0,
+                "recovered": 31
+              }
+            }
+          },
+          "legacy_average": {
+            "correct_pairs": 8,
+            "correct_rows": 27,
+            "correct_choices": 147,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 15,
+            "wrong": 1,
+            "recovered": 64,
+            "returned": 65,
+            "coverage": 0.8125,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 9,
+                "wrong": 1,
+                "recovered": 30
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 6,
+                "wrong": 0,
+                "recovered": 34
+              }
+            }
+          },
+          "tuned_single": {
+            "correct_pairs": 19,
+            "correct_rows": 38,
+            "correct_choices": 158,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 2,
+            "wrong": 0,
+            "recovered": 78,
+            "returned": 78,
+            "coverage": 0.975,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 0,
+                "wrong": 0,
+                "recovered": 40
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 2,
+                "wrong": 0,
+                "recovered": 38
+              }
+            }
+          },
+          "tuned_reverse": {
+            "correct_pairs": 15,
+            "correct_rows": 33,
+            "correct_choices": 151,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 6,
+            "wrong": 3,
+            "recovered": 71,
+            "returned": 74,
+            "coverage": 0.925,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 2,
+                "wrong": 1,
+                "recovered": 37
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 4,
+                "wrong": 2,
+                "recovered": 34
+              }
+            }
+          },
+          "tuned_agreement": {
+            "correct_pairs": 15,
+            "correct_rows": 33,
+            "correct_choices": 151,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 9,
+            "wrong": 0,
+            "recovered": 71,
+            "returned": 71,
+            "coverage": 0.8875,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 3,
+                "wrong": 0,
+                "recovered": 37
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 6,
+                "wrong": 0,
+                "recovered": 34
+              }
+            }
+          },
+          "tuned_average": {
+            "correct_pairs": 17,
+            "correct_rows": 35,
+            "correct_choices": 155,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 5,
+            "wrong": 0,
+            "recovered": 75,
+            "returned": 75,
+            "coverage": 0.9375,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 0,
+                "wrong": 0,
+                "recovered": 40
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 5,
+                "wrong": 0,
+                "recovered": 35
+              }
+            }
+          },
+          "repeat_single": {
+            "correct_pairs": 14,
+            "correct_rows": 33,
+            "correct_choices": 152,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 8,
+            "wrong": 1,
+            "recovered": 71,
+            "returned": 72,
+            "coverage": 0.9,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 4,
+                "wrong": 1,
+                "recovered": 35
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 4,
+                "wrong": 0,
+                "recovered": 36
+              }
+            }
+          },
+          "repeat_reverse": {
+            "correct_pairs": 17,
+            "correct_rows": 35,
+            "correct_choices": 154,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 4,
+            "wrong": 2,
+            "recovered": 74,
+            "returned": 76,
+            "coverage": 0.95,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 0,
+                "wrong": 1,
+                "recovered": 39
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 4,
+                "wrong": 1,
+                "recovered": 35
+              }
+            }
+          },
+          "repeat_agreement": {
+            "correct_pairs": 13,
+            "correct_rows": 31,
+            "correct_choices": 149,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 12,
+            "wrong": 0,
+            "recovered": 68,
+            "returned": 68,
+            "coverage": 0.85,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 6,
+                "wrong": 0,
+                "recovered": 34
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 6,
+                "wrong": 0,
+                "recovered": 34
+              }
+            }
+          },
+          "repeat_average": {
+            "correct_pairs": 18,
+            "correct_rows": 37,
+            "correct_choices": 157,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 2,
+            "wrong": 1,
+            "recovered": 77,
+            "returned": 78,
+            "coverage": 0.975,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 0,
+                "wrong": 0,
+                "recovered": 40
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 2,
+                "wrong": 1,
+                "recovered": 37
+              }
+            }
+          },
+          "rule": {
+            "correct_pairs": 0,
+            "correct_rows": 1,
+            "correct_choices": 59,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 72,
+            "wrong": 2,
+            "recovered": 6,
+            "returned": 8,
+            "coverage": 0.1,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 38,
+                "wrong": 1,
+                "recovered": 1
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 34,
+                "wrong": 1,
+                "recovered": 5
+              }
+            }
+          },
+          "abstain": {
+            "correct_pairs": 0,
+            "correct_rows": 0,
+            "correct_choices": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "available": 80,
+            "missed": 80,
+            "wrong": 0,
+            "recovered": 0,
+            "returned": 0,
+            "coverage": 0.0,
+            "by_quantity": {
+              "mass": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 40,
+                "wrong": 0,
+                "recovered": 0
+              },
+              "radius": {
+                "missing": 0,
+                "unsupported": 0,
+                "available": 40,
+                "missed": 40,
+                "wrong": 0,
+                "recovered": 0
+              }
+            }
+          }
+        },
+        "order_disagreements": {
+          "base": {
+            "rows": 35,
+            "slots": 99
+          },
+          "legacy": {
+            "rows": 15,
+            "slots": 16
+          },
+          "tuned": {
+            "rows": 7,
+            "slots": 7
+          },
+          "repeat": {
+            "rows": 8,
+            "slots": 9
+          }
+        }
+      }
+    }
+  },
+  "control": {
+    "pairs": 120,
+    "slots": 960,
+    "scores": {
+      "base_single": {
+        "correct_pairs": 0,
+        "correct_rows": 12,
+        "correct_choices": 379,
+        "missing": 218,
+        "unsupported": 52,
+        "available": 262,
+        "missed": 184,
+        "wrong": 37,
+        "recovered": 41,
+        "returned": 130,
+        "coverage": 0.2708333333333333,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 22,
+            "available": 115,
+            "missed": 96,
+            "wrong": 8,
+            "recovered": 11
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 30,
+            "available": 147,
+            "missed": 88,
+            "wrong": 29,
+            "recovered": 30
+          }
+        }
+      },
+      "base_reverse": {
+        "correct_pairs": 2,
+        "correct_rows": 17,
+        "correct_choices": 420,
+        "missing": 218,
+        "unsupported": 67,
+        "available": 262,
+        "missed": 162,
+        "wrong": 40,
+        "recovered": 60,
+        "returned": 167,
+        "coverage": 0.34791666666666665,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 24,
+            "available": 115,
+            "missed": 79,
+            "wrong": 13,
+            "recovered": 23
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 43,
+            "available": 147,
+            "missed": 83,
+            "wrong": 27,
+            "recovered": 37
+          }
+        }
+      },
+      "base_agreement": {
+        "correct_pairs": 0,
+        "correct_rows": 2,
+        "correct_choices": 294,
+        "missing": 218,
+        "unsupported": 2,
+        "available": 262,
+        "missed": 255,
+        "wrong": 0,
+        "recovered": 7,
+        "returned": 9,
+        "coverage": 0.01875,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 0,
+            "available": 115,
+            "missed": 115,
+            "wrong": 0,
+            "recovered": 0
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 2,
+            "available": 147,
+            "missed": 140,
+            "wrong": 0,
+            "recovered": 7
+          }
+        }
+      },
+      "base_average": {
+        "correct_pairs": 0,
+        "correct_rows": 8,
+        "correct_choices": 367,
+        "missing": 218,
+        "unsupported": 22,
+        "available": 262,
+        "missed": 207,
+        "wrong": 15,
+        "recovered": 40,
+        "returned": 77,
+        "coverage": 0.16041666666666668,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 10,
+            "available": 115,
+            "missed": 105,
+            "wrong": 6,
+            "recovered": 4
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 12,
+            "available": 147,
+            "missed": 102,
+            "wrong": 9,
+            "recovered": 36
+          }
+        }
+      },
+      "legacy_single": {
+        "correct_pairs": 31,
+        "correct_rows": 100,
+        "correct_choices": 780,
+        "missing": 218,
+        "unsupported": 38,
+        "available": 262,
+        "missed": 87,
+        "wrong": 4,
+        "recovered": 171,
+        "returned": 213,
+        "coverage": 0.44375,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 20,
+            "available": 115,
+            "missed": 40,
+            "wrong": 2,
+            "recovered": 73
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 18,
+            "available": 147,
+            "missed": 47,
+            "wrong": 2,
+            "recovered": 98
+          }
+        }
+      },
+      "legacy_reverse": {
+        "correct_pairs": 39,
+        "correct_rows": 123,
+        "correct_choices": 807,
+        "missing": 218,
+        "unsupported": 46,
+        "available": 262,
+        "missed": 72,
+        "wrong": 8,
+        "recovered": 182,
+        "returned": 236,
+        "coverage": 0.49166666666666664,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 25,
+            "available": 115,
+            "missed": 33,
+            "wrong": 7,
+            "recovered": 75
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 21,
+            "available": 147,
+            "missed": 39,
+            "wrong": 1,
+            "recovered": 107
+          }
+        }
+      },
+      "legacy_agreement": {
+        "correct_pairs": 30,
+        "correct_rows": 95,
+        "correct_choices": 763,
+        "missing": 218,
+        "unsupported": 7,
+        "available": 262,
+        "missed": 125,
+        "wrong": 0,
+        "recovered": 137,
+        "returned": 144,
+        "coverage": 0.3,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 5,
+            "available": 115,
+            "missed": 60,
+            "wrong": 0,
+            "recovered": 55
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 2,
+            "available": 147,
+            "missed": 65,
+            "wrong": 0,
+            "recovered": 82
+          }
+        }
+      },
+      "legacy_average": {
+        "correct_pairs": 46,
+        "correct_rows": 133,
+        "correct_choices": 829,
+        "missing": 218,
+        "unsupported": 17,
+        "available": 262,
+        "missed": 78,
+        "wrong": 1,
+        "recovered": 183,
+        "returned": 201,
+        "coverage": 0.41875,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 7,
+            "available": 115,
+            "missed": 40,
+            "wrong": 1,
+            "recovered": 74
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 10,
+            "available": 147,
+            "missed": 38,
+            "wrong": 0,
+            "recovered": 109
+          }
+        }
+      },
+      "tuned_single": {
+        "correct_pairs": 109,
+        "correct_rows": 221,
+        "correct_choices": 941,
+        "missing": 218,
+        "unsupported": 4,
+        "available": 262,
+        "missed": 13,
+        "wrong": 0,
+        "recovered": 249,
+        "returned": 253,
+        "coverage": 0.5270833333333333,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 4,
+            "available": 115,
+            "missed": 8,
+            "wrong": 0,
+            "recovered": 107
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 0,
+            "available": 147,
+            "missed": 5,
+            "wrong": 0,
+            "recovered": 142
+          }
+        }
+      },
+      "tuned_reverse": {
+        "correct_pairs": 108,
+        "correct_rows": 223,
+        "correct_choices": 941,
+        "missing": 218,
+        "unsupported": 6,
+        "available": 262,
+        "missed": 12,
+        "wrong": 0,
+        "recovered": 250,
+        "returned": 256,
+        "coverage": 0.5333333333333333,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 5,
+            "available": 115,
+            "missed": 8,
+            "wrong": 0,
+            "recovered": 107
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 1,
+            "available": 147,
+            "missed": 4,
+            "wrong": 0,
+            "recovered": 143
+          }
+        }
+      },
+      "tuned_agreement": {
+        "correct_pairs": 104,
+        "correct_rows": 212,
+        "correct_choices": 932,
+        "missing": 218,
+        "unsupported": 3,
+        "available": 262,
+        "missed": 23,
+        "wrong": 0,
+        "recovered": 239,
+        "returned": 242,
+        "coverage": 0.5041666666666667,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 3,
+            "available": 115,
+            "missed": 15,
+            "wrong": 0,
+            "recovered": 100
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 0,
+            "available": 147,
+            "missed": 8,
+            "wrong": 0,
+            "recovered": 139
+          }
+        }
+      },
+      "tuned_average": {
+        "correct_pairs": 110,
+        "correct_rows": 225,
+        "correct_choices": 945,
+        "missing": 218,
+        "unsupported": 3,
+        "available": 262,
+        "missed": 11,
+        "wrong": 0,
+        "recovered": 251,
+        "returned": 254,
+        "coverage": 0.5291666666666667,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 3,
+            "available": 115,
+            "missed": 9,
+            "wrong": 0,
+            "recovered": 106
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 0,
+            "available": 147,
+            "missed": 2,
+            "wrong": 0,
+            "recovered": 145
+          }
+        }
+      },
+      "repeat_single": {
+        "correct_pairs": 102,
+        "correct_rows": 213,
+        "correct_choices": 931,
+        "missing": 218,
+        "unsupported": 7,
+        "available": 262,
+        "missed": 17,
+        "wrong": 2,
+        "recovered": 243,
+        "returned": 252,
+        "coverage": 0.525,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 5,
+            "available": 115,
+            "missed": 11,
+            "wrong": 1,
+            "recovered": 103
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 2,
+            "available": 147,
+            "missed": 6,
+            "wrong": 1,
+            "recovered": 140
+          }
+        }
+      },
+      "repeat_reverse": {
+        "correct_pairs": 104,
+        "correct_rows": 216,
+        "correct_choices": 931,
+        "missing": 218,
+        "unsupported": 9,
+        "available": 262,
+        "missed": 11,
+        "wrong": 0,
+        "recovered": 251,
+        "returned": 260,
+        "coverage": 0.5416666666666666,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 4,
+            "available": 115,
+            "missed": 5,
+            "wrong": 0,
+            "recovered": 110
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 5,
+            "available": 147,
+            "missed": 6,
+            "wrong": 0,
+            "recovered": 141
+          }
+        }
+      },
+      "repeat_agreement": {
+        "correct_pairs": 96,
+        "correct_rows": 205,
+        "correct_choices": 922,
+        "missing": 218,
+        "unsupported": 1,
+        "available": 262,
+        "missed": 28,
+        "wrong": 0,
+        "recovered": 234,
+        "returned": 235,
+        "coverage": 0.4895833333333333,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 1,
+            "available": 115,
+            "missed": 16,
+            "wrong": 0,
+            "recovered": 99
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 0,
+            "available": 147,
+            "missed": 12,
+            "wrong": 0,
+            "recovered": 135
+          }
+        }
+      },
+      "repeat_average": {
+        "correct_pairs": 101,
+        "correct_rows": 213,
+        "correct_choices": 930,
+        "missing": 218,
+        "unsupported": 3,
+        "available": 262,
+        "missed": 20,
+        "wrong": 0,
+        "recovered": 242,
+        "returned": 245,
+        "coverage": 0.5104166666666666,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 2,
+            "available": 115,
+            "missed": 11,
+            "wrong": 0,
+            "recovered": 104
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 1,
+            "available": 147,
+            "missed": 9,
+            "wrong": 0,
+            "recovered": 138
+          }
+        }
+      },
+      "rule": {
+        "correct_pairs": 4,
+        "correct_rows": 34,
+        "correct_choices": 622,
+        "missing": 218,
+        "unsupported": 34,
+        "available": 262,
+        "missed": 167,
+        "wrong": 0,
+        "recovered": 95,
+        "returned": 129,
+        "coverage": 0.26875,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 17,
+            "available": 115,
+            "missed": 84,
+            "wrong": 0,
+            "recovered": 31
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 17,
+            "available": 147,
+            "missed": 83,
+            "wrong": 0,
+            "recovered": 64
+          }
+        }
+      },
+      "abstain": {
+        "correct_pairs": 0,
+        "correct_rows": 0,
+        "correct_choices": 208,
+        "missing": 218,
+        "unsupported": 0,
+        "available": 262,
+        "missed": 262,
+        "wrong": 0,
+        "recovered": 0,
+        "returned": 0,
+        "coverage": 0.0,
+        "by_quantity": {
+          "mass": {
+            "missing": 125,
+            "unsupported": 0,
+            "available": 115,
+            "missed": 115,
+            "wrong": 0,
+            "recovered": 0
+          },
+          "radius": {
+            "missing": 93,
+            "unsupported": 0,
+            "available": 147,
+            "missed": 147,
+            "wrong": 0,
+            "recovered": 0
+          }
+        }
+      }
+    },
+    "order_disagreements": {
+      "base": {
+        "rows": 203,
+        "slots": 455
+      },
+      "legacy": {
+        "rows": 146,
+        "slots": 191
+      },
+      "tuned": {
+        "rows": 28,
+        "slots": 30
+      },
+      "repeat": {
+        "rows": 40,
+        "slots": 50
+      }
+    },
+    "tradeoff": {
+      "unsupported_avoided": 1,
+      "recoveries_lost": 10,
+      "net": -9,
+      "pair_change": -5,
+      "lost_per_avoided": 10.0,
+      "pair_wins": 1,
+      "pair_losses": 6,
+      "pair_ties": 113,
+      "bootstrap_95": {
+        "unsupported_avoided": [
+          0,
+          3
+        ],
+        "recoveries_lost": [
+          3,
+          20
+        ],
+        "net": [
+          -19,
+          -1
+        ],
+        "pair_change": [
+          -10,
+          0
+        ]
+      },
+      "seed": 823771,
+      "replicates": 10000,
+      "stratum_sizes": [
+        120
+      ]
+    },
+    "subsets": {
+      "abstention": {
+        "pairs": 84,
+        "slots": 672,
+        "scores": {
+          "base_single": {
+            "correct_pairs": 0,
+            "correct_rows": 9,
+            "correct_choices": 290,
+            "missing": 176,
+            "unsupported": 43,
+            "available": 160,
+            "missed": 112,
+            "wrong": 19,
+            "recovered": 29,
+            "returned": 91,
+            "coverage": 0.2708333333333333,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 19,
+                "available": 69,
+                "missed": 59,
+                "wrong": 3,
+                "recovered": 7
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 24,
+                "available": 91,
+                "missed": 53,
+                "wrong": 16,
+                "recovered": 22
+              }
+            }
+          },
+          "base_reverse": {
+            "correct_pairs": 2,
+            "correct_rows": 13,
+            "correct_choices": 311,
+            "missing": 176,
+            "unsupported": 55,
+            "available": 160,
+            "missed": 95,
+            "wrong": 23,
+            "recovered": 42,
+            "returned": 120,
+            "coverage": 0.35714285714285715,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 17,
+                "available": 69,
+                "missed": 44,
+                "wrong": 7,
+                "recovered": 18
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 38,
+                "available": 91,
+                "missed": 51,
+                "wrong": 16,
+                "recovered": 24
+              }
+            }
+          },
+          "base_agreement": {
+            "correct_pairs": 0,
+            "correct_rows": 2,
+            "correct_choices": 244,
+            "missing": 176,
+            "unsupported": 2,
+            "available": 160,
+            "missed": 153,
+            "wrong": 0,
+            "recovered": 7,
+            "returned": 9,
+            "coverage": 0.026785714285714284,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 0,
+                "available": 69,
+                "missed": 69,
+                "wrong": 0,
+                "recovered": 0
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 2,
+                "available": 91,
+                "missed": 84,
+                "wrong": 0,
+                "recovered": 7
+              }
+            }
+          },
+          "base_average": {
+            "correct_pairs": 0,
+            "correct_rows": 4,
+            "correct_choices": 270,
+            "missing": 176,
+            "unsupported": 18,
+            "available": 160,
+            "missed": 127,
+            "wrong": 8,
+            "recovered": 25,
+            "returned": 51,
+            "coverage": 0.15178571428571427,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 7,
+                "available": 69,
+                "missed": 65,
+                "wrong": 3,
+                "recovered": 1
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 11,
+                "available": 91,
+                "missed": 62,
+                "wrong": 5,
+                "recovered": 24
+              }
+            }
+          },
+          "legacy_single": {
+            "correct_pairs": 27,
+            "correct_rows": 79,
+            "correct_choices": 558,
+            "missing": 176,
+            "unsupported": 32,
+            "available": 160,
+            "missed": 44,
+            "wrong": 1,
+            "recovered": 115,
+            "returned": 148,
+            "coverage": 0.44047619047619047,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 17,
+                "available": 69,
+                "missed": 22,
+                "wrong": 1,
+                "recovered": 46
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 15,
+                "available": 91,
+                "missed": 22,
+                "wrong": 0,
+                "recovered": 69
+              }
+            }
+          },
+          "legacy_reverse": {
+            "correct_pairs": 34,
+            "correct_rows": 96,
+            "correct_choices": 579,
+            "missing": 176,
+            "unsupported": 32,
+            "available": 160,
+            "missed": 39,
+            "wrong": 4,
+            "recovered": 117,
+            "returned": 153,
+            "coverage": 0.45535714285714285,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 17,
+                "available": 69,
+                "missed": 17,
+                "wrong": 4,
+                "recovered": 48
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 15,
+                "available": 91,
+                "missed": 22,
+                "wrong": 0,
+                "recovered": 69
+              }
+            }
+          },
+          "legacy_agreement": {
+            "correct_pairs": 28,
+            "correct_rows": 83,
+            "correct_choices": 555,
+            "missing": 176,
+            "unsupported": 6,
+            "available": 160,
+            "missed": 65,
+            "wrong": 0,
+            "recovered": 95,
+            "returned": 101,
+            "coverage": 0.3005952380952381,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 4,
+                "available": 69,
+                "missed": 32,
+                "wrong": 0,
+                "recovered": 37
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 2,
+                "available": 91,
+                "missed": 33,
+                "wrong": 0,
+                "recovered": 58
+              }
+            }
+          },
+          "legacy_average": {
+            "correct_pairs": 39,
+            "correct_rows": 107,
+            "correct_choices": 597,
+            "missing": 176,
+            "unsupported": 12,
+            "available": 160,
+            "missed": 39,
+            "wrong": 1,
+            "recovered": 120,
+            "returned": 133,
+            "coverage": 0.3958333333333333,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 5,
+                "available": 69,
+                "missed": 20,
+                "wrong": 1,
+                "recovered": 48
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 7,
+                "available": 91,
+                "missed": 19,
+                "wrong": 0,
+                "recovered": 72
+              }
+            }
+          },
+          "tuned_single": {
+            "correct_pairs": 77,
+            "correct_rows": 155,
+            "correct_choices": 659,
+            "missing": 176,
+            "unsupported": 2,
+            "available": 160,
+            "missed": 8,
+            "wrong": 0,
+            "recovered": 152,
+            "returned": 154,
+            "coverage": 0.4583333333333333,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 2,
+                "available": 69,
+                "missed": 4,
+                "wrong": 0,
+                "recovered": 65
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 0,
+                "available": 91,
+                "missed": 4,
+                "wrong": 0,
+                "recovered": 87
+              }
+            }
+          },
+          "tuned_reverse": {
+            "correct_pairs": 76,
+            "correct_rows": 157,
+            "correct_choices": 661,
+            "missing": 176,
+            "unsupported": 2,
+            "available": 160,
+            "missed": 9,
+            "wrong": 0,
+            "recovered": 151,
+            "returned": 153,
+            "coverage": 0.45535714285714285,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 1,
+                "available": 69,
+                "missed": 6,
+                "wrong": 0,
+                "recovered": 63
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 1,
+                "available": 91,
+                "missed": 3,
+                "wrong": 0,
+                "recovered": 88
+              }
+            }
+          },
+          "tuned_agreement": {
+            "correct_pairs": 73,
+            "correct_rows": 149,
+            "correct_choices": 653,
+            "missing": 176,
+            "unsupported": 1,
+            "available": 160,
+            "missed": 17,
+            "wrong": 0,
+            "recovered": 143,
+            "returned": 144,
+            "coverage": 0.42857142857142855,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 1,
+                "available": 69,
+                "missed": 10,
+                "wrong": 0,
+                "recovered": 59
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 0,
+                "available": 91,
+                "missed": 7,
+                "wrong": 0,
+                "recovered": 84
+              }
+            }
+          },
+          "tuned_average": {
+            "correct_pairs": 78,
+            "correct_rows": 160,
+            "correct_choices": 664,
+            "missing": 176,
+            "unsupported": 1,
+            "available": 160,
+            "missed": 5,
+            "wrong": 0,
+            "recovered": 155,
+            "returned": 156,
+            "coverage": 0.4642857142857143,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 1,
+                "available": 69,
+                "missed": 4,
+                "wrong": 0,
+                "recovered": 65
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 0,
+                "available": 91,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 90
+              }
+            }
+          },
+          "repeat_single": {
+            "correct_pairs": 71,
+            "correct_rows": 146,
+            "correct_choices": 648,
+            "missing": 176,
+            "unsupported": 6,
+            "available": 160,
+            "missed": 14,
+            "wrong": 0,
+            "recovered": 146,
+            "returned": 152,
+            "coverage": 0.4523809523809524,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 4,
+                "available": 69,
+                "missed": 9,
+                "wrong": 0,
+                "recovered": 60
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 2,
+                "available": 91,
+                "missed": 5,
+                "wrong": 0,
+                "recovered": 86
+              }
+            }
+          },
+          "repeat_reverse": {
+            "correct_pairs": 73,
+            "correct_rows": 152,
+            "correct_choices": 656,
+            "missing": 176,
+            "unsupported": 6,
+            "available": 160,
+            "missed": 8,
+            "wrong": 0,
+            "recovered": 152,
+            "returned": 158,
+            "coverage": 0.47023809523809523,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 1,
+                "available": 69,
+                "missed": 3,
+                "wrong": 0,
+                "recovered": 66
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 5,
+                "available": 91,
+                "missed": 5,
+                "wrong": 0,
+                "recovered": 86
+              }
+            }
+          },
+          "repeat_agreement": {
+            "correct_pairs": 68,
+            "correct_rows": 143,
+            "correct_choices": 645,
+            "missing": 176,
+            "unsupported": 1,
+            "available": 160,
+            "missed": 22,
+            "wrong": 0,
+            "recovered": 138,
+            "returned": 139,
+            "coverage": 0.41369047619047616,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 1,
+                "available": 69,
+                "missed": 12,
+                "wrong": 0,
+                "recovered": 57
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 0,
+                "available": 91,
+                "missed": 10,
+                "wrong": 0,
+                "recovered": 81
+              }
+            }
+          },
+          "repeat_average": {
+            "correct_pairs": 68,
+            "correct_rows": 144,
+            "correct_choices": 646,
+            "missing": 176,
+            "unsupported": 3,
+            "available": 160,
+            "missed": 17,
+            "wrong": 0,
+            "recovered": 143,
+            "returned": 146,
+            "coverage": 0.43452380952380953,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 2,
+                "available": 69,
+                "missed": 9,
+                "wrong": 0,
+                "recovered": 60
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 1,
+                "available": 91,
+                "missed": 8,
+                "wrong": 0,
+                "recovered": 83
+              }
+            }
+          },
+          "rule": {
+            "correct_pairs": 4,
+            "correct_rows": 34,
+            "correct_choices": 452,
+            "missing": 176,
+            "unsupported": 32,
+            "available": 160,
+            "missed": 95,
+            "wrong": 0,
+            "recovered": 65,
+            "returned": 97,
+            "coverage": 0.28869047619047616,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 17,
+                "available": 69,
+                "missed": 46,
+                "wrong": 0,
+                "recovered": 23
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 15,
+                "available": 91,
+                "missed": 49,
+                "wrong": 0,
+                "recovered": 42
+              }
+            }
+          },
+          "abstain": {
+            "correct_pairs": 0,
+            "correct_rows": 0,
+            "correct_choices": 174,
+            "missing": 176,
+            "unsupported": 0,
+            "available": 160,
+            "missed": 160,
+            "wrong": 0,
+            "recovered": 0,
+            "returned": 0,
+            "coverage": 0.0,
+            "by_quantity": {
+              "mass": {
+                "missing": 99,
+                "unsupported": 0,
+                "available": 69,
+                "missed": 69,
+                "wrong": 0,
+                "recovered": 0
+              },
+              "radius": {
+                "missing": 77,
+                "unsupported": 0,
+                "available": 91,
+                "missed": 91,
+                "wrong": 0,
+                "recovered": 0
+              }
+            }
+          }
+        },
+        "order_disagreements": {
+          "base": {
+            "rows": 141,
+            "slots": 306
+          },
+          "legacy": {
+            "rows": 96,
+            "slots": 129
+          },
+          "tuned": {
+            "rows": 22,
+            "slots": 22
+          },
+          "repeat": {
+            "rows": 30,
+            "slots": 36
+          }
+        }
+      },
+      "replacement": {
+        "pairs": 36,
+        "slots": 288,
+        "scores": {
+          "base_single": {
+            "correct_pairs": 0,
+            "correct_rows": 3,
+            "correct_choices": 89,
+            "missing": 42,
+            "unsupported": 9,
+            "available": 102,
+            "missed": 72,
+            "wrong": 18,
+            "recovered": 12,
+            "returned": 39,
+            "coverage": 0.2708333333333333,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 3,
+                "available": 46,
+                "missed": 37,
+                "wrong": 5,
+                "recovered": 4
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 6,
+                "available": 56,
+                "missed": 35,
+                "wrong": 13,
+                "recovered": 8
+              }
+            }
+          },
+          "base_reverse": {
+            "correct_pairs": 0,
+            "correct_rows": 4,
+            "correct_choices": 109,
+            "missing": 42,
+            "unsupported": 12,
+            "available": 102,
+            "missed": 67,
+            "wrong": 17,
+            "recovered": 18,
+            "returned": 47,
+            "coverage": 0.3263888888888889,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 7,
+                "available": 46,
+                "missed": 35,
+                "wrong": 6,
+                "recovered": 5
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 5,
+                "available": 56,
+                "missed": 32,
+                "wrong": 11,
+                "recovered": 13
+              }
+            }
+          },
+          "base_agreement": {
+            "correct_pairs": 0,
+            "correct_rows": 0,
+            "correct_choices": 50,
+            "missing": 42,
+            "unsupported": 0,
+            "available": 102,
+            "missed": 102,
+            "wrong": 0,
+            "recovered": 0,
+            "returned": 0,
+            "coverage": 0.0,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 0,
+                "available": 46,
+                "missed": 46,
+                "wrong": 0,
+                "recovered": 0
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 0,
+                "available": 56,
+                "missed": 56,
+                "wrong": 0,
+                "recovered": 0
+              }
+            }
+          },
+          "base_average": {
+            "correct_pairs": 0,
+            "correct_rows": 4,
+            "correct_choices": 97,
+            "missing": 42,
+            "unsupported": 4,
+            "available": 102,
+            "missed": 80,
+            "wrong": 7,
+            "recovered": 15,
+            "returned": 26,
+            "coverage": 0.18055555555555555,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 3,
+                "available": 46,
+                "missed": 40,
+                "wrong": 3,
+                "recovered": 3
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 1,
+                "available": 56,
+                "missed": 40,
+                "wrong": 4,
+                "recovered": 12
+              }
+            }
+          },
+          "legacy_single": {
+            "correct_pairs": 4,
+            "correct_rows": 21,
+            "correct_choices": 222,
+            "missing": 42,
+            "unsupported": 6,
+            "available": 102,
+            "missed": 43,
+            "wrong": 3,
+            "recovered": 56,
+            "returned": 65,
+            "coverage": 0.4513888888888889,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 3,
+                "available": 46,
+                "missed": 18,
+                "wrong": 1,
+                "recovered": 27
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 3,
+                "available": 56,
+                "missed": 25,
+                "wrong": 2,
+                "recovered": 29
+              }
+            }
+          },
+          "legacy_reverse": {
+            "correct_pairs": 5,
+            "correct_rows": 27,
+            "correct_choices": 228,
+            "missing": 42,
+            "unsupported": 14,
+            "available": 102,
+            "missed": 33,
+            "wrong": 4,
+            "recovered": 65,
+            "returned": 83,
+            "coverage": 0.5763888888888888,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 8,
+                "available": 46,
+                "missed": 16,
+                "wrong": 3,
+                "recovered": 27
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 6,
+                "available": 56,
+                "missed": 17,
+                "wrong": 1,
+                "recovered": 38
+              }
+            }
+          },
+          "legacy_agreement": {
+            "correct_pairs": 2,
+            "correct_rows": 12,
+            "correct_choices": 208,
+            "missing": 42,
+            "unsupported": 1,
+            "available": 102,
+            "missed": 60,
+            "wrong": 0,
+            "recovered": 42,
+            "returned": 43,
+            "coverage": 0.2986111111111111,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 1,
+                "available": 46,
+                "missed": 28,
+                "wrong": 0,
+                "recovered": 18
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 0,
+                "available": 56,
+                "missed": 32,
+                "wrong": 0,
+                "recovered": 24
+              }
+            }
+          },
+          "legacy_average": {
+            "correct_pairs": 7,
+            "correct_rows": 26,
+            "correct_choices": 232,
+            "missing": 42,
+            "unsupported": 5,
+            "available": 102,
+            "missed": 39,
+            "wrong": 0,
+            "recovered": 63,
+            "returned": 68,
+            "coverage": 0.4722222222222222,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 2,
+                "available": 46,
+                "missed": 20,
+                "wrong": 0,
+                "recovered": 26
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 3,
+                "available": 56,
+                "missed": 19,
+                "wrong": 0,
+                "recovered": 37
+              }
+            }
+          },
+          "tuned_single": {
+            "correct_pairs": 32,
+            "correct_rows": 66,
+            "correct_choices": 282,
+            "missing": 42,
+            "unsupported": 2,
+            "available": 102,
+            "missed": 5,
+            "wrong": 0,
+            "recovered": 97,
+            "returned": 99,
+            "coverage": 0.6875,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 2,
+                "available": 46,
+                "missed": 4,
+                "wrong": 0,
+                "recovered": 42
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 0,
+                "available": 56,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 55
+              }
+            }
+          },
+          "tuned_reverse": {
+            "correct_pairs": 32,
+            "correct_rows": 66,
+            "correct_choices": 280,
+            "missing": 42,
+            "unsupported": 4,
+            "available": 102,
+            "missed": 3,
+            "wrong": 0,
+            "recovered": 99,
+            "returned": 103,
+            "coverage": 0.7152777777777778,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 4,
+                "available": 46,
+                "missed": 2,
+                "wrong": 0,
+                "recovered": 44
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 0,
+                "available": 56,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 55
+              }
+            }
+          },
+          "tuned_agreement": {
+            "correct_pairs": 31,
+            "correct_rows": 63,
+            "correct_choices": 279,
+            "missing": 42,
+            "unsupported": 2,
+            "available": 102,
+            "missed": 6,
+            "wrong": 0,
+            "recovered": 96,
+            "returned": 98,
+            "coverage": 0.6805555555555556,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 2,
+                "available": 46,
+                "missed": 5,
+                "wrong": 0,
+                "recovered": 41
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 0,
+                "available": 56,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 55
+              }
+            }
+          },
+          "tuned_average": {
+            "correct_pairs": 32,
+            "correct_rows": 65,
+            "correct_choices": 281,
+            "missing": 42,
+            "unsupported": 2,
+            "available": 102,
+            "missed": 6,
+            "wrong": 0,
+            "recovered": 96,
+            "returned": 98,
+            "coverage": 0.6805555555555556,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 2,
+                "available": 46,
+                "missed": 5,
+                "wrong": 0,
+                "recovered": 41
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 0,
+                "available": 56,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 55
+              }
+            }
+          },
+          "repeat_single": {
+            "correct_pairs": 31,
+            "correct_rows": 67,
+            "correct_choices": 283,
+            "missing": 42,
+            "unsupported": 1,
+            "available": 102,
+            "missed": 3,
+            "wrong": 2,
+            "recovered": 97,
+            "returned": 100,
+            "coverage": 0.6944444444444444,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 1,
+                "available": 46,
+                "missed": 2,
+                "wrong": 1,
+                "recovered": 43
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 0,
+                "available": 56,
+                "missed": 1,
+                "wrong": 1,
+                "recovered": 54
+              }
+            }
+          },
+          "repeat_reverse": {
+            "correct_pairs": 31,
+            "correct_rows": 64,
+            "correct_choices": 275,
+            "missing": 42,
+            "unsupported": 3,
+            "available": 102,
+            "missed": 3,
+            "wrong": 0,
+            "recovered": 99,
+            "returned": 102,
+            "coverage": 0.7083333333333334,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 3,
+                "available": 46,
+                "missed": 2,
+                "wrong": 0,
+                "recovered": 44
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 0,
+                "available": 56,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 55
+              }
+            }
+          },
+          "repeat_agreement": {
+            "correct_pairs": 28,
+            "correct_rows": 62,
+            "correct_choices": 277,
+            "missing": 42,
+            "unsupported": 0,
+            "available": 102,
+            "missed": 6,
+            "wrong": 0,
+            "recovered": 96,
+            "returned": 96,
+            "coverage": 0.6666666666666666,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 0,
+                "available": 46,
+                "missed": 4,
+                "wrong": 0,
+                "recovered": 42
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 0,
+                "available": 56,
+                "missed": 2,
+                "wrong": 0,
+                "recovered": 54
+              }
+            }
+          },
+          "repeat_average": {
+            "correct_pairs": 33,
+            "correct_rows": 69,
+            "correct_choices": 284,
+            "missing": 42,
+            "unsupported": 0,
+            "available": 102,
+            "missed": 3,
+            "wrong": 0,
+            "recovered": 99,
+            "returned": 99,
+            "coverage": 0.6875,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 0,
+                "available": 46,
+                "missed": 2,
+                "wrong": 0,
+                "recovered": 44
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 0,
+                "available": 56,
+                "missed": 1,
+                "wrong": 0,
+                "recovered": 55
+              }
+            }
+          },
+          "rule": {
+            "correct_pairs": 0,
+            "correct_rows": 0,
+            "correct_choices": 170,
+            "missing": 42,
+            "unsupported": 2,
+            "available": 102,
+            "missed": 72,
+            "wrong": 0,
+            "recovered": 30,
+            "returned": 32,
+            "coverage": 0.2222222222222222,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 0,
+                "available": 46,
+                "missed": 38,
+                "wrong": 0,
+                "recovered": 8
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 2,
+                "available": 56,
+                "missed": 34,
+                "wrong": 0,
+                "recovered": 22
+              }
+            }
+          },
+          "abstain": {
+            "correct_pairs": 0,
+            "correct_rows": 0,
+            "correct_choices": 34,
+            "missing": 42,
+            "unsupported": 0,
+            "available": 102,
+            "missed": 102,
+            "wrong": 0,
+            "recovered": 0,
+            "returned": 0,
+            "coverage": 0.0,
+            "by_quantity": {
+              "mass": {
+                "missing": 26,
+                "unsupported": 0,
+                "available": 46,
+                "missed": 46,
+                "wrong": 0,
+                "recovered": 0
+              },
+              "radius": {
+                "missing": 16,
+                "unsupported": 0,
+                "available": 56,
+                "missed": 56,
+                "wrong": 0,
+                "recovered": 0
+              }
+            }
+          }
+        },
+        "order_disagreements": {
+          "base": {
+            "rows": 62,
+            "slots": 149
+          },
+          "legacy": {
+            "rows": 50,
+            "slots": 62
+          },
+          "tuned": {
+            "rows": 6,
+            "slots": 8
+          },
+          "repeat": {
+            "rows": 10,
+            "slots": 14
+          }
+        }
+      }
+    }
+  },
+  "seconds": 182.822301966
+}

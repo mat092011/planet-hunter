@@ -1,0 +1,12 @@
+{
+  "archive.jobs.json": "4fee3b478064a4f407a1cb96c9b51f9578fde864d0a5557e4659dfccdd5a54f3",
+  "archive.json": "34f33d2230d6e3bb82f3d2e5f8e4ef5aef3f57d02b21720d48df555aa4906add",
+  "excluded": {
+    "radius": 270,
+    "single_visit": 359
+  },
+  "model": "3dccf2d0f77302d7435ded40e24f3fddbf62b1064ab53f777c4e0bb301fda7c6",
+  "parent": 1900,
+  "prior": "56a6b49f5392c0c7e0ef5fa06749dd2f7f8cc5b398a4abdb4cec57627bae52c5",
+  "retained": 1271
+}

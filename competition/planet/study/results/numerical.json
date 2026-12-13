@@ -1,0 +1,12 @@
+{
+  "planets": 80,
+  "distinct_hosts": 72,
+  "median_absolute_fractional_difference": {
+    "mass": 0.0022195216423603918,
+    "radius": 0.0025349825691732553
+  },
+  "max_absolute_fractional_difference": {
+    "mass": 0.6791900970393534,
+    "radius": 0.6275534329911416
+  }
+}

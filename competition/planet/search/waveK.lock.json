@@ -1,0 +1,120 @@
+{
+  "wave": "waveK",
+  "field_sha256": "1ba0795fc64b4fbfa4be7a216c88ff907d1bbdfdc3ea22deaac384d592533e62",
+  "forecasts": [
+    {
+      "tic": 371012965,
+      "source": "warmI",
+      "used": [
+        10,
+        38,
+        63,
+        64,
+        65,
+        90
+      ],
+      "new": [
+        11,
+        36,
+        37
+      ],
+      "ephemeris": {
+        "period": 1.119899751684904,
+        "epoch": 3748.065429187251,
+        "duration": 0.08049999999999999
+      },
+      "earlier_depth_ppm": 381.8685917540371,
+      "ranks": {
+        "base": 344,
+        "e3s3217": 340,
+        "trees": 226,
+        "mean": 283.0
+      },
+      "evidence_review": {
+        "both_correct": true,
+        "stable": false,
+        "review_ids": [
+          "W",
+          "O",
+          "D",
+          "-"
+        ],
+        "review_radius": 2.5148039374731983
+      }
+    },
+    {
+      "tic": 229796724,
+      "source": "warmI",
+      "used": [
+        14,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "new": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        40,
+        41,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "ephemeris": {
+        "period": 0.6636265111453544,
+        "epoch": 3585.0431329033518,
+        "duration": 0.06674107142857144
+      },
+      "earlier_depth_ppm": 679.3821050303488,
+      "ranks": {
+        "base": 328,
+        "e3s3217": 279,
+        "trees": 148,
+        "mean": 213.5
+      },
+      "evidence_review": {
+        "both_correct": true,
+        "stable": false,
+        "review_ids": [
+          "X",
+          "S",
+          "Z",
+          "-"
+        ],
+        "review_radius": 3.325514240284998
+      }
+    }
+  ],
+  "check": "Fixed box at the saved period, epoch and duration. Report event and sector counts and sign, raw and alternate apertures, half-phase, alternating depths and strongest-event removal. No timing changes."
+}

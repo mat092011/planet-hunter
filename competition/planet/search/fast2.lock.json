@@ -1,0 +1,43 @@
+{
+  "source": "spoc-3200-11000.jsonl",
+  "source_sha256": "cd8a6227c815a4393eb2f62ab165ea6338352090c075eaeb3028080d99e152b2",
+  "part": "fast2",
+  "counts": {
+    "searched": 3290,
+    "radius": 3991,
+    "missing_radius": 516,
+    "insufficient": 3,
+    "requested": 7800,
+    "eligible": 1288
+  },
+  "hashes": {
+    "leads.json": "c21fc4690aadf18800c48d926ebcb00a3e58d1c1fdd0d38469933f36a45126f9",
+    "predictions.json": "95838b03415c59d0b4e793c02f456ebd099d9395ef7649afbeda5b2ecc5fdd45",
+    "checks.json": "c56257a512e85332729b9ef366173bf41c85826e74f274ed2fdada72171a7d55",
+    "source.json": "86bafed5604df7b35750351d0e0a03c7ba336d753b5304cc5815d069df661d8f"
+  },
+  "scout_output": "c8cbc7216c06bf2a75b5a80646cc88fc600c7c760b73d3ed936dbb3226398458",
+  "forecast_output": "d07654454366c728bdaef5b4dab8a80fa7ce1bac38cdaf3b1010c8adfd03d4da",
+  "first_twenty": [
+    147670350,
+    141688700,
+    445924608,
+    202427527,
+    87952264,
+    26702488,
+    288487333,
+    3643702,
+    445862427,
+    46477031,
+    198579984,
+    394020645,
+    398307887,
+    99329966,
+    219433774,
+    288433148,
+    310152931,
+    148912382,
+    417119505,
+    22813384
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "test": "After inspecting the first QLP recovery, source positions and register, test the saved trapezoid timing in all other visits from MAST. Use the same rule as the northern tests. Measure unweighted event loss in electrons per second from the 2.25 pixel aperture. Report the unavailable visits, parity, half phase and the previously used data separately. Any other reduction or changed timing is exploratory.",
+  "targets": [
+    {
+      "tic": 195726418,
+      "selected_from": 195726418,
+      "visits_sha256": "a1bdd91208d73a2b76c76e99c8885445599c2fd59dddfe9e009b8a94d3fb7bdf",
+      "fit_sha256": "3bdfdfa42968db22280bf2330686471466651044fc7b35ee5f298266ccb13544",
+      "used": [
+        55,
+        56,
+        75,
+        76,
+        82,
+        83
+      ],
+      "visits": [
+        {
+          "ra_obj": 314.310598445,
+          "dec_obj": 40.5320502538,
+          "sector": 15,
+          "camera": 1,
+          "ccd": 1
+        }
+      ],
+      "timing": {
+        "period": 10.367049473443506,
+        "epoch": 3537.7447116733515,
+        "duration": 0.06159280646393048,
+        "ingress_fraction": 0.10803311837856178
+      }
+    },
+    {
+      "tic": 459904865,
+      "selected_from": 459904865,
+      "visits_sha256": "be98393c076639b2b555380077e1ebcd6b3096390077b6f946b09080808d466a",
+      "fit_sha256": "c328bb77bfba45e204d38903f47758be8b1eadbcc8494bf6936bb70348eba2e4",
+      "used": [
+        40,
+        47,
+        52,
+        59,
+        60,
+        73,
+        74,
+        79,
+        86
+      ],
+      "visits": [
+        {
+          "ra_obj": 131.717207923,
+          "dec_obj": 87.1631851518,
+          "sector": 19,
+          "camera": 3,
+          "ccd": 2
+        },
+        {
+          "ra_obj": 131.717207923,
+          "dec_obj": 87.1631851518,
+          "sector": 20,
+          "camera": 3,
+          "ccd": 1
+        },
+        {
+          "ra_obj": 131.717207923,
+          "dec_obj": 87.1631851518,
+          "sector": 25,
+          "camera": 4,
+          "ccd": 1
+        },
+        {
+          "ra_obj": 131.717207923,
+          "dec_obj": 87.1631851518,
+          "sector": 26,
+          "camera": 4,
+          "ccd": 1
+        }
+      ],
+      "timing": {
+        "period": 1.3949664929438856,
+        "epoch": 3302.5261460479073,
+        "duration": 0.05962669226017673,
+        "ingress_fraction": 0.4999158157526421
+      }
+    },
+    {
+      "tic": 468406500,
+      "selected_from": 468406500,
+      "visits_sha256": "a1bdd91208d73a2b76c76e99c8885445599c2fd59dddfe9e009b8a94d3fb7bdf",
+      "fit_sha256": "5370e1ffc11f6b98006ed818298388b8e8128b9c0afe23d545ec672235a92e1d",
+      "used": [
+        55,
+        56,
+        75,
+        76,
+        82,
+        83
+      ],
+      "visits": [
+        {
+          "ra_obj": 315.910656797,
+          "dec_obj": 41.7692723352,
+          "sector": 15,
+          "camera": 1,
+          "ccd": 1
+        }
+      ],
+      "timing": {
+        "period": 3.180542654702735,
+        "epoch": 3541.5879001670774,
+        "duration": 0.07919993065177273,
+        "ingress_fraction": 0.3708003184278273
+      }
+    },
+    {
+      "tic": 121546063,
+      "selected_from": 121546063,
+      "visits_sha256": "5ae8bf124cbad4de94ef4185b4555495d4b30a146d120c79c286130d838c98d4",
+      "fit_sha256": "0e40e02487360afc32eecbad0c1a22bf6dd9f0899cb1fe9d1eccc193d2a87f2f",
+      "used": [
+        40,
+        41,
+        74,
+        75,
+        80,
+        81
+      ],
+      "visits": [
+        {
+          "ra_obj": 288.323799935,
+          "dec_obj": 38.1343969426,
+          "sector": 14,
+          "camera": 1,
+          "ccd": 2
+        }
+      ],
+      "timing": {
+        "period": 7.7828040038184705,
+        "epoch": 3491.949512154115,
+        "duration": 0.054750737911879996,
+        "ingress_fraction": 0.3974075003719039
+      }
+    }
+  ]
+}

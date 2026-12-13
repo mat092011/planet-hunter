@@ -1,0 +1,23 @@
+{
+  "test": "After extracting source positions and counts but before reading fluxes, check all public DR24 ZTF field and filter light curves within 1.5 arcseconds of the TIC coordinate. Use catflags zero, finite magnitude and error, no rejection of dim points. The clock comes from TESS only. Approximate BTJD TDB from heliocentric middle times, assuming HMJD UTC. Use a constant median outside both eclipses in each object series with at least 20 baseline observations. Use a 1.4 h full window for the first target and 2.1 h for the corrected eclipse. Report unweighted means of nightly losses, a null phase diagnostic, and individual records. Also check the neighboring star of TIC 258875279. All results are follow-up after the TESS search.",
+  "archive": "https://ipac-irsa-ztf.s3.amazonaws.com/ztf/enhanced/dr24/lc/hats/ztf_dr24_lc-hats/",
+  "targets": [
+    {
+      "tic": 258875279,
+      "ra": 288.48497117,
+      "dec": 71.5886861441,
+      "period": 4.673350770069072,
+      "epoch": 3359.007446922717,
+      "hours": 1.4,
+      "neighbor": 258875277
+    },
+    {
+      "tic": 275578357,
+      "ra": 293.870395072,
+      "dec": 59.4765364478,
+      "period": 26.055316620488522,
+      "epoch": 3359.637086751488,
+      "hours": 2.1
+    }
+  ]
+}

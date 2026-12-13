@@ -1,0 +1,55 @@
+{
+  "plan": "ZTF DR24, same rules as in ztf.lock.json, applied to four newly checked fields. Before reading the ZTF light curves use fixed periods and trapezoid widths from the TESS QLP fits in the saved lists. Compare nightly mean loss with opposite phase and shifted controls. Test the three closest TIC neighbors of 195726418 as a separate location diagnostic. Record missing coverage and failed downloads. This is post-selection follow-up. No constraint on a planet classification.",
+  "archive": "https://ipac-irsa-ztf.s3.amazonaws.com/ztf/enhanced/dr24/lc/hats/ztf_dr24_lc-hats/",
+  "targets": [
+    {
+      "tic": 195726418,
+      "ra": 314.310598445,
+      "dec": 40.5320502538,
+      "period": 10.367049473443506,
+      "epoch": 3537.7447116733515,
+      "hours": 1.4782273551343315,
+      "sources": [
+        {
+          "ID": 1961151255,
+          "ra": 314.309077071658,
+          "dec": 40.5334128773201
+        },
+        {
+          "ID": 1961151243,
+          "ra": 314.311224860197,
+          "dec": 40.5290525930666
+        },
+        {
+          "ID": 1961151545,
+          "ra": 314.308123815213,
+          "dec": 40.5345406263672
+        }
+      ]
+    },
+    {
+      "tic": 459904865,
+      "ra": 131.717207923,
+      "dec": 87.1631851518,
+      "period": 1.3949664929438856,
+      "epoch": 3302.5261460479073,
+      "hours": 1.4310406142442416
+    },
+    {
+      "tic": 468406500,
+      "ra": 315.910656797,
+      "dec": 41.7692723352,
+      "period": 3.180542654702735,
+      "epoch": 3541.5879001670774,
+      "hours": 1.9007983356425457
+    },
+    {
+      "tic": 427388960,
+      "ra": 344.699634021,
+      "dec": 66.709594166,
+      "period": 0.716874998199835,
+      "epoch": 3587.747943396293,
+      "hours": 0.8326937840703503
+    }
+  ]
+}

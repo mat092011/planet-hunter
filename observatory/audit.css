@@ -1,0 +1,48 @@
+#testbody #replayPanel .row,#testbody #auditBook .row{flex-wrap:wrap}
+#replayPanel .row h2{flex:1 1 270px;line-height:1.28}
+#replayPanel .seg button{padding-inline:10px}
+#repeatBars{margin:23px 0;display:grid;gap:15px}
+.resultLine{display:grid;grid-template-columns:145px 1fr 35px;align-items:center;gap:15px;font-size:14px;color:var(--soft)}
+.resultLine div{background:#1d2b3c;border-radius:4px;overflow:hidden;height:10px}
+.resultLine i{display:block;height:100%;border-radius:4px}
+.resultLine b{text-align:right;font-size:15px;color:var(--text);font-family:var(--mono)}
+#auditBook{margin-top:22px}
+#auditGuide .eyebrow{margin-bottom:13px}
+#auditGuide h2{line-height:1.25}
+#auditGuide p:not(.small){line-height:1.55;color:var(--soft);font-size:14px}
+#auditGuide .goto{display:flex;margin-top:12px}
+#replayPanel details,#auditBook details{margin-top:16px}
+#replayPanel summary,#auditBook summary{font-size:13px;font-weight:550;color:var(--soft)}
+.queryRow{display:grid;grid-template-columns:1.15fr 1fr 1.15fr 1fr;gap:12px;margin:20px auto}
+.queryRow>*{min-width:0}
+#auditBook .page{margin:0;padding:0;color:var(--muted)}
+#auditBook .page span{font-size:13px}
+#auditBook td:last-child{white-space:normal;min-width:180px;text-align:left;line-height:1.45}
+#auditBook th:last-child{text-align:left}
+#auditTable a{color:var(--mint)}
+#auditTable small{display:block;font:12px var(--sans);color:var(--muted);margin-top:4px}
+#repeatBars .resultLine:first-child span{color:var(--mint);font-weight:550}
+#testbody .csv:disabled{opacity:.42;cursor:default}
+@media(max-width:940px){
+ .tabrow .seg{flex-wrap:wrap}
+ .queryRow{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+ .tabrow .seg:has([data-test="audit"]){display:grid;grid-template-columns:1fr 1.24fr 0.9fr}
+ .tabrow .seg:has([data-test="audit"]) button{padding-inline:3px}
+ .resultLine{grid-template-columns:117px 1fr 28px;gap:8px;font-size:12px}
+ #replayPanel .seg button{padding-inline:6px}
+ .queryRow{gap:9px}
+ .queryRow select,.queryRow input{font-size:13px}
+ #auditBook .page{flex-wrap:wrap;gap:8px}
+}
+@media(max-width:358px){
+ .tabrow .seg:has([data-test="audit"]) button{font-size:11.5px}
+ .resultLine{grid-template-columns:111px 1fr 24px;font-size:11.5px}
+}
+@media(max-width:470px){
+ .queryRow{grid-template-columns:minmax(0,1fr)}
+ #replayPanel .row .seg{width:100%}
+ #auditBook .page>div{gap:6px}
+ #auditBook .page button{font-size:12px;padding:6px 9px}
+}

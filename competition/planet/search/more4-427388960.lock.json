@@ -1,0 +1,48 @@
+{
+  "test": "After inspecting the first QLP recovery, source positions and register, test the saved trapezoid timing in all other visits from MAST. Use the same rule as the northern tests. Measure unweighted event loss in electrons per second from the 2.25 pixel aperture. Report the unavailable visits, parity, half phase and the previously used data separately. Any other reduction or changed timing is exploratory.",
+  "targets": [
+    {
+      "tic": 427388960,
+      "selected_from": 427388960,
+      "visits_sha256": "25a5cf3888b33741bf5fa00ded48a0875f5ce68d4cd433f6af4cd1d8dbb0d2ad",
+      "fit_sha256": "55192c41659d6ccb88060574ca362e923b19d01b1e72611b3c91d31195bb16a3",
+      "used": [
+        57,
+        58,
+        77,
+        78,
+        84,
+        85
+      ],
+      "visits": [
+        {
+          "ra_obj": 344.699634021,
+          "dec_obj": 66.709594166,
+          "sector": 17,
+          "camera": 3,
+          "ccd": 2
+        },
+        {
+          "ra_obj": 344.699634021,
+          "dec_obj": 66.709594166,
+          "sector": 18,
+          "camera": 3,
+          "ccd": 1
+        },
+        {
+          "ra_obj": 344.699634021,
+          "dec_obj": 66.709594166,
+          "sector": 24,
+          "camera": 4,
+          "ccd": 2
+        }
+      ],
+      "timing": {
+        "period": 0.716874998199835,
+        "epoch": 3587.747943396293,
+        "duration": 0.0346955743362646,
+        "ingress_fraction": 0.04449979754861805
+      }
+    }
+  ]
+}

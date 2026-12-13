@@ -1,0 +1,24 @@
+Checking-audit
+base test-1907 120 rows, 19.3 s elapsed
+base test-2273 120 rows, 22.2 s elapsed
+base test-3121 120 rows, 25.1 s elapsed
+base field 32 rows, 25.8 s elapsed
+tuned test-1907 120 rows, 30.0 s elapsed
+tuned test-2273 120 rows, 33.2 s elapsed
+tuned test-3121 120 rows, 36.4 s elapsed
+tuned field 32 rows, 37.2 s elapsed
+real	0m55.470s
+Success-audit
+Checking-package
+base test-1907 120 rows, 9.2 s elapsed
+base test-2273 120 rows, 12.1 s elapsed
+base test-3121 120 rows, 15.0 s elapsed
+base field 32 rows, 15.7 s elapsed
+tuned test-1907 120 rows, 19.8 s elapsed
+tuned test-2273 120 rows, 23.0 s elapsed
+tuned test-3121 120 rows, 26.2 s elapsed
+tuned field 32 rows, 27.0 s elapsed
+real	0m39.307s
+Success-package
+Unconstrained
+Exit 0 after 121.4 s

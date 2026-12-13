@@ -1,0 +1,81 @@
+{
+  "classes": {
+    "absent": 5263,
+    "fixed": 133,
+    "independent": 99,
+    "refit": 250,
+    "unavailable": 1
+  },
+  "files": {
+    "internal.json": "7092b4fa01ea3fb02939fddbd0858fe3fea4ee5f4450fecd7f8871667c40b2d0",
+    "pool.json": "ff1b5e7558193b84e4d0b17b15e5b0ff9239ac5891c9f8ae82558afbf12cc607",
+    "train.json": "07312bc680877b08b247303451b9e8bd925134891646d9c24a100262fb8a2d12"
+  },
+  "fit": {
+    "R": 171,
+    "U": 513
+  },
+  "internal": {
+    "absent": 1665,
+    "fixed": 33,
+    "independent": 28,
+    "refit": 57
+  },
+  "measured": 5746,
+  "missing": [
+    15516552,
+    59652085,
+    165553895,
+    173201988,
+    177112761,
+    188765917,
+    207467063,
+    229642444,
+    256666526,
+    260268974,
+    271310294,
+    273988406,
+    353506047,
+    353938278,
+    355843544,
+    382572391,
+    387997058,
+    703284348,
+    765230988,
+    768291865,
+    800280719,
+    939708759,
+    954686803,
+    1271095605,
+    1400515673,
+    1551356543,
+    1551674365,
+    1717370646,
+    1718265932,
+    1884123975,
+    2026205550
+  ],
+  "removed_near_internal": [],
+  "training_cohorts": {
+    "trainCoolA": {
+      "early.jsonl": "ae476e1489b630290a15a3063cb8031ca46cb0a33d89144b568d315d1710de27",
+      "leads.json": "c4a22faee24fdbc6d386627f466697f268718c9d69e4a5ee99c5b7118f044d4b",
+      "ranked.json": "1edce10e255a80e060b35849ab727b01e7cd9779ba65c77ac2c8c3a43ec79712"
+    },
+    "trainCoolB": {
+      "early.jsonl": "7e24d6bb2ba495ecf9a06d64117bc5c2f3d019267374294c737555c259f42340",
+      "leads.json": "7ba6d29394d487d9fe355f546fad9847e1bf7c5f6688b71f1689df8ffa1b6e1e",
+      "ranked.json": "f3159f3537c3a09190824dfd70bc4858547e1f555f65f5a4078f6db20b5736bb"
+    },
+    "trainWarmA": {
+      "early.jsonl": "d6be05312343748fde21d445ac980372ff5a9ee82399650a30b786609c795514",
+      "leads.json": "71910d8f7ea6c1c8acdd612f05ad363b45f55381df3106521d0ec87d5cc25a32",
+      "ranked.json": "1d95b446ac34ddce0a129830f79dbfa66dfebaa81336bb470db8ee1fb1ef6a5a"
+    },
+    "trainWarmB": {
+      "early.jsonl": "f8302c4f5babba0017d7d68c737024b8d6b4b1cd1ca5cceebae1fdee5e244f91",
+      "leads.json": "f0800a7333a80b482ab6b52cbd8da2fe969563ac03cf9951c85555616f81c765",
+      "ranked.json": "c17a9819fd2f9de976993b84dd71d96ff9536a75567e323a9ae4423c90bc2f7a"
+    }
+  }
+}

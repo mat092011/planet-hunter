@@ -1,0 +1,33 @@
+{
+  "part": "fast3",
+  "report": "acd1eb64a6b977c82c5cbe04a2a2ccdeb29acccc5dfa90fe111f398a51883ec9",
+  "forecasts": [
+    {
+      "tic": 232539420,
+      "prior": [
+        14,
+        15,
+        21,
+        23,
+        48,
+        49,
+        16,
+        22,
+        41
+      ],
+      "extra": [
+        74
+      ],
+      "timing": {
+        "period": 0.6341722719715138,
+        "duration": 0.08122922972608039,
+        "ingress_fraction": 0.03803486001387166,
+        "depth_ppm": 1453.7059935149457,
+        "epoch": 2059.3999213331267
+      },
+      "fit_sha256": "8a34d2d8de4998d8f052167bb75b0d65c43286aa2f8fe94e31901265ab448851",
+      "product": "SPOC2"
+    }
+  ],
+  "method": "All fitted fixed repeats with available extra visits. Apply the saved template and a linear baseline on extra visits. Report all, including weak and failed cases. No timing adjustments."
+}

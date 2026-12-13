@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <title>From signal to evidence · Planet Hunter</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="study.css">
+</head>
+<body>
+  <a class="skip" href="#study">Skip navigation</a>
+  <header><div class="shell">
+    <a class="brand" href="index.html"><img src="mark.svg" alt="" width="42" height="42">Planet Hunter</a>
+    <nav aria-label="Primary">
+      <a href="index.html#observe">Observatory</a><a href="index.html#rank">Rankings</a>
+      <a href="index.html#tests">Model tests</a><a href="index.html#methods">Methods</a>
+      <a href="study.html" aria-current="page">Writeup</a>
+    </nav>
+    <div class="meta">HALO <span>/</span> GPT-OSS-20B</div>
+  </div></header>
+  <main class="shell" id="study" tabindex="-1">
+    <div class="storyhead">
+      <div class="eyebrow">White Circle Halo Competition <span>/</span> ft‑gpt‑oss</div>
+      <h1>From signal to evidence</h1>
+      <p class="lead">What should a model do when the next observation changes the answer? Planet Hunter follows a dimming star from the first measurement to a decision about which claims the evidence supports.</p>
+      <div class="credits"><span>Team lead: @mat092011</span><span>13 December 2026</span><span>Solo entry</span></div>
+    </div>
+    <div class="paper">
+      <article>
+        <section id="problem">
+          <h2>A recurring dip can still mislead</h2>
+          <p>Every four days, the light near a red dwarf called TIC 294671640 fades by about 0.3%. A model looking at the initial record can select a depth and a stellar radius. A calculator can then give a precise answer. But what if another star supplied the missing light?</p>
+          <p>That is the problem behind this entry. I trained GPT-OSS-20B to choose which measurements still count after a correction. I then tested the same idea on a working pipeline for telescope observations, training separate models to prioritize signals worth checking.</p>
+          <a class="goto" href="index.html#observe/294671640">Inspect the candidate and the competing fits <span>→</span></a>
+        </section>
+
+        <section id="evidence">
+          <div class="eyebrow">01 <span>/</span> Primary Halo result</div>
+          <h2>Which measurements still count?</h2>
+          <p>Each test pair contains two versions of an observing record. The reader chooses the host, orbital period, transit depth and velocity amplitude, with an option to withhold each choice. A fixed physics calculation uses those selections. The reader solves a pair only if all eight choices are right.</p>
+          <figure class="panel pad">
+            <figcaption>Complete pairs solved <span>360 synthetic pairs</span></figcaption>
+            <div class="rail"><span>Base GPT-OSS</span><div><i style="width:0.55556%"></i></div><b>2</b></div>
+            <div class="rail"><span>Earlier adapter D</span><div><i style="width:32.5%"></i></div><b>117</b></div>
+            <div class="rail winner"><span>Varied</span><div><i style="width:85%"></i></div><b>306</b></div>
+            <div class="rail"><span>Training repeat</span><div><i style="width:80.27778%"></i></div><b>289</b></div>
+            <p class="small">Same decoder, reading order and test pairs. The repeat starts again from the base checkpoint with a different seed.</p>
+          </figure>
+          <p>I varied where the ruling appeared during supervised fine-tuning. I selected the adapter on development examples before generating the test survey. In the 180 pairs where the qualifying decision appeared in another note, the base solved zero, D solved 12 and Varied solved 153. Across 682 quantities that lacked support, the base supplied 192 estimates and Varied supplied 29.</p>
+          <p><strong>The gain depends on the task.</strong> On 20 separately written cases, D and Varied each solved seven. Varied made five unsupported estimates in ten opportunities, compared with one for D. It solved 56 of 60 later order tests and 12 of 64 harder placement tests. The placement experiment found no clear benefit from moving the ruling alone. On 299 ARC-Challenge validation questions, accuracy moved from 250 to 262 correct, with ten individual losses.</p>
+          <a class="goto" href="original/index.html">Explore the original experiments and failure cases <span>→</span></a>
+        </section>
+
+        <section id="pipeline">
+          <div class="eyebrow">02 <span>/</span> Telescope follow-up</div>
+          <h2>Which signal will repeat?</h2>
+          <p>I used a box least squares search to locate periodic dips. Each signal becomes an anonymous profile of timing, shape, noise and consistency. Three LoRA adapters start separately from the same base. Each learns a different one-letter decision. The model score orders the review queue. The star’s identity stays out of the prompt.</p>
+          <ul class="roles">
+            <li><b>Scout</b><span>Trained on 869 profiles from catalogued systems. On 255 held-out profiles with matching periods, AUROC rose from 0.593 to 0.824. ExtraTrees achieved 0.887.</span></li>
+            <li><b>Forecast</b><span>Trained on 684 profiles with measured follow-up. It predicts whether a signal will reappear in separate visits, including eclipses and stellar variability.</span></li>
+            <li><b>Filter</b><span>Trained on 4,861 profiles from injections and controls in real data. AUROC was 0.985 on simulated test profiles and 0.796 on 1,051 real archive profiles. The real-data base scored 0.603 and trees scored 0.807.</span></li>
+          </ul>
+          <p>For each of ten field batches I saved rankings before measuring outcomes in a separate set of historical visits. Across 25,345 distinct TESS identifiers, 1,066 signals repeated. Each method received 100 reviews per batch.</p>
+          <figure class="panel pad">
+            <figcaption>Repeat signals found <span>1,000 review slots per method</span></figcaption>
+            <div class="scroll"><table>
+              <thead><tr><th>Method</th><th>Either recovery</th><th>Fixed timing only</th></tr></thead>
+              <tbody>
+                <tr><td>Base GPT-OSS</td><td>46</td><td>22</td></tr>
+                <tr><td>Signal strength</td><td>249</td><td>128</td></tr>
+                <tr><td>ExtraTrees</td><td>356</td><td>239</td></tr>
+                <tr class="winner"><td>Forecast</td><td>364</td><td>222</td></tr>
+              </tbody>
+            </table></div>
+            <p class="small">The wider definition also accepts an independent period recovery in the reserved observations. Only the original timing counts in the last column.</p>
+          </figure>
+          <p>Forecast clearly improved on its base. The first 2,928-star test gave 44 recoveries for Forecast and 39 for trees in 100 reviews. A paired 95% resampling interval for the difference ran from three fewer to 13 more. That leaves any advantage over trees uncertain. The stricter timing rule favors trees in the combined counts.</p>
+          <a class="goto" href="index.html#tests/forecast">Change the review budget and timing rule <span>→</span></a>
+          <h3>Can a second model improve the shortlist?</h3>
+          <p>In a later search of 72,000 additional cool-star targets, I kept 44,914 signals for ranking. I saved the scores and expected times before opening the reserved observations in each batch. A total of 39,527 signals had adequate coverage. Of those, 1,315 repeated at the saved times. I kept missing observations in the review budget.</p>
+          <p>With 100 reviews in each of eight batches, Forecast found 486 fixed repeats. Base GPT-OSS found 34, signal strength 448 and the Forecast tree model 479. The seven-repeat lead over trees is uncertain. Resampling paired batches gave a 95% range from 14 fewer to 25 more.</p>
+          <p>I expected adding a transit-shape model to help. Multiplying the Forecast and Filter ranks found only 401 repeats, compared with 509 for the corresponding combination of trees. These tests measure recurring signals. They cannot establish which ranking finds the most planets.</p>
+          <a class="goto" href="index.html#tests/audit">Check the rankings and search 2,164 repeats across 22 batches <span>→</span></a>
+          <p>The original reader also processed structured records drawn from 257 TESS signals. The records contain explicit decisions generated by the screening rules. It followed both versions in 252 cases, compared with 16 for the base and 257 for the rules themselves. The reader gave one unsupported radius in 239 opportunities. This measures rule following. Free-form scientific judgment remains untested.</p>
+          <p>In a separate blinded comparison of 80 historical Kepler systems, nine of the reader’s first ten selections were confirmed hosts. Explicit rules also found nine and recovered more across the full list. The detector found the catalog period within 1% on 35 of 40 confirmed hosts.</p>
+        </section>
+
+        <section id="sky">
+          <div class="eyebrow">03 <span>/</span> An open hypothesis</div>
+          <h2>What could orbit TIC 294671640?</h2>
+          <p>This signal ranked 68th of 6,132 profiles by the combined Scout and Forecast score in a separate cool-star search. Its project nickname is <strong>nastya_sunnygirl</strong>. The evidence reader withdrew the initial radius when the follow-up note flagged the uncertain shape.</p>
+          <p>The first check on 20 newly usable visits was mixed. A broad aperture showed positive mean loss in 15 of them. A later extraction using image weights estimated outside the dips found positive mean loss in all 43 visits. Across 282,243 images, 252 of 270 individual event windows dimmed. A separate detector-response analysis favors the target over a known star 5.47 arcseconds away.</p>
+          <p>The refined period is 3.993057 days. If a dark body crosses the catalog star on a circular orbit, its radius would be about 2.7 Earth radii. Its mass is unknown. A hypothetical unresolved pair supplying 7.1% of the light can produce a very similar eclipse. The data cannot distinguish those two profiles reliably.</p>
+          <p>As a timing check, I left out each of four TESS seasons and predicted its dips from the other three. All four season averages came within five minutes of prediction. A stellar eclipse could also keep time this well.</p>
+          <p>I looked for a second star in <a href="index.html#observe/294671640/gaia">53 usable Gaia scans</a>. The strongest response was below that of 19 out of 64 comparison stars. The search flagged all six known close pairs in my control set, and located four within 0.060 arcseconds. The example pair should be easier to spot at some separations. A closer alignment or a fainter source remains possible. The <a href="https://github.com/mat092011/halo/blob/planet-hunter/competition/planet/search/GAIA.md">image and motion checks</a> cannot settle the origin of the dip.</p>
+          <p>I also checked <a href="https://github.com/mat092011/halo/blob/planet-hunter/competition/planet/search/SMALL.md">11 other small-radius proposals</a>. Only four of 18 additional pointings gave usable detector images. None showed a strong repeat. Two stars still look interesting in the earlier data.</p>
+          <p>For TIC 294671640 I found no matching timing in the records checked, including a snapshot of 2.55 million delivered TESS signals. Catalogs are incomplete. This is a follow-up candidate with no claim of discovery or priority. A useful next test would measure the target and neighbor separately through a full event in two colors.</p>
+          <div class="testlinks">
+            <a href="index.html#observe/275578357"><span>Wrong period</span>Why only every third dip counted →</a>
+            <a href="index.html#observe/400338615"><span>Wrong source</span>How 68 ground-based nights revealed a neighbor →</a>
+            <a href="index.html#observe/372911691"><span>Prior report</span>A first-ranked signal already on record →</a>
+          </div>
+        </section>
+
+        <section id="run">
+          <div class="eyebrow">04 <span>/</span> Reproduction</div>
+          <h2>How to reproduce</h2>
+          <p>Use the <a href="https://github.com/mat092011/halo/tree/planet-hunter">planet-hunter branch</a>. From the repository root in <code>public.ecr.aws/whitecircle/halo:hopper-1.3.1</code> on one H200, run the primary evaluator. The <a href="https://github.com/mat092011/halo/blob/planet-hunter/competition/planet/study/RUN.md">run guide</a> includes the clean base comparison, training commands and revision checks.</p>
+          <pre><code>python -m competition.planet.study.reproduce</code></pre>
+          <p>For the additional analysis, download the <a href="https://huggingface.co/mat092011/planet-hunter-search">search adapters</a> into <code>models</code> and the <a href="https://huggingface.co/datasets/mat092011/planet-hunter-search">measurements and predictions</a> into <code>discovery</code>. Use the separate <a href="https://github.com/mat092011/halo/tree/planet-hunter/competition/planet/search">analysis environment</a> for CPU replay. It checks hashes, rebuilds training messages, recalculates scores and refits the tree controls. Fresh GPU training and detection from original survey files are separate.</p>
+          <pre><code>python -m competition.planet.search.replay --root discovery --models models</code></pre>
+          <p>To check the lead independently, start from <a href="https://huggingface.co/datasets/mat092011/planet-hunter-search/tree/main/evidence">the measured images and physical models</a>. A second extraction can download the original pixels from MAST. The source code includes the <a href="https://github.com/mat092011/halo/blob/planet-hunter/competition/planet/search/CANDIDATE.md">observing record</a> and the exact snapshots for replay.</p>
+          <pre><code>python -m competition.planet.search.reextract --root discovery --work fresh-frames</code></pre>
+        </section>
+
+        <section id="platforms">
+          <h2>Platforms used</h2>
+          <p><strong>Modal.</strong> CPU workers collected public photometry, searched periods and measured reserved windows. Training and model evaluation used one NVIDIA H200 per job. The six initial candidate fits and one repeat took 1,994 trainer seconds. Four placement fits added 2,067.8 seconds. Five signal-ranking fits added 689.4 seconds. A separate 53.66-second rebuild reproduced Forecast’s weights and all 2,928 ranking scores. Those times exclude setup, inference, data collection and unsuccessful runs.</p>
+          <p><strong>Hugging Face.</strong> Two model repositories hold the <a href="https://huggingface.co/mat092011/planet-hunter-evidence">evidence adapters</a> and search adapters. Two datasets hold the <a href="https://huggingface.co/datasets/mat092011/planet-hunter-evidence">evidence tasks</a> and the search material. This static Space displays recorded results and requires no inference service.</p>
+          <p><strong>Codex.</strong> GPT-6 assisted with code, experiment design, synthetic records, research, verification and presentation. The submission is a solo participant’s entry.</p>
+        </section>
+
+        <section id="sources">
+          <h2>Third-party materials</h2>
+          <p><a href="https://huggingface.co/openai/gpt-oss-20b/tree/6cee5e81ee83917806bbde320786a8fb61efebee">OpenAI GPT-OSS-20B</a> at revision <code>6cee5e81</code>, <a href="https://github.com/whitecircle/halo/tree/f46dfdbb0bd1217101ed308fd449485d0602d01e">Halo 1.3.1</a> and the matching template. The general-purpose control uses <a href="https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453">ARC-Challenge validation</a>, revision <code>210d026f</code>, CC BY-SA 4.0.</p>
+          <p>The primary calculator uses the <a href="https://exoplanetarchive.ipac.caltech.edu/docs/poet_calculations.html">NASA Exoplanet Archive equations</a>, <a href="https://doi.org/10.3847/0004-6256/152/2/41">IAU nominal constants</a> and <a href="https://physics.nist.gov/cuu/Uncertainty/combination.html">NIST uncertainty propagation</a>. The <a href="https://github.com/mat092011/halo/blob/planet-hunter/competition/planet/study/ARCHIVE.md">reference log</a> lists the underlying papers and catalog records.</p>
+          <p>Photometry comes from NASA’s <a href="https://archive.stsci.edu/">Kepler and TESS archives at MAST</a>, including SPOC products, the <a href="https://archive.stsci.edu/hlsp/qlp">MIT Quick-Look Pipeline</a> and TIC v8. The comparisons use the <a href="https://exoplanetarchive.ipac.caltech.edu/">NASA Exoplanet Archive</a>, <a href="https://exofop.ipac.caltech.edu/tess/">ExoFOP</a>, <a href="https://tev.mit.edu/help">MIT delivered signals</a> and the <a href="https://doi.org/10.5281/zenodo.24033273">Eumemic release</a>. Field checks include <a href="https://gea.esac.esa.int/archive/">Gaia DR3 and DR4</a>, <a href="https://archive.eso.org/">ESO’s VISTA Magellanic Clouds survey</a>, NEOWISE, ASAS-SN and <a href="https://irsa.ipac.caltech.edu/Missions/ztf.html">ZTF DR24</a>. The <a href="https://github.com/mat092011/halo/tree/planet-hunter/competition/planet/search">search record</a> includes survey snapshots, source checks and limitations.</p>
+          <p>The companion search uses <a href="https://www.cosmos.esa.int/gaia">ESA’s Gaia mission</a> data. The <a href="https://www.cosmos.esa.int/web/gaia/dpac/consortium">Data Processing and Analysis Consortium</a> processed them with support from national institutions, particularly those participating in the Gaia Multilateral Agreement. See Gaia Collaboration et al. (<a href="https://doi.org/10.1051/0004-6361/201629272">2016</a>, <a href="https://arxiv.org/abs/2612.06191">2026</a>), <a href="https://arxiv.org/abs/2612.03167">Hernandez et al. (2026)</a> on astrometry and <a href="https://arxiv.org/abs/2612.02792">Fabricius (2026)</a> on catalog validation. The maps show our fits and simulations. The <a href="https://www.cosmos.esa.int/web/gaia-users/license">Gaia data license</a> is CC BY-NC 3.0 IGO.</p>
+          <p>See the December 2026 <a href="https://github.com/mat092011/halo/blob/planet-hunter/competition/planet/search/KEPLER.md">Kepler DR25 sample</a>, <a href="https://github.com/mat092011/halo/blob/planet-hunter/competition/planet/search/CATALOGS.md">catalog inventory</a> and <a href="https://github.com/mat092011/halo/blob/planet-hunter/competition/planet/search/LITERATURE.md">published signal tables</a> for release details and coverage. The analysis uses Astropy 8.0.3, batman 2.5.3 and scikit-learn 1.10.0. The sky planner uses <a href="https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/">Natural Earth land polygons</a>, 1:110m v4.0.0.</p>
+        </section>
+      </article>
+      <aside class="contents">
+        <h2>In this study</h2>
+        <a href="#evidence">Evidence reader</a><a href="#pipeline">Repeat predictions</a>
+        <a href="#sky">Candidate hypothesis</a><a href="#run">Reproduce the results</a>
+        <a href="#platforms">Platforms used</a><a href="#sources">Data and credits</a>
+        <a class="goto" href="index.html">Open the observatory <span>→</span></a>
+      </aside>
+    </div>
+  </main>
+  <footer class="shell"><span>Planet Hunter <b>·</b> @mat092011</span><a href="#study">Back to top ↑</a></footer>
+</body>
+</html>

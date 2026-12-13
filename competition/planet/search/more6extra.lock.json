@@ -1,0 +1,6 @@
+{
+  "part": "more6",
+  "report": "9d84856588f01dbf046e0a9a7925618c42f4dd85e9a2418354ceb8681525ccce",
+  "forecasts": [],
+  "method": "All fitted fixed repeats with available extra visits. Apply the saved template and a linear baseline on extra visits. Report all, including weak and failed cases. No timing adjustments."
+}

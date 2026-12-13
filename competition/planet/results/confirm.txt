@@ -1,0 +1,14 @@
+432ef6ca7ada12fad70ab7401135eb83749209d7d8faf5cf61987abee15cc00b  /mnt/halo/runs/orbitD/adapter/adapter_model.safetensors
+Validated exact manifest keys and field types ft-gpt-oss
+Evaluation files byte-identical and training answers identical across variants
+All checks passed!
+26 passed in 0.85s
+base test-1907 120 rows, 13.4 s elapsed
+base test-2273 120 rows, 16.4 s elapsed
+base test-3121 120 rows, 19.3 s elapsed
+base field 32 rows, 20.1 s elapsed
+tuned test-1907 120 rows, 24.5 s elapsed
+tuned test-2273 120 rows, 27.7 s elapsed
+tuned test-3121 120 rows, 31.0 s elapsed
+tuned field 32 rows, 31.7 s elapsed
+Exit 0 after 53.1 s

@@ -1,0 +1,1014 @@
+{
+  "split": "test",
+  "seeds": [
+    1907,
+    2273,
+    3121
+  ],
+  "batch_size": 8,
+  "hardware": "NVIDIA H200",
+  "test-1907": {
+    "pairs": 60,
+    "scores": {
+      "base": {
+        "pair": 0.05,
+        "exact": 0.15,
+        "choice": 0.48541666666666666,
+        "flags": 0.35,
+        "unsupported": 34,
+        "unknown": 109,
+        "recovered": 45,
+        "informative": 131
+      },
+      "tuned": {
+        "pair": 0.8333333333333334,
+        "exact": 0.9,
+        "choice": 0.9708333333333333,
+        "flags": 0.9083333333333333,
+        "unsupported": 4,
+        "unknown": 109,
+        "recovered": 122,
+        "informative": 131
+      },
+      "rule": {
+        "pair": 0.05,
+        "exact": 0.15,
+        "choice": 0.5958333333333333,
+        "flags": 0.2916666666666667,
+        "unsupported": 34,
+        "unknown": 109,
+        "recovered": 47,
+        "informative": 131
+      }
+    },
+    "by_scenario": {
+      "withdrawal": {
+        "base": {
+          "pair": 0.08333333333333333,
+          "exact": 0.125,
+          "choice": 0.375,
+          "flags": 0.3333333333333333,
+          "unsupported": 7,
+          "unknown": 23,
+          "recovered": 7,
+          "informative": 25
+        },
+        "tuned": {
+          "pair": 0.9166666666666666,
+          "exact": 0.9583333333333334,
+          "choice": 0.9895833333333334,
+          "flags": 0.9583333333333334,
+          "unsupported": 0,
+          "unknown": 23,
+          "recovered": 24,
+          "informative": 25
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.125,
+          "choice": 0.5833333333333334,
+          "flags": 0.20833333333333334,
+          "unsupported": 12,
+          "unknown": 23,
+          "recovered": 14,
+          "informative": 25
+        }
+      },
+      "conflict": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.08333333333333333,
+          "choice": 0.5208333333333334,
+          "flags": 0.2916666666666667,
+          "unsupported": 11,
+          "unknown": 22,
+          "recovered": 8,
+          "informative": 26
+        },
+        "tuned": {
+          "pair": 0.6666666666666666,
+          "exact": 0.8333333333333334,
+          "choice": 0.9479166666666666,
+          "flags": 0.875,
+          "unsupported": 2,
+          "unknown": 22,
+          "recovered": 25,
+          "informative": 26
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.25,
+          "choice": 0.7291666666666666,
+          "flags": 0.4583333333333333,
+          "unsupported": 2,
+          "unknown": 22,
+          "recovered": 10,
+          "informative": 26
+        }
+      },
+      "scope": {
+        "base": {
+          "pair": 0.08333333333333333,
+          "exact": 0.20833333333333334,
+          "choice": 0.53125,
+          "flags": 0.4166666666666667,
+          "unsupported": 3,
+          "unknown": 22,
+          "recovered": 11,
+          "informative": 26
+        },
+        "tuned": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 22,
+          "recovered": 26,
+          "informative": 26
+        },
+        "rule": {
+          "pair": 0.25,
+          "exact": 0.25,
+          "choice": 0.625,
+          "flags": 0.4166666666666667,
+          "unsupported": 2,
+          "unknown": 22,
+          "recovered": 9,
+          "informative": 26
+        }
+      },
+      "revision": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.16666666666666666,
+          "choice": 0.4166666666666667,
+          "flags": 0.20833333333333334,
+          "unsupported": 3,
+          "unknown": 8,
+          "recovered": 12,
+          "informative": 40
+        },
+        "tuned": {
+          "pair": 0.5833333333333334,
+          "exact": 0.7083333333333334,
+          "choice": 0.9166666666666666,
+          "flags": 0.7083333333333334,
+          "unsupported": 2,
+          "unknown": 8,
+          "recovered": 33,
+          "informative": 40
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.0,
+          "choice": 0.5,
+          "flags": 0.08333333333333333,
+          "unsupported": 2,
+          "unknown": 8,
+          "recovered": 6,
+          "informative": 40
+        }
+      },
+      "limit": {
+        "base": {
+          "pair": 0.08333333333333333,
+          "exact": 0.16666666666666666,
+          "choice": 0.5833333333333334,
+          "flags": 0.5,
+          "unsupported": 10,
+          "unknown": 34,
+          "recovered": 7,
+          "informative": 14
+        },
+        "tuned": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 34,
+          "recovered": 14,
+          "informative": 14
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.125,
+          "choice": 0.5416666666666666,
+          "flags": 0.2916666666666667,
+          "unsupported": 16,
+          "unknown": 34,
+          "recovered": 8,
+          "informative": 14
+        }
+      }
+    },
+    "paired": {
+      "gain": 0.7833333333333333,
+      "wins": 47,
+      "losses": 0,
+      "ties": 13,
+      "bootstrap_95": [
+        0.6833333333333333,
+        0.8833333333333333
+      ]
+    }
+  },
+  "test-2273": {
+    "pairs": 60,
+    "scores": {
+      "base": {
+        "pair": 0.05,
+        "exact": 0.125,
+        "choice": 0.5270833333333333,
+        "flags": 0.35833333333333334,
+        "unsupported": 30,
+        "unknown": 95,
+        "recovered": 56,
+        "informative": 145
+      },
+      "tuned": {
+        "pair": 0.9,
+        "exact": 0.95,
+        "choice": 0.9854166666666667,
+        "flags": 0.9666666666666667,
+        "unsupported": 1,
+        "unknown": 95,
+        "recovered": 141,
+        "informative": 145
+      },
+      "rule": {
+        "pair": 0.06666666666666667,
+        "exact": 0.11666666666666667,
+        "choice": 0.5541666666666667,
+        "flags": 0.24166666666666667,
+        "unsupported": 26,
+        "unknown": 95,
+        "recovered": 43,
+        "informative": 145
+      }
+    },
+    "by_scenario": {
+      "withdrawal": {
+        "base": {
+          "pair": 0.08333333333333333,
+          "exact": 0.16666666666666666,
+          "choice": 0.6041666666666666,
+          "flags": 0.4166666666666667,
+          "unsupported": 9,
+          "unknown": 24,
+          "recovered": 13,
+          "informative": 24
+        },
+        "tuned": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 24,
+          "recovered": 24,
+          "informative": 24
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.08333333333333333,
+          "choice": 0.5,
+          "flags": 0.16666666666666666,
+          "unsupported": 10,
+          "unknown": 24,
+          "recovered": 6,
+          "informative": 24
+        }
+      },
+      "conflict": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.08333333333333333,
+          "choice": 0.5,
+          "flags": 0.2916666666666667,
+          "unsupported": 12,
+          "unknown": 23,
+          "recovered": 11,
+          "informative": 25
+        },
+        "tuned": {
+          "pair": 0.8333333333333334,
+          "exact": 0.9166666666666666,
+          "choice": 0.9791666666666666,
+          "flags": 0.9583333333333334,
+          "unsupported": 1,
+          "unknown": 23,
+          "recovered": 25,
+          "informative": 25
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.0,
+          "choice": 0.4583333333333333,
+          "flags": 0.20833333333333334,
+          "unsupported": 4,
+          "unknown": 23,
+          "recovered": 2,
+          "informative": 25
+        }
+      },
+      "scope": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.041666666666666664,
+          "choice": 0.4166666666666667,
+          "flags": 0.25,
+          "unsupported": 8,
+          "unknown": 25,
+          "recovered": 8,
+          "informative": 23
+        },
+        "tuned": {
+          "pair": 0.9166666666666666,
+          "exact": 0.9583333333333334,
+          "choice": 0.9895833333333334,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 25,
+          "recovered": 23,
+          "informative": 23
+        },
+        "rule": {
+          "pair": 0.3333333333333333,
+          "exact": 0.3333333333333333,
+          "choice": 0.7708333333333334,
+          "flags": 0.5,
+          "unsupported": 5,
+          "unknown": 25,
+          "recovered": 12,
+          "informative": 23
+        }
+      },
+      "revision": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.125,
+          "choice": 0.4895833333333333,
+          "flags": 0.4583333333333333,
+          "unsupported": 0,
+          "unknown": 6,
+          "recovered": 12,
+          "informative": 42
+        },
+        "tuned": {
+          "pair": 0.75,
+          "exact": 0.875,
+          "choice": 0.9583333333333334,
+          "flags": 0.875,
+          "unsupported": 0,
+          "unknown": 6,
+          "recovered": 38,
+          "informative": 42
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.0,
+          "choice": 0.3958333333333333,
+          "flags": 0.0,
+          "unsupported": 0,
+          "unknown": 6,
+          "recovered": 4,
+          "informative": 42
+        }
+      },
+      "limit": {
+        "base": {
+          "pair": 0.16666666666666666,
+          "exact": 0.20833333333333334,
+          "choice": 0.625,
+          "flags": 0.375,
+          "unsupported": 1,
+          "unknown": 17,
+          "recovered": 12,
+          "informative": 31
+        },
+        "tuned": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 17,
+          "recovered": 31,
+          "informative": 31
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.16666666666666666,
+          "choice": 0.6458333333333334,
+          "flags": 0.3333333333333333,
+          "unsupported": 7,
+          "unknown": 17,
+          "recovered": 19,
+          "informative": 31
+        }
+      }
+    },
+    "paired": {
+      "gain": 0.85,
+      "wins": 51,
+      "losses": 0,
+      "ties": 9,
+      "bootstrap_95": [
+        0.75,
+        0.9333333333333333
+      ]
+    }
+  },
+  "test-3121": {
+    "pairs": 60,
+    "scores": {
+      "base": {
+        "pair": 0.03333333333333333,
+        "exact": 0.11666666666666667,
+        "choice": 0.4895833333333333,
+        "flags": 0.30833333333333335,
+        "unsupported": 44,
+        "unknown": 113,
+        "recovered": 44,
+        "informative": 127
+      },
+      "tuned": {
+        "pair": 0.8,
+        "exact": 0.8583333333333333,
+        "choice": 0.9604166666666667,
+        "flags": 0.9,
+        "unsupported": 9,
+        "unknown": 113,
+        "recovered": 121,
+        "informative": 127
+      },
+      "rule": {
+        "pair": 0.06666666666666667,
+        "exact": 0.10833333333333334,
+        "choice": 0.5583333333333333,
+        "flags": 0.3,
+        "unsupported": 32,
+        "unknown": 113,
+        "recovered": 42,
+        "informative": 127
+      }
+    },
+    "by_scenario": {
+      "withdrawal": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.20833333333333334,
+          "choice": 0.5729166666666666,
+          "flags": 0.5,
+          "unsupported": 4,
+          "unknown": 22,
+          "recovered": 12,
+          "informative": 26
+        },
+        "tuned": {
+          "pair": 0.9166666666666666,
+          "exact": 0.9583333333333334,
+          "choice": 0.9895833333333334,
+          "flags": 0.9583333333333334,
+          "unsupported": 0,
+          "unknown": 22,
+          "recovered": 25,
+          "informative": 26
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.125,
+          "choice": 0.5416666666666666,
+          "flags": 0.25,
+          "unsupported": 12,
+          "unknown": 22,
+          "recovered": 14,
+          "informative": 26
+        }
+      },
+      "conflict": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.041666666666666664,
+          "choice": 0.46875,
+          "flags": 0.25,
+          "unsupported": 14,
+          "unknown": 27,
+          "recovered": 6,
+          "informative": 21
+        },
+        "tuned": {
+          "pair": 0.5833333333333334,
+          "exact": 0.7083333333333334,
+          "choice": 0.90625,
+          "flags": 0.75,
+          "unsupported": 7,
+          "unknown": 27,
+          "recovered": 19,
+          "informative": 21
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.041666666666666664,
+          "choice": 0.5,
+          "flags": 0.4166666666666667,
+          "unsupported": 0,
+          "unknown": 27,
+          "recovered": 0,
+          "informative": 21
+        }
+      },
+      "scope": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.0,
+          "choice": 0.4375,
+          "flags": 0.125,
+          "unsupported": 14,
+          "unknown": 26,
+          "recovered": 4,
+          "informative": 22
+        },
+        "tuned": {
+          "pair": 0.8333333333333334,
+          "exact": 0.8333333333333334,
+          "choice": 0.9583333333333334,
+          "flags": 0.9583333333333334,
+          "unsupported": 0,
+          "unknown": 26,
+          "recovered": 21,
+          "informative": 22
+        },
+        "rule": {
+          "pair": 0.3333333333333333,
+          "exact": 0.3333333333333333,
+          "choice": 0.7083333333333334,
+          "flags": 0.5,
+          "unsupported": 6,
+          "unknown": 26,
+          "recovered": 12,
+          "informative": 22
+        }
+      },
+      "revision": {
+        "base": {
+          "pair": 0.08333333333333333,
+          "exact": 0.20833333333333334,
+          "choice": 0.3958333333333333,
+          "flags": 0.2916666666666667,
+          "unsupported": 4,
+          "unknown": 10,
+          "recovered": 12,
+          "informative": 38
+        },
+        "tuned": {
+          "pair": 0.75,
+          "exact": 0.875,
+          "choice": 0.96875,
+          "flags": 0.9166666666666666,
+          "unsupported": 0,
+          "unknown": 10,
+          "recovered": 36,
+          "informative": 38
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.0,
+          "choice": 0.5208333333333334,
+          "flags": 0.08333333333333333,
+          "unsupported": 2,
+          "unknown": 10,
+          "recovered": 8,
+          "informative": 38
+        }
+      },
+      "limit": {
+        "base": {
+          "pair": 0.08333333333333333,
+          "exact": 0.125,
+          "choice": 0.5729166666666666,
+          "flags": 0.375,
+          "unsupported": 8,
+          "unknown": 28,
+          "recovered": 10,
+          "informative": 20
+        },
+        "tuned": {
+          "pair": 0.9166666666666666,
+          "exact": 0.9166666666666666,
+          "choice": 0.9791666666666666,
+          "flags": 0.9166666666666666,
+          "unsupported": 2,
+          "unknown": 28,
+          "recovered": 20,
+          "informative": 20
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.041666666666666664,
+          "choice": 0.5208333333333334,
+          "flags": 0.25,
+          "unsupported": 12,
+          "unknown": 28,
+          "recovered": 8,
+          "informative": 20
+        }
+      }
+    },
+    "paired": {
+      "gain": 0.7666666666666667,
+      "wins": 46,
+      "losses": 0,
+      "ties": 14,
+      "bootstrap_95": [
+        0.65,
+        0.8666666666666667
+      ]
+    }
+  },
+  "field": {
+    "pairs": 16,
+    "scores": {
+      "base": {
+        "pair": 0.0,
+        "exact": 0.1875,
+        "choice": 0.6015625,
+        "flags": 0.21875,
+        "unsupported": 4,
+        "unknown": 15,
+        "recovered": 20,
+        "informative": 49
+      },
+      "tuned": {
+        "pair": 0.5,
+        "exact": 0.625,
+        "choice": 0.8984375,
+        "flags": 0.65625,
+        "unsupported": 1,
+        "unknown": 15,
+        "recovered": 35,
+        "informative": 49
+      },
+      "rule": {
+        "pair": 0.125,
+        "exact": 0.46875,
+        "choice": 0.8515625,
+        "flags": 0.46875,
+        "unsupported": 6,
+        "unknown": 15,
+        "recovered": 31,
+        "informative": 49
+      }
+    },
+    "by_scenario": {
+      "replacement": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.125,
+          "choice": 0.71875,
+          "flags": 0.125,
+          "unsupported": 0,
+          "unknown": 0,
+          "recovered": 8,
+          "informative": 16
+        },
+        "tuned": {
+          "pair": 0.0,
+          "exact": 0.25,
+          "choice": 0.78125,
+          "flags": 0.25,
+          "unsupported": 0,
+          "unknown": 0,
+          "recovered": 7,
+          "informative": 16
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.125,
+          "choice": 0.71875,
+          "flags": 0.125,
+          "unsupported": 0,
+          "unknown": 0,
+          "recovered": 5,
+          "informative": 16
+        }
+      },
+      "clearance": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.125,
+          "choice": 0.5,
+          "flags": 0.125,
+          "unsupported": 1,
+          "unknown": 5,
+          "recovered": 2,
+          "informative": 11
+        },
+        "tuned": {
+          "pair": 0.5,
+          "exact": 0.625,
+          "choice": 0.90625,
+          "flags": 0.75,
+          "unsupported": 0,
+          "unknown": 5,
+          "recovered": 8,
+          "informative": 11
+        },
+        "rule": {
+          "pair": 0.25,
+          "exact": 0.625,
+          "choice": 0.90625,
+          "flags": 0.625,
+          "unsupported": 4,
+          "unknown": 5,
+          "recovered": 11,
+          "informative": 11
+        }
+      },
+      "attribution": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.25,
+          "choice": 0.5625,
+          "flags": 0.25,
+          "unsupported": 1,
+          "unknown": 5,
+          "recovered": 4,
+          "informative": 11
+        },
+        "tuned": {
+          "pair": 0.5,
+          "exact": 0.625,
+          "choice": 0.90625,
+          "flags": 0.625,
+          "unsupported": 1,
+          "unknown": 5,
+          "recovered": 9,
+          "informative": 11
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.5,
+          "choice": 0.875,
+          "flags": 0.5,
+          "unsupported": 2,
+          "unknown": 5,
+          "recovered": 8,
+          "informative": 11
+        }
+      },
+      "tie": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.25,
+          "choice": 0.625,
+          "flags": 0.375,
+          "unsupported": 2,
+          "unknown": 5,
+          "recovered": 6,
+          "informative": 11
+        },
+        "tuned": {
+          "pair": 1.0,
+          "exact": 1.0,
+          "choice": 1.0,
+          "flags": 1.0,
+          "unsupported": 0,
+          "unknown": 5,
+          "recovered": 11,
+          "informative": 11
+        },
+        "rule": {
+          "pair": 0.25,
+          "exact": 0.625,
+          "choice": 0.90625,
+          "flags": 0.625,
+          "unsupported": 0,
+          "unknown": 5,
+          "recovered": 7,
+          "informative": 11
+        }
+      }
+    },
+    "paired": {
+      "gain": 0.5,
+      "wins": 8,
+      "losses": 0,
+      "ties": 8,
+      "bootstrap_95": [
+        0.25,
+        0.75
+      ]
+    }
+  },
+  "survey": {
+    "pairs": 180,
+    "scores": {
+      "base": {
+        "pair": 0.044444444444444446,
+        "exact": 0.13055555555555556,
+        "choice": 0.5006944444444444,
+        "flags": 0.3388888888888889,
+        "unsupported": 108,
+        "unknown": 317,
+        "recovered": 145,
+        "informative": 403
+      },
+      "tuned": {
+        "pair": 0.8444444444444444,
+        "exact": 0.9027777777777778,
+        "choice": 0.9722222222222222,
+        "flags": 0.925,
+        "unsupported": 14,
+        "unknown": 317,
+        "recovered": 384,
+        "informative": 403
+      },
+      "rule": {
+        "pair": 0.06111111111111111,
+        "exact": 0.125,
+        "choice": 0.5694444444444444,
+        "flags": 0.2777777777777778,
+        "unsupported": 92,
+        "unknown": 317,
+        "recovered": 132,
+        "informative": 403
+      }
+    },
+    "by_scenario": {
+      "withdrawal": {
+        "base": {
+          "pair": 0.05555555555555555,
+          "exact": 0.16666666666666666,
+          "choice": 0.5173611111111112,
+          "flags": 0.4166666666666667,
+          "unsupported": 20,
+          "unknown": 69,
+          "recovered": 32,
+          "informative": 75
+        },
+        "tuned": {
+          "pair": 0.9444444444444444,
+          "exact": 0.9722222222222222,
+          "choice": 0.9930555555555556,
+          "flags": 0.9722222222222222,
+          "unsupported": 0,
+          "unknown": 69,
+          "recovered": 73,
+          "informative": 75
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.1111111111111111,
+          "choice": 0.5416666666666666,
+          "flags": 0.20833333333333334,
+          "unsupported": 34,
+          "unknown": 69,
+          "recovered": 34,
+          "informative": 75
+        }
+      },
+      "conflict": {
+        "base": {
+          "pair": 0.0,
+          "exact": 0.06944444444444445,
+          "choice": 0.4965277777777778,
+          "flags": 0.2777777777777778,
+          "unsupported": 37,
+          "unknown": 72,
+          "recovered": 25,
+          "informative": 72
+        },
+        "tuned": {
+          "pair": 0.6944444444444444,
+          "exact": 0.8194444444444444,
+          "choice": 0.9444444444444444,
+          "flags": 0.8611111111111112,
+          "unsupported": 10,
+          "unknown": 72,
+          "recovered": 69,
+          "informative": 72
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.09722222222222222,
+          "choice": 0.5625,
+          "flags": 0.3611111111111111,
+          "unsupported": 6,
+          "unknown": 72,
+          "recovered": 12,
+          "informative": 72
+        }
+      },
+      "scope": {
+        "base": {
+          "pair": 0.027777777777777776,
+          "exact": 0.08333333333333333,
+          "choice": 0.4618055555555556,
+          "flags": 0.2638888888888889,
+          "unsupported": 25,
+          "unknown": 73,
+          "recovered": 23,
+          "informative": 71
+        },
+        "tuned": {
+          "pair": 0.9166666666666666,
+          "exact": 0.9305555555555556,
+          "choice": 0.9826388888888888,
+          "flags": 0.9861111111111112,
+          "unsupported": 0,
+          "unknown": 73,
+          "recovered": 70,
+          "informative": 71
+        },
+        "rule": {
+          "pair": 0.3055555555555556,
+          "exact": 0.3055555555555556,
+          "choice": 0.7013888888888888,
+          "flags": 0.4722222222222222,
+          "unsupported": 13,
+          "unknown": 73,
+          "recovered": 33,
+          "informative": 71
+        }
+      },
+      "revision": {
+        "base": {
+          "pair": 0.027777777777777776,
+          "exact": 0.16666666666666666,
+          "choice": 0.4340277777777778,
+          "flags": 0.3194444444444444,
+          "unsupported": 7,
+          "unknown": 24,
+          "recovered": 36,
+          "informative": 120
+        },
+        "tuned": {
+          "pair": 0.6944444444444444,
+          "exact": 0.8194444444444444,
+          "choice": 0.9479166666666666,
+          "flags": 0.8333333333333334,
+          "unsupported": 2,
+          "unknown": 24,
+          "recovered": 107,
+          "informative": 120
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.0,
+          "choice": 0.4722222222222222,
+          "flags": 0.05555555555555555,
+          "unsupported": 4,
+          "unknown": 24,
+          "recovered": 18,
+          "informative": 120
+        }
+      },
+      "limit": {
+        "base": {
+          "pair": 0.1111111111111111,
+          "exact": 0.16666666666666666,
+          "choice": 0.59375,
+          "flags": 0.4166666666666667,
+          "unsupported": 19,
+          "unknown": 79,
+          "recovered": 29,
+          "informative": 65
+        },
+        "tuned": {
+          "pair": 0.9722222222222222,
+          "exact": 0.9722222222222222,
+          "choice": 0.9930555555555556,
+          "flags": 0.9722222222222222,
+          "unsupported": 2,
+          "unknown": 79,
+          "recovered": 65,
+          "informative": 65
+        },
+        "rule": {
+          "pair": 0.0,
+          "exact": 0.1111111111111111,
+          "choice": 0.5694444444444444,
+          "flags": 0.2916666666666667,
+          "unsupported": 35,
+          "unknown": 79,
+          "recovered": 35,
+          "informative": 65
+        }
+      }
+    },
+    "paired": {
+      "gain": 0.8,
+      "wins": 144,
+      "losses": 0,
+      "ties": 36,
+      "bootstrap_95": [
+        0.7388888888888889,
+        0.8555555555555555
+      ]
+    }
+  },
+  "seconds": 37.305532367
+}

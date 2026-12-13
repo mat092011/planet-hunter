@@ -1,0 +1,95 @@
+/* Match the original observing log, leave the two earlier pages unchanged. */
+nav a { display: inline }
+section { padding: clamp(2.4rem, 5vw, 4.1rem) 0 }
+.overview, .columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 5vw, 4.6rem) }
+.overview { align-items: center }
+h1 { width: auto; line-height: 1.03; font-size: clamp(3rem, 5.3vw, 5rem) }
+h2 { margin-bottom: 1.05rem }
+h3 { line-height: 1.3; font-weight: 550 }
+p + p, h3 + p, p + a { margin-top: .9rem }
+.overview a { display: inline-block }
+.lead { color: #d3dee7; font-size: clamp(1.05rem, 1.34vw, 1.2rem) }
+.intro-text { max-width: 46rem }
+.estimate { margin: 0; border-top: 2px solid var(--mint); background: linear-gradient(#12202b, var(--night)); padding: clamp(1rem, 3vw, 2rem) }
+figcaption, caption { font: 500 1rem/1.5 "Segoe UI", sans-serif; text-align: left; color: var(--text) }
+.magnitude { font: clamp(3.5rem, 6vw, 5rem)/1.2 var(--mono); letter-spacing: -.08em; color: var(--mint); margin: .45rem 0 0 }
+.magnitude + p { margin: 0 }
+.line { position: relative; margin: 1.9rem 0 0; height: 2px; background: #61758b }
+.zero, .dot, .range { position: absolute; top: 50%; transform: translateY(-50%) }
+.zero { height: 2rem; left: 50%; width: 1px; background: var(--text) }
+.range { height: 7px; background: var(--mint); border-radius: 2px }
+.dot { height: 1.12rem; width: 1.12rem; border: 3px solid var(--night); background: var(--gold); border-radius: 50%; transform: translate(-50%, -50%) }
+.axis { display: grid; grid-template-columns: repeat(3, 1fr); font-family: var(--mono); margin-top: 1.15rem }
+.axis span:nth-child(2) { text-align: center }
+.axis span:last-child { text-align: right }
+#interval { color: var(--text); margin-top: 1.25rem }
+.tools, .filters, .links, footer { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem 1rem }
+.tools { margin: 1.6rem 0 2rem }
+.filters { margin-top: 1.2rem }
+select, button { padding: .5rem .75rem; min-width: 0 }
+label { font-size: .85rem; color: var(--mint); max-width: 100% }
+label select { display: block; max-width: 100%; margin-top: .3rem }
+.reverse { display: flex; align-items: center; gap: .42rem; min-height: 42px; cursor: pointer; color: #cfdeed }
+input[type=checkbox] { margin: 0; accent-color: var(--mint); width: 1.1rem; height: 1.1rem }
+#subset { max-width: 28rem }
+table { margin-bottom: .85rem }
+caption { padding-bottom: .65rem }
+td, th { font-size: .86rem; padding: .58rem .2rem; overflow-wrap: anywhere; line-height: 1.32 }
+th:first-child { width: 25% }
+th[scope=row] { text-align: left }
+tr[data-fit] th { color: var(--gold) }
+thead th { vertical-align: bottom }
+#scores td:first-of-type, .summary { color: var(--mint) }
+#scores td:last-child, .wrong { color: var(--red) }
+.summary { font-size: 1.2rem; line-height: 1.4 }
+details { margin-top: 1.65rem; max-width: 52rem }
+summary { color: var(--mint); cursor: pointer }
+summary + p, pre { margin-top: .8rem }
+.breakdown-table { margin-top: 1.2rem }
+#partition td:nth-child(4) { color: var(--mint) }
+.case { margin-top: 2rem }
+#status, #edit { margin-top: .6rem }
+#target, #focus { font-family: var(--mono); font-size: 1.01rem; color: var(--mint) }
+#observations { margin: 1rem 0 0; padding: 0; list-style: none }
+#observations li { display: block; overflow-wrap: anywhere; padding: .65rem .85rem; border-left: 3px solid var(--border); color: #d2ddeb; font-size: .92rem }
+#observations li + li { margin-top: .25rem }
+#observations .candidate { border-color: #9dc9ff; background: #101f30 }
+#observations .edited { border-color: var(--gold); background: #282520; color: var(--text) }
+#observations .candidate.edited { box-shadow: inset 3px 0 #9dc9ff }
+#observations strong { display: block; margin-bottom: .28rem; color: #a7ccf5; font: .84rem var(--mono); margin-right: .55rem }
+#observations .edited strong { color: var(--gold) }
+.explanation { color: var(--text) }
+.case table { margin-top: 1.4rem }
+.case .reference { background: #132d2a }
+.case .reference th { color: var(--mint) }
+.case td small { display: block; font-size: .78rem; opacity: .8; margin-top: .1rem }
+.case .wrong { font-weight: 600 }
+.methods { margin-top: 1.7rem }
+.links { margin: 1.8rem 0 .75rem; gap: .7rem 1.7rem }
+#checksum { overflow-wrap: anywhere; font-family: var(--mono); font-size: .75rem }
+@media (max-width: 1020px) {
+  .columns { grid-template-columns: minmax(0, 1fr) }
+  .case { gap: 1.5rem }
+  .overview { gap: 2rem }
+  .overview h1 { font-size: clamp(2.8rem, 6vw, 3.8rem) }
+  .methods { max-width: 47rem }
+}
+@media (max-width: 760px) {
+  .overview { grid-template-columns: minmax(0, 1fr) }
+  .estimate { padding: 1.4rem }
+  .bar { flex-wrap: wrap; gap: .3rem 1rem; padding: .7rem 0 }
+  nav { gap: .9rem }
+  nav a, .brand { font-size: .86rem }
+  .filters { gap: .7rem }
+  select, button { font-size: .88rem }
+}
+@media (max-width: 520px) {
+  .tools { margin: 1rem 0 1.4rem }
+  td, th { font-size: .75rem; padding: .48rem .08rem }
+  #scores th:last-child, thead th { hyphens: auto }
+  .case td small { font-size: .69rem }
+  #observations li { font-size: .865rem; padding: .6rem }
+  .tools label, .tools select { width: 100% }
+  p { font-size: .95rem }
+  .small { font-size: .81rem }
+}

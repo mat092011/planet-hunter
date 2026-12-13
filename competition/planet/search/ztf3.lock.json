@@ -1,0 +1,65 @@
+{
+  "plan": "Five additional northern fields selected after review of TESS, positions and initial catalogs. Use the QLP times in more7-400338615.lock.json and the same DR24 ingest, good detections, local median outside both windows, paired bands, night averages and shifted-window comparisons as ztf2.lock.json. For TIC 400338615 compare both neighbors as Gaia observations suggest a dip on TIC 400338632. For 138538550 also check the source near a known ZTF variable. Unresolved pairs and inadequate coverage cannot localize a dip. This is post-selection follow-up.",
+  "archive": "https://ipac-irsa-ztf.s3.amazonaws.com/ztf/enhanced/dr24/lc/hats/ztf_dr24_lc-hats/",
+  "targets": [
+    {
+      "tic": 400338615,
+      "ra": 359.138613683,
+      "dec": 63.6313855061,
+      "period": 2.1715565364362996,
+      "epoch": 3586.9075088859977,
+      "hours": 2.403404958528107,
+      "sources": [
+        {
+          "ID": 400338614,
+          "ra": 359.13316702151,
+          "dec": 63.6314043560711
+        },
+        {
+          "ID": 400338632,
+          "ra": 359.141147589338,
+          "dec": 63.6286262809151
+        }
+      ]
+    },
+    {
+      "tic": 468296051,
+      "ra": 7.93149578422,
+      "dec": 78.0776718583,
+      "period": 0.46285111682955965,
+      "epoch": 3438.5325879503503,
+      "hours": 1.0613938210638232
+    },
+    {
+      "tic": 395691612,
+      "ra": 32.7874960829,
+      "dec": 72.3799346477,
+      "period": 0.5906291232199098,
+      "epoch": 3443.036247874167,
+      "hours": 1.844705503731495
+    },
+    {
+      "tic": 416773716,
+      "ra": 304.379163778,
+      "dec": 33.8196348843,
+      "period": 8.605218231042372,
+      "epoch": 3360.7227238544356,
+      "hours": 4.572111819263503
+    },
+    {
+      "tic": 138538550,
+      "ra": 319.958559591,
+      "dec": 44.2679401512,
+      "period": 0.8117102037959371,
+      "epoch": 3540.4389631209124,
+      "hours": 1.7787038137956968,
+      "sources": [
+        {
+          "ID": 1962470174,
+          "ra": 319.957051576456,
+          "dec": 44.2690485262277
+        }
+      ]
+    }
+  ]
+}

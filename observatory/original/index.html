@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1119">
+  <title>Planet Hunter · White Circle Halo Competition</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="results.js"></script>
+  <script defer src="study.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top">
+        <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.6" transform="rotate(-32 20 20)">
+            <circle cx="20" cy="20" r="13"/>
+            <ellipse cx="20" cy="20" rx="20" ry="5"/>
+            <circle cx="6" cy="23.5" r="2.2" fill="currentColor"/>
+          </g>
+        </svg>
+        <span>White Circle <span>Halo Competition</span></span>
+      </a>
+      <nav aria-label="Page">
+        <a href="#replay">Replay</a><a href="#results">Results</a><a href="#method">Method</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <svg class="sky" viewBox="0 0 700 382" aria-hidden="true">
+          <defs>
+            <radialGradient id="corona">
+              <stop stop-color="#f9b36b"/><stop offset=".38" stop-color="#f1a459" stop-opacity=".85"/>
+              <stop offset=".44" stop-color="#e68846" stop-opacity=".39"/>
+              <stop offset=".6" stop-color="#ff773e" stop-opacity=".135"/>
+              <stop offset="1" stop-color="#da834f" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="surface" cx=".46" cy=".48" r=".55">
+              <stop stop-color="#fffadf"/><stop offset=".54" stop-color="#ffe4ae"/>
+              <stop offset=".87" stop-color="#ffbb6e"/><stop offset="1" stop-color="#f27f46"/>
+            </radialGradient>
+            <radialGradient id="night" cx=".27" cy=".72" r=".795">
+              <stop stop-color="#090e17"/><stop offset=".7" stop-color="#101723"/>
+              <stop offset=".9" stop-color="#172435"/><stop offset=".98" stop-color="#6c7f87"/>
+              <stop offset="1" stop-color="#fff3c9"/>
+            </radialGradient>
+            <filter id="granules" color-interpolation-filters="sRGB">
+              <feTurbulence baseFrequency=".36" numOctaves="3" seed="23" type="fractalNoise"/>
+              <feColorMatrix values="0 0 0 0 .99  0 0 0 0 .35  0 0 0 0 .07  1.4 1 1 0 -1.5"/>
+              <feComposite in2="SourceGraphic" operator="in"/>
+            </filter>
+            <filter id="flares" x="-14%" y="-14%" width="128%" height="128%">
+              <feTurbulence baseFrequency=".07" numOctaves="4" seed="3" type="fractalNoise" result="cloud"/>
+              <feDisplacementMap in="SourceGraphic" in2="cloud" scale="31" xChannelSelector="R" yChannelSelector="B"/>
+            </filter>
+            <pattern id="stars" width="251" height="172" patternUnits="userSpaceOnUse" patternTransform="rotate(13)">
+              <g fill="#c7dded">
+                <circle cx="126" cy="11" r="1.3"/><circle cx="215" cy="37" r=".75"/><circle cx="26" cy="86" r=".93"/>
+                <circle cx="69" cy="64" r=".75"/><circle cx="181" cy="124" r=".83"/><circle cx="79" cy="144" r="1"/>
+                <path d="M37 18v6m-3-3h6m181 123v7m-3.5-3.5h7" stroke="#ffe8bc" stroke-width=".75"/>
+              </g>
+            </pattern>
+          </defs>
+          <rect width="700" height="382" fill="url(#stars)" opacity=".55"/>
+          <g transform="translate(397 189)">
+            <circle r="309" fill="url(#corona)"/>
+            <circle r="121" fill="#ffb562" filter="url(#flares)" opacity=".72"/>
+            <circle r="122" fill="url(#surface)" stroke="#ffca86" stroke-width="1.3"/>
+            <circle r="122" filter="url(#granules)" opacity=".49"/>
+            <g stroke="#ffe8bc" fill="none">
+              <circle r="147" opacity=".25" stroke-dasharray="1 5"/>
+              <circle r="172" opacity=".44" stroke-width=".7" stroke-dasharray="1 12.51"/>
+              <path d="M0 -179v13M0 166v13M-179 0h13M166 0h13" opacity=".6"/>
+              <path d="M-359 133Q-38 49 300 -136" opacity=".64"/>
+              <path d="M-381 142Q-34 51 318 -137" opacity=".33" stroke-dasharray="2 7"/>
+            </g>
+            <path d="M-112 30L-214 -65h-76" fill="none" stroke="#edd9bc" opacity=".7"/>
+            <text x="-289" y="-75" fill="#edc398" letter-spacing="2.8" font-size="12" font-family="monospace">TRANSIT</text>
+            <circle cx="-86" cy="49" r="38" fill="url(#night)" stroke="#ffd28c" stroke-width=".8"/>
+          </g>
+        </svg>
+        <div class="intro">
+          <div class="eyebrow">GPT-OSS 20B &nbsp; / &nbsp; Post-training</div>
+          <h1>Planet Hunter</h1>
+          <p>One note changes. Can we still estimate the planet’s mass, its radius or both? See which observations GPT-OSS keeps and when it leaves a question open.</p>
+          <div class="headline" id="headline" hidden>
+            <span>Survey pairs correct</span>
+            <a href="#results"><span id="before"></span><span class="arrow"> &rarr; </span><strong id="after"></strong></a>
+          </div>
+          <a class="small" href="order.html">New test · One unsupported estimate avoided, ten correct ones lost →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <p class="notice" id="missing" role="status">This copy needs the saved evaluation file <code>results.js</code> to replay the observations.</p>
+      <section id="replay" hidden>
+        <div class="section-top">
+          <div>
+            <div id="source" class="eyebrow">01 &nbsp; / &nbsp; Synthetic observations</div>
+            <h2>Replay the evidence</h2>
+          </div>
+          <div class="case-picker">
+            <button type="button" id="field" hidden>Field cases</button>
+            <button type="button" id="prev" aria-label="Previous pair">&larr;</button>
+            <label>
+              <span class="sr">Select an observation pair</span>
+              <select id="cases"></select>
+            </label>
+            <button type="button" id="next" aria-label="Next pair">&rarr;</button>
+          </div>
+        </div>
+        <div class="browse" id="browse" hidden>
+          <label>Show <select id="subset" aria-label="Filter observation pairs"></select></label>
+          <span id="subset-count" role="status"></span>
+          <a id="case-link" href="#replay">Link to this view</a>
+        </div>
+        <div class="board">
+          <div class="controls">
+            <div>
+              <div class="eyebrow" id="case-number"></div>
+              <h3 id="target"></h3>
+            </div>
+            <div class="switches">
+              <div class="switch" role="group" aria-label="Observing record">
+                <button type="button" data-side="0">Record A</button>
+                <button type="button" data-side="1">Record B</button>
+              </div>
+              <div class="switch" role="group" aria-label="Evidence selector">
+                <button type="button" data-model="rule">Rule</button>
+                <button type="button" data-model="base">Base</button>
+                <button type="button" data-model="legacy">Earlier</button>
+                <button type="button" data-model="tuned">LoRA</button>
+                <button type="button" data-model="repeat" title="Second training seed, available for single-order survey predictions">Repeat</button>
+                <button type="button" data-model="manual">Your pick</button>
+              </div>
+            </div>
+          </div>
+          <p class="sr" id="announcement" aria-live="polite"></p>
+          <div class="lab">
+            <div class="log">
+              <div class="subhead"><h4>Observing log</h4><span class="legend">Text that changes</span></div>
+              <div id="view" hidden>
+                <label>Reading order
+                  <select id="order">
+                    <option value="filed">As filed</option>
+                    <option value="reverse">Reversed</option>
+                    <option value="average">Both orders</option>
+                  </select>
+                </label>
+                <span id="order-shift"></span>
+              </div>
+              <ol id="notes"></ol>
+              <div id="pick" hidden>
+                <p class="small">Choose a note for each measurement, or leave it blank. Change one choice to see which estimates depend on it.</p>
+                <div class="pick-actions">
+                  <button type="button" id="use-adapter">Start from LoRA</button>
+                  <button type="button" id="clear-picks">Clear choices</button>
+                </div>
+                <div id="slots"></div>
+              </div>
+              <table class="choices">
+                <caption class="sr">Selected note letters compared with the reference</caption>
+                <thead><tr><th scope="col">Evidence</th><th scope="col">Star</th><th scope="col">Period</th><th scope="col">Depth</th><th scope="col"><abbr title="Radial velocity">RV</abbr></th></tr></thead>
+                <tbody id="evidence"></tbody>
+              </table>
+              <p class="small">A dash means there is no unique accepted measurement for this target. RV is the star's radial velocity.</p>
+            </div>
+            <div class="estimates">
+              <div class="subhead"><h4>Planet estimates</h4><span id="verdict"></span></div>
+              <div id="dependency" hidden></div>
+              <div id="outputs"></div>
+              <p class="small" id="explanation"></p>
+            </div>
+          </div>
+        </div>
+        <p class="small footnote" id="footnote">Switch between A and B to see how one decision changes the evidence. The model tabs replay saved predictions. Choose Your pick to try another combination with the same calculator.</p>
+      </section>
+
+      <section id="results" hidden>
+        <div class="eyebrow" id="cohort">02 &nbsp; / &nbsp; Held-out observations</div>
+        <h2>Results</h2>
+        <div class="results-grid">
+          <div>
+            <p id="result-copy"></p>
+            <p id="conditions"></p>
+            <p id="rule"></p>
+            <p id="field-result"></p>
+            <p><a href="order.html">Follow-up · What if the model reads the log twice? →</a></p>
+            <p><a href="distance.html">Follow-up · Where does the ruling belong? →</a></p>
+            <p id="recovery"></p>
+          </div>
+          <div>
+            <table class="scores">
+              <caption class="sr">Evaluation accuracy by selector</caption>
+              <thead><tr><th scope="col">Selector</th><th scope="col">Pairs</th><th scope="col">Records</th><th scope="col">Flags</th></tr></thead>
+              <tbody id="score-table"></tbody>
+            </table>
+            <p class="small study-foot" id="training-repeat"></p>
+            <p class="small" id="example-links"></p>
+          </div>
+        </div>
+        <div id="study-panels" hidden>
+          <h3>Which changes were hardest?</h3>
+          <p id="linked-summary"></p>
+          <div class="comparison-key"><span>Earlier adapter</span><span>Selected LoRA</span><span>Correct pairs</span></div>
+          <div id="breakdown"></div>
+          <p class="small">Choose a row to replay those cases. The chart shows the main survey in its original order.</p>
+          <div class="results-grid checks">
+            <article>
+              <h3>Should the model abstain?</h3>
+              <p>For each missing quantity we counted how often the selector still supplied enough evidence for the calculator to return a number. Lower is better.</p>
+              <table class="scores">
+                <caption class="sr">Unsupported estimates among missing quantities</caption>
+                <thead><tr><th>Selector</th><th>Mass</th><th>Radius</th></tr></thead>
+                <tbody id="unsupported-table"></tbody>
+              </table>
+              <p class="small study-foot" id="flag-summary"></p>
+            </article>
+            <article>
+              <h3>Did it keep the usable evidence?</h3>
+              <p>Among quantities we can estimate, we counted exact matches for the value, uncertainty and claim flag. A dash in a required slot loses that estimate.</p>
+              <table class="scores">
+                <caption class="sr">Exact estimate recoveries among supported quantities</caption>
+                <thead><tr><th>Selector</th><th>Mass</th><th>Radius</th></tr></thead>
+                <tbody id="recovered-table"></tbody>
+              </table>
+              <p class="small study-foot" id="miss-summary"></p>
+            </article>
+          </div>
+          <div class="results-grid checks">
+            <article>
+              <h3>Does reading order matter?</h3>
+              <p id="order-copy"></p>
+              <table class="scores">
+                <caption class="sr">Correct pairs by reading order</caption>
+                <thead><tr><th>Selector</th><th>Filed</th><th>Reversed</th><th>Stable</th><th>Average</th></tr></thead>
+                <tbody id="order-table"></tbody>
+              </table>
+              <p class="small study-foot" id="average-copy"></p>
+            </article>
+            <article>
+              <h3>What else changed?</h3>
+              <p id="general-copy"></p>
+              <table class="scores">
+                <caption class="sr">Correct answers without constrained decoding</caption>
+                <thead><tr><th>Check</th><th>Base</th><th>Earlier</th><th>LoRA</th></tr></thead>
+                <tbody id="control-table"></tbody>
+              </table>
+              <p class="small study-foot" id="control-copy"></p>
+              <p class="small" id="echo-copy"></p>
+            </article>
+          </div>
+          <div class="archive">
+            <div class="eyebrow">External check &nbsp; / &nbsp; NASA Exoplanet Archive</div>
+            <h3>How close are the calculated values?</h3>
+            <div class="results-grid">
+              <div>
+                <p id="numerical"></p>
+                <p id="largest"></p>
+                <table class="scores">
+                  <caption class="sr">Count of planets by absolute difference from the published value</caption>
+                  <thead><tr><th>Difference</th><th>Mass</th><th>Radius</th></tr></thead>
+                  <tbody id="difference-table"></tbody>
+                </table>
+                <p class="small study-foot">The ranges show all planets in the comparison. We chose the cut points after seeing the largest differences.</p>
+                <p>These are consistency checks. Published estimates may use the same observations as the calculation. Simplified orbits, stellar brightness and correlated errors can affect the comparison.</p>
+                <details>
+                  <summary>Selection and sources</summary>
+                  <p>We used all matching default solutions with transit and radial velocity flags, a measured mass, eccentricity from 0 to 0.05, inclination from 87° to 93° and transit depth up to 1%. All seven quantities needed two-sided errors. We excluded limits and used the larger side of each reported uncertainty.</p>
+                  <p>The California Institute of Technology operates the <a href="https://doi.org/10.26133/NEA12">NASA Exoplanet Archive</a> for NASA under the Exoplanet Exploration Program. See <a href="https://doi.org/10.3847/PSJ/ade3c2">Christiansen et al. (2025)</a> and the <a id="source-table">source papers and query</a>.</p>
+                </details>
+              </div>
+              <div>
+                <h4>Two signals, one unit</h4>
+                <p>The biggest radius difference was for TOI-4602.01. The archive depth field gives 60 ± 20 parts per million. <a href="https://arxiv.org/pdf/2604.11728#page=7">Di Maio et al.</a> quote those numbers for a feature in the planet’s transmission spectrum. Their <a href="https://arxiv.org/pdf/2604.11728#page=15">fitted radius ratio</a> implies about 434 parts per million for the geometric transit depth.</p>
+                <p>That coincidence calls for a check of the field’s meaning. We kept the original value. We found this example by reading the paper after the calculation. <a id="archive-detail">See both outliers and the sources</a>.</p>
+                <h4>A separate simulated review</h4>
+                <p id="archive-copy"></p>
+                <p>This exercise uses real measurements in fictional records. It makes no claim about the reliability of the original papers or the model’s ability to interpret them.</p>
+              </div>
+            </div>
+          </div>
+          <details class="training">
+            <summary>Training and model selection</summary>
+            <div class="results-grid">
+              <div>
+                <p id="selection-copy"></p>
+                <p>Single sees one version per system. Paired sees both versions for half as many systems. Double sees both for every system. Mirror adds the reversed logs. Expanded adds new systems instead, and Varied describes those new systems with different wording.</p>
+                <p class="small">The first development comparison showed sensitivity to reading order. We registered the last three runs before training them. No test cases entered that choice.</p>
+              </div>
+              <table class="scores">
+                <caption class="sr">Development comparison by training method</caption>
+                <thead><tr><th>Method</th><th>Records</th><th>Correct</th><th>Stable</th></tr></thead>
+                <tbody id="development-table"></tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section id="method">
+        <div class="eyebrow">03 &nbsp; / &nbsp; Method</div>
+        <h2>From notes to estimates</h2>
+        <div class="method-grid">
+          <div>
+            <h3>Which measurements count?</h3>
+            <p>Each record mixes observations of a fictional target with possible distractions, including nearby stars and earlier fits. Both versions use the same numbers, IDs and menus. A selector that ignores the edited words must fail at least one version of every pair.</p>
+            <p>GPT-OSS sees the notes and candidate letters for the stellar fit, orbital period, transit depth and radial velocity semi-amplitude. It should choose a letter only when one measurement qualifies. The reported planet values stay hidden until the check.</p>
+            <p>A fixed calculator reads the numbers and units attached to those notes. The model learns to choose the evidence. The calculator does the arithmetic.</p>
+          </div>
+          <div>
+            <h3>How the physics works</h3>
+            <p>The transit depth δ gives the fraction of light blocked as the planet crosses its star. The planet's radius follows from the star's radius and that fraction.</p>
+            <div class="equation">R<sub>p</sub> = R<sub>star</sub> √δ</div>
+            <p>The star's velocity semi-amplitude K, the orbital period P and the stellar mass give the planet's mass.</p>
+            <div class="equation">GM<sub>p</sub> = K [P (GM<sub>star</sub>)² / 2π]<sup>⅓</sup></div>
+            <p>The calculator flags a claim as inconsistent when the absolute difference exceeds three combined standard deviations. If a necessary input is missing, the check stays open.</p>
+          </div>
+          <div>
+            <h3>Limits</h3>
+            <p>The equations assume a circular orbit seen edge-on, a uniformly bright star, no extra light and a planet much less massive than the star. The calculator propagates independent errors to first order.</p>
+            <p>The survey uses synthetic logs with known labels. Its scores cannot establish accuracy on real observing notes. Even a matching flag can hide a wrong choice of evidence. A program with complete knowledge of the templates could solve the survey.</p>
+            <p id="arc-citation" hidden>The general check uses <a href="https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453">AllenAI ARC-Challenge validation</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. A short test cannot exclude broader regressions or prior exposure to the questions.</p>
+            <p>See the <a href="https://exoplanetarchive.ipac.caltech.edu/docs/poet_calculations.html">NASA Exoplanet Archive equations</a>, <a href="https://doi.org/10.3847/0004-6256/152/2/41">IAU nominal radii and mass parameters</a> and <a href="https://physics.nist.gov/cuu/Uncertainty/combination.html">NIST uncertainty guide</a>.</p>
+          </div>
+          <div>
+            <h3>Platforms used</h3>
+            <p id="platform">The experiment uses Halo 1.3.1 and the public <a href="https://huggingface.co/openai/gpt-oss-20b/tree/6cee5e81ee83917806bbde320786a8fb61efebee">openai/gpt-oss-20b checkpoint</a> at revision <code>6cee5e81</code>.</p>
+            <p id="compute"></p>
+            <p>The reading order check used one Modal H200 for 60 authored and 120 survey pairs. The placement experiment added four fits on one H200 at a time, with 2,067.8 trainer seconds in total, excluding setup and evaluation. On one H200, eight models each read 64 authored pairs, two placements of 128 synthetic pairs and 120 survey pairs in both orders. That produced 14,080 four-choice replies.</p>
+            <p>Codex (GPT-6) wrote the survey generator and the separate field cases. Code produced the survey labels. Hugging Face hosts the <a id="model-link" href="https://huggingface.co/mat092011/planet-hunter-evidence/tree/9315b7a5b0e3ca31d5be738cb9d1efc4b8e548be">adapter</a>, <a id="data-link" href="https://huggingface.co/datasets/mat092011/planet-hunter-evidence/tree/08452927d7112e8b2d22bceda5c751c90c4dfea6">data</a> and this replay.</p>
+            <h3>Reproduction</h3>
+            <p>Open the <a id="code-link" href="https://github.com/mat092011/halo/tree/planet-hunter/competition/planet/study">code and experiment guide</a>. From the checkout root in the public Halo Hopper image, run the command below on one H200. It verifies the adapter files before scoring.</p>
+            <pre><code id="reproduce">python -m competition.planet.study.reproduce</code></pre>
+            <p id="recipe-copy">The training command fits the query, key, value and output projections with low-rank adapters.</p>
+            <pre><code id="train-command">python -m competition.planet.study.train --candidate varied --out /tmp/planet</code></pre>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <span>Team lead: @mat092011</span>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

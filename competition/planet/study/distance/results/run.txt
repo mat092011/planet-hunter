@@ -1,0 +1,27 @@
+Planet Hunter decision placement comparison
+Source 1e681fcdcae82f3d7fec137864d944d672c88f9a
+Image public.ecr.aws/whitecircle/halo:hopper-1.3.1
+Hardware 1 NVIDIA H200
+Model revision for D and Varied 9315b7a5b0e3ca31d5be738cb9d1efc4b8e548be
+Model revision for the four new fits c52a48d5630aebe8cec6dc16add3841ada9e9a4e
+Dataset revision 6d4e39ae4722ad7e4d606ab83bfd6473f8d17b53
+Batch size 8
+One original and one reversed view of each of 880 logs
+Each model independently returned four constrained choices per view
+14,080 total model responses
+
+Cumulative seconds since the evaluator started, including initialization
+base 65.3
+legacy 130.5
+tuned 195.0
+repeat 257.8
+same_8219 319.0
+same_14557 381.2
+distant_8219 442.9
+distant_14557 505.5
+
+Evaluation and scoring seconds 506.59655896600003
+Command seconds 528.4917436039999
+Job seconds including setup 530.703
+SHA-256 answers.jsonl 77a7966dc68798a61f6545b62f3bd40bad842f4d844d2182a4c87d7e101dc59e
+Exit status 0

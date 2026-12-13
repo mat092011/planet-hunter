@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1119">
+  <title>Reading order · Planet Hunter</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="order.css">
+  <script defer src="order.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html">← Planet Hunter</a>
+      <nav aria-label="Page"><a href="#evidence">Logs</a><a href="#design">Method</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="opening">
+      <div class="eyebrow">White Circle Halo Competition &nbsp; / &nbsp; Follow-up</div>
+      <h1>Read the log twice?</h1>
+      <p class="lead">On the first 20 separately written pairs, the selected adapter gave
+        numbers for 5 of 10 quantities without enough evidence. Here it reads fresh logs
+        in both directions. If the two choices disagree, we leave that slot open.</p>
+      <noscript><p>Enable JavaScript to explore recorded choices. No model runs in your browser.</p></noscript>
+      <div class="tools">
+        <label>Evidence set
+          <select id="group">
+            <option value="authored">Both authors · 60 pairs</option>
+            <option value="north">North · 30 pairs</option>
+            <option value="south">South · 30 pairs</option>
+            <option value="control">Survey control · 120 pairs</option>
+          </select>
+        </label>
+        <label>Selector
+          <select id="model">
+            <option value="tuned">Varied</option>
+            <option value="legacy">Earlier D</option>
+            <option value="repeat">Training repeat</option>
+            <option value="base">GPT-OSS base</option>
+          </select>
+        </label>
+      </div>
+      <div class="twins" aria-live="polite">
+        <div>
+          <h2>Unsupported estimates</h2>
+          <p id="unsupported" class="total"></p>
+          <p id="avoid"></p>
+        </div>
+        <div>
+          <h2>Correct estimates</h2>
+          <p id="recovered" class="total"></p>
+          <p id="lost"></p>
+        </div>
+      </div>
+      <p class="small" id="interval"></p>
+    </section>
+    <section class="compare">
+      <div>
+        <div class="eyebrow">01 &nbsp; / &nbsp; Illustrative costs</div>
+        <h2>What does a mistake cost?</h2>
+        <p>Give one point to a wrong or withheld estimate when the evidence was available.
+          Set the cost of returning a number when the evidence was missing.</p>
+        <label class="price" for="weight">Cost per unsupported number <output id="factor" for="weight">1×</output></label>
+        <input type="range" min="0" max="20" value="1" step=".25" id="weight">
+        <div class="ends"><span>0×</span><button type="button" id="reset">Equal cost</button>
+          <button type="button" id="ten">Try 10×</button><span>20×</span></div>
+        <p id="change" role="status"></p>
+        <p id="threshold" class="small"></p>
+        <p class="small">These weights are illustrative. No observing policy follows from this exercise.</p>
+      </div>
+      <div class="comparison">
+        <table>
+          <caption>Same logs, different decisions</caption>
+          <thead><tr>
+            <th scope="col">Method</th><th scope="col">Pairs</th><th scope="col">Unsupported</th>
+            <th scope="col">Correct</th><th scope="col">Cost</th>
+          </tr></thead>
+          <tbody id="scores"></tbody>
+        </table>
+        <p id="denominators" class="small"></p>
+        <p class="small">A pair needs all eight choices correct. Correct estimates require both
+          the reference value and its uncertainty. A model can still produce a wrong number
+          when both reading orders agree.</p>
+      </div>
+    </section>
+    <section id="evidence">
+      <div class="eyebrow">02 &nbsp; / &nbsp; Saved predictions</div>
+      <h2>Which measurement disappeared?</h2>
+      <p>Read the notes behind each result or switch to its paired version.
+        A gold mark indicates a changed note. A dash means no unique choice.</p>
+      <div class="tools">
+        <label>Effect of requiring agreement
+          <select id="filter">
+            <option value="all">Every log</option>
+            <option value="prevented" selected>Unsupported estimate prevented</option>
+            <option value="lost">Correct estimate lost</option>
+            <option value="persists">Unsupported estimate remains</option>
+          </select>
+        </label>
+        <label>Fictional observation
+          <select id="case"></select>
+        </label>
+        <button type="button" id="twin">View other version</button>
+      </div>
+      <p id="status" role="status"></p>
+      <div class="inspect" id="inspect">
+        <div>
+          <div class="notebook"><h3 id="target"></h3><button type="button" id="reverse">Reverse notes</button></div>
+          <ol id="notes"></ol>
+        </div>
+        <div>
+          <table>
+            <caption>Visible evidence IDs</caption>
+            <thead><tr><th scope="col">Method</th><th scope="col">Host</th><th scope="col">Period</th>
+              <th scope="col">Depth</th><th scope="col">RV</th></tr></thead>
+            <tbody id="choices"></tbody>
+          </table>
+          <table class="numbers">
+            <caption>Estimated quantities in Earth units</caption>
+            <thead><tr><th scope="col">Method</th><th scope="col">Mass</th><th scope="col">Radius</th></tr></thead>
+            <tbody id="estimates"></tbody>
+          </table>
+          <p class="small">Numbers show the estimate ± one propagated standard uncertainty,
+            rounded for display. Mass needs the host, period and radial velocity (RV)
+            semi-amplitude. Radius needs the host and depth.</p>
+        </div>
+      </div>
+    </section>
+    <section id="design">
+      <div class="eyebrow">03 &nbsp; / &nbsp; Study design</div>
+      <h2>What the check measures</h2>
+      <div class="design-text">
+        <p>We fixed the models and comparison before reading these new logs. Two independent
+          Codex sessions each wrote 30 fictional pairs. Both had the question and format.
+          They may share biases. A separate control uses 120 new pairs from the original
+          synthetic generator. We keep the sets separate.</p>
+        <p>Reading once, Varied solved 56 of 60 pairs. GPT-OSS alone solved 2 and the
+          earlier adapter solved 37. In 96 of the 180 unchanged slots there was only one
+          candidate. The earlier 20 pairs had two candidates in every slot and included
+          conditional instructions and conflicting rulings. Both adapters solved 7 there.</p>
+        <p>Requiring agreement blocked one unsupported estimate and withheld ten correct
+          ones. Seven of those losses came from the 20 pairs that replaced one valid
+          measurement with another. Every quantity in those pairs was supported.
+          We kept the original decoder for the main study.</p>
+        <p>Each model chooses one ID or abstains for each of four evidence groups. Reverse
+          changes both note and menu order while keeping IDs fixed. Agreement compares two
+          independent answers. Averaging uses the mean scores for each next ID with the
+          same answers so far. Both approaches process twice as many prompts.</p>
+        <p>The keyword rule matches the target and skips a fixed list of negative phrases.
+          The last baseline withholds every estimate. All methods use the same simplified
+          calculator. These fictional tasks cannot establish performance on actual observing logs.</p>
+        <p>The intervals resample complete pairs 10,000 times within each author, or within
+          the separate control. They describe variation over the sampled logs. A single
+          prevented estimate determines the observed 10× threshold in the new authored set.</p>
+        <p>See the <a href="@@CODE@@">registered plan, logs and code</a>,
+          <a href="https://huggingface.co/datasets/mat092011/planet-hunter-evidence/tree/e274dd4eeb922a1f2ba9ed4b13fc13de4f7f454e/order">authored data</a>
+          and <a href="index.html#results">original survey results</a>.</p>
+      </div>
+    </section>
+    <footer><span>Team lead: @mat092011</span><a href="index.html">Return to Planet Hunter</a></footer>
+  </main>
+  <script type="application/json" id="order-data">@@LOGS@@</script>
+</body>
+</html>

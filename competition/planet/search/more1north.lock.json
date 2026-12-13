@@ -1,0 +1,250 @@
+{
+  "test": "Among the first extension batch, two relatively isolated folded peaks rank in Filter's first seven. One fits a short transit, one resembles a V with uncertain depth. Before examining full frames outside the prior QLP lists, test unweighted event loss in the 2.25-pixel aperture for every available outside visit at the saved clock. Compare parity and half-cycle losses. Also test the nominal off-event trained spatial extraction in precise.py as a second view of the same pixels. Keep unavailable visits in the record. Report post-fit measurements separately. In Gaia G at each TIC, compare fixed-clock in-event residuals to a robust baseline in the same band, preserving quality flags and phase of other dips. A repeat is not a classification.",
+  "targets": [
+    {
+      "tic": 258875279,
+      "selected_from": 258875279,
+      "visits_sha256": "b64af4359dad60e80436d99c1429004646228f4f45cfab872baa2607d90484c5",
+      "fit_sha256": "f885d57e3d9243ea8ce9d0570fc40134508f0a6d77f93cc573f9e6d31346868e",
+      "used": [
+        40,
+        41,
+        47,
+        48,
+        49,
+        50,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        59,
+        60,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "visits": [
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 14,
+          "camera": 3,
+          "ccd": 2
+        },
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 15,
+          "camera": 3,
+          "ccd": 2
+        },
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 16,
+          "camera": 2,
+          "ccd": 1
+        },
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 17,
+          "camera": 4,
+          "ccd": 2
+        },
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 18,
+          "camera": 4,
+          "ccd": 1
+        },
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 19,
+          "camera": 4,
+          "ccd": 1
+        },
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 20,
+          "camera": 4,
+          "ccd": 1
+        },
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 21,
+          "camera": 4,
+          "ccd": 1
+        },
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 22,
+          "camera": 4,
+          "ccd": 4
+        },
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 23,
+          "camera": 4,
+          "ccd": 4
+        },
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 24,
+          "camera": 3,
+          "ccd": 4
+        },
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 25,
+          "camera": 3,
+          "ccd": 3
+        },
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 26,
+          "camera": 3,
+          "ccd": 2
+        },
+        {
+          "ra_obj": 288.48497117,
+          "dec_obj": 71.5886861441,
+          "sector": 58,
+          "camera": 4,
+          "ccd": 2
+        }
+      ],
+      "timing": {
+        "period": 4.673322356513392,
+        "epoch": 3359.004813477273,
+        "duration": 0.052357598172695176,
+        "ingress_fraction": 0.23027084912346024
+      }
+    },
+    {
+      "tic": 275578357,
+      "selected_from": 275578357,
+      "visits_sha256": "e156c52a5da3e13fbb14338b12ef235eb29f67afdf243c63bacc0a1bb3b4a00d",
+      "fit_sha256": "56ad032101362b8215fae31de649bdc0ee306508b4ec4542c39bcdaf0f3e5287",
+      "used": [
+        40,
+        41,
+        47,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        73,
+        74,
+        75,
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "visits": [
+        {
+          "ra_obj": 293.870395072,
+          "dec_obj": 59.4765364478,
+          "sector": 14,
+          "camera": 2,
+          "ccd": 1
+        },
+        {
+          "ra_obj": 293.870395072,
+          "dec_obj": 59.4765364478,
+          "sector": 15,
+          "camera": 2,
+          "ccd": 1
+        },
+        {
+          "ra_obj": 293.870395072,
+          "dec_obj": 59.4765364478,
+          "sector": 16,
+          "camera": 2,
+          "ccd": 2
+        },
+        {
+          "ra_obj": 293.870395072,
+          "dec_obj": 59.4765364478,
+          "sector": 17,
+          "camera": 4,
+          "ccd": 1
+        },
+        {
+          "ra_obj": 293.870395072,
+          "dec_obj": 59.4765364478,
+          "sector": 20,
+          "camera": 4,
+          "ccd": 4
+        },
+        {
+          "ra_obj": 293.870395072,
+          "dec_obj": 59.4765364478,
+          "sector": 21,
+          "camera": 4,
+          "ccd": 4
+        },
+        {
+          "ra_obj": 293.870395072,
+          "dec_obj": 59.4765364478,
+          "sector": 23,
+          "camera": 4,
+          "ccd": 3
+        },
+        {
+          "ra_obj": 293.870395072,
+          "dec_obj": 59.4765364478,
+          "sector": 24,
+          "camera": 3,
+          "ccd": 2
+        },
+        {
+          "ra_obj": 293.870395072,
+          "dec_obj": 59.4765364478,
+          "sector": 78,
+          "camera": 3,
+          "ccd": 2
+        }
+      ],
+      "timing": {
+        "period": 8.685066968684291,
+        "epoch": 3350.9524179133455,
+        "duration": 0.07218174312717755,
+        "ingress_fraction": 0.49996456546574364
+      }
+    }
+  ]
+}

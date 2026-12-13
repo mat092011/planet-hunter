@@ -1,0 +1,9 @@
+GPU name, memory free MiB, temperature C, utilization % NVIDIA H200, 143166, 37.72, 0
+Order extension locked at 5e0c2283232f7357ad7b0eb82880c32dc9370f53
+base returned all three answers for 360 logs in 50.8s
+legacy returned all three answers for 360 logs in 95.3s
+tuned returned all three answers for 360 logs in 138.9s
+repeat returned all three answers for 360 logs in 182.4s
+authored {"unsupported_avoided": 1, "recoveries_lost": 10, "net": -9, "pair_change": -4, "lost_per_avoided": 10.0, "pair_wins": 1, "pair_losses": 5, "pair_ties": 54, "bootstrap_95": {"unsupported_avoided": [0, 3], "recoveries_lost": [3, 17], "net": [-17, -2], "pair_change": [-9, 0]}, "seed": 823771, "replicates": 10000, "stratum_sizes": [30, 30]}
+control {"unsupported_avoided": 1, "recoveries_lost": 10, "net": -9, "pair_change": -5, "lost_per_avoided": 10.0, "pair_wins": 1, "pair_losses": 6, "pair_ties": 113, "bootstrap_95": {"unsupported_avoided": [0, 3], "recoveries_lost": [3, 20], "net": [-19, -1], "pair_change": [-10, 0]}, "seed": 823771, "replicates": 10000, "stratum_sizes": [120]}
+Exit 0 after 202.089 s

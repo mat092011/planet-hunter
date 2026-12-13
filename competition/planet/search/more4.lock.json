@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "eligible": 5628,
+    "outside": 51,
+    "requested": 9000,
+    "searched": 8949,
+    "visit_errors": 752
+  },
+  "filter_output": "c23f32e164e66d0a425f8193497e42a0ac6d0e2c4c62cf5d1a6b3ca2d0d3cc44",
+  "first_twenty": [
+    123228052,
+    427388960,
+    351928516,
+    351928522,
+    230287063,
+    264452703,
+    277322702,
+    184415361,
+    316034100,
+    399719199,
+    388630505,
+    312939429,
+    258764146,
+    65627947,
+    377811226,
+    265146264,
+    199137194,
+    10355223,
+    121330502,
+    321985132
+  ],
+  "forecast_output": "89ec3cb633e06f10d7477c0d2c6904cbfb18d62e28dc9d60c20d94acd3600d61",
+  "hashes": {
+    "checks.json": "abe380c60f3ccb86169c3aaac2f5d19b789ed93cb63017994e3d893af7eb69fc",
+    "leads.json": "687be6aaf8e2a1cd6cde3956fadc7903515acc3c804b158c67d599e2270f5701",
+    "predictions.json": "5ebec95e904f9860aa3a03bab4a311eff14dd33037219482de16b28c439c56e6",
+    "source.json": "0ffcf7bbbb95a54dafc2c7fe22798b1094652d6f24591b4418797529a946ad1b"
+  },
+  "part": "more4",
+  "source": "extension-27000-36000.jsonl",
+  "source_sha256": "edff4a545b039d991ca25089a8376ab7ff2c9d7e817318f400d083b3542bc91c"
+}

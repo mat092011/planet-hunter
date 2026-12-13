@@ -1,0 +1,40 @@
+{
+  "source": "bright-0-6000.jsonl",
+  "source_sha256": "106eb794dc923adab3aa322b66ded9199a11d537865bbe3d3c4706d12395ba12",
+  "part": "bright1",
+  "counts": {
+    "searched": 6000,
+    "requested": 6000,
+    "eligible": 4118
+  },
+  "hashes": {
+    "leads.json": "eb83efb26b1aeff149eacfd934ee646c420433f7536e5033462f2e743b764230",
+    "predictions.json": "c11b13a9a682a364df52fcdb256ec3562814901a926ee173c26cdb724703612e",
+    "checks.json": "f1c397541c8e68a63b1de4d7584b0141f9a083606250abc4869698092aed02dc",
+    "source.json": "946d7a6a6161b30e66f734a91fa41dda83bbba7de61cebbc6d5e48989fbb32bc"
+  },
+  "scout_output": "6e31e592acd2ef85451ea450f7d6d8e321776685c29e7ec7d3d16f55ad1e0fe9",
+  "forecast_output": "8d6b6870395826b06cd2b7e240d719701fc9d3e32ab091b34cc9e33ba2d8b1bc",
+  "first_twenty": [
+    374858540,
+    84316376,
+    33205335,
+    451595092,
+    428884688,
+    174755449,
+    14342101,
+    276903770,
+    298772541,
+    451603379,
+    167815042,
+    300243384,
+    322100753,
+    185873214,
+    400025546,
+    436926843,
+    19267493,
+    59656410,
+    360532210,
+    323977652
+  ]
+}

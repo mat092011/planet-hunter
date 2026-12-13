@@ -1,0 +1,11 @@
+{
+  "hashes": {
+    "cards.json": "3bc74dcb049c0297941ca9272b650dafe5b1738746708ab2275f39ac98ab522b",
+    "prompts.json": "0e12106460ecdf7e046488c601c5decaec4f77ebbaa1bb0d63826269b11595e1",
+    "sample.json": "3fec6eb2d8c3e64fea8f3641e099c61884336de7cc7a13ec100bbd7464657455"
+  },
+  "model_sha256": "6d380b558e2a20b3bf711e36a61d94c1875e6bf19291a0e9bf4a26ef6bd9d5f6",
+  "records": 514,
+  "stars": 257,
+  "withhold": 239
+}
